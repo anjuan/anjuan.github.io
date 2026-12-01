@@ -7,7 +7,7 @@ permalink: /blog/shock-absorbers-wear-out/
 categories:
   - Leadership
 excerpt: "Managers absorb an organization's shocks and wear out, so support them deliberately, starting with their own one-on-ones (1:1s) and specific support."
-comments: false
+comments: true
 image: "/images/shock-absorbers-wear-out.png"
 ---
 

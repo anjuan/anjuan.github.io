@@ -8,7 +8,7 @@ categories:
   - Leadership
   - Work
 excerpt: "Flattening adds more people for managers to support, but coaching and conflict still need an owner, so redesign the manager's job and credit whoever picks up the work."
-comments: false
+comments: true
 image: "/images/somebody-still-has-to-do-the-managing.png"
 ---
 

@@ -25,7 +25,7 @@ Many of these revolutionary technologies faded into the recycle bin of software 
 
 So, avoid the extremes. Lead with curiosity first, and then decide whether to move toward belief or toward skepticism. Here are the three questions to ask.
 
-**How did you measure those improvements?** If someone claims a new technology led to radical improvements and points to vanity metrics like lines of code or merged pull requests, skepticism is warranted. If they point to business measures like lead time or net promoter score, they have earned some belief.
+**How did you measure those improvements?** If someone claims a new technology led to radical improvements and points to vanity metrics like lines of code or merged pull requests, skepticism is warranted. If they point to business measures like reductions in lead time or improvements in customer satisfaction scores, they have earned some belief.
 
 **How did you implement it?** If the answer is, "We just told everyone to use it!" then they have earned a healthy dose of skepticism. If they describe the hard work of training, enablement, business process changes, and rethinking their software development lifecycle, and they talk about that more than the technology itself, they may be worthy of belief.
 

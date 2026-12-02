@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bone House</title>
+<meta name="description" content="Bone House keeps score in All Fives dominoes the way your family already does it on paper. Key in the hand, and the board draws the slashes, X's, and circles for you.">
+<meta property="og:title" content="Bone House">
+<meta property="og:description" content="The family domino scorepad, perfected. Key in the hand, and the board draws itself.">
+<meta property="og:url" content="https://anjuansimmons.com/bonehouse/">
+<meta property="og:type" content="website">
+<style>
+  :root {
+    --felt: #132519;
+    --felt-hi: #1D342A;
+    --bone: #F2EBDC;
+    --chalk: #F7F2E6;
+    --ink: #1A1A1F;
+    --brass: #C9A227;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: radial-gradient(ellipse at 50% 20%, var(--felt-hi), var(--felt) 70%);
+    color: var(--chalk);
+    font-family: Georgia, 'Times New Roman', serif;
+    margin: 0;
+    line-height: 1.7;
+  }
+  .wrap { max-width: 680px; margin: 0 auto; padding: 56px 24px 40px; }
+  header { text-align: center; margin-bottom: 48px; }
+  .emblem { width: 140px; height: 140px; margin: 0 auto 20px; display: block; }
+  h1 { font-size: 2.6rem; margin: 0 0 6px; letter-spacing: 0.01em; }
+  .tagline { font-size: 1.15rem; opacity: 0.75; margin: 0; }
+  .lede { font-size: 1.1rem; margin: 0 0 40px; }
+  .features { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 28px; margin-bottom: 48px; }
+  @media (max-width: 540px) { .features { grid-template-columns: 1fr; } }
+  .feature { background: rgba(242, 235, 220, 0.06); border: 1px solid rgba(247, 242, 230, 0.14); border-radius: 14px; padding: 18px 20px; }
+  .feature h2 { font-size: 1.05rem; margin: 0 0 6px; color: var(--brass); font-weight: bold; }
+  .feature p { margin: 0; font-size: 0.97rem; opacity: 0.92; }
+  .cta { text-align: center; margin-bottom: 56px; }
+  .badge {
+    display: inline-block;
+    background: var(--bone);
+    color: var(--ink);
+    padding: 13px 28px;
+    border-radius: 12px;
+    font-weight: bold;
+    font-size: 1.05rem;
+    text-decoration: none;
+  }
+  .cta .note { display: block; margin-top: 10px; font-size: 0.85rem; opacity: 0.55; }
+  footer { border-top: 1px solid rgba(247, 242, 230, 0.2); padding-top: 22px; font-size: 0.88rem; opacity: 0.75; text-align: center; }
+  footer a { color: var(--brass); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <svg class="emblem" viewBox="0 0 200 200" aria-label="The Bone House scoreboard: crossed bars with an X, a circle, a circle, and an X in the quadrants" role="img">
+    <g stroke="#F7F2E6" stroke-width="9" stroke-linecap="round" fill="none">
+      <line x1="100" y1="12" x2="100" y2="188"/>
+      <line x1="12" y1="100" x2="188" y2="100"/>
+      <line x1="28" y1="28" x2="76" y2="76"/>
+      <line x1="76" y1="28" x2="28" y2="76"/>
+      <circle cx="148" cy="52" r="25"/>
+      <circle cx="52" cy="148" r="25"/>
+      <line x1="124" y1="124" x2="172" y2="172"/>
+      <line x1="172" y1="124" x2="124" y2="172"/>
+    </g>
+  </svg>
+  <h1>Bone House</h1>
+  <p class="tagline">The family domino scorepad, perfected.</p>
+</header>
+
+<p class="lede">Bone House keeps score in All Fives dominoes the way your family already does it on paper. Tap a player, key in the hand, and the board draws itself: slashes, X&rsquo;s, and circles on the classic crossed-bar scoreboard.</p>
+
+<div class="features">
+  <div class="feature">
+    <h2>Key it in</h2>
+    <p>A calculator-style keypad takes the whole hand at once. Enter 35, and the chalk does the rest.</p>
+  </div>
+  <div class="feature">
+    <h2>Reads like the pad</h2>
+    <p>A slash for 5. Cross it for 10. A circle for a clean 10. The first two fives build the board itself. First to 150 wins.</p>
+  </div>
+  <div class="feature">
+    <h2>The whole table</h2>
+    <p>Two, three, or four players, plus a team mode. Undo, round history, and a lead badge to settle arguments.</p>
+  </div>
+  <div class="feature">
+    <h2>Works at the table</h2>
+    <p>No account, no internet, no ads, nothing collected. Your scores stay on your phone.</p>
+  </div>
+</div>
+
+<div class="cta">
+  <span class="badge">Coming soon to the App&nbsp;Store</span>
+  <span class="note">For iPhone</span>
+</div>
+
+<footer>
+  <p><a href="/bonehouse/privacy/">Privacy Policy</a> &middot; Made by <a href="https://anjuansimmons.com">Anjuan Simmons</a> &middot; &copy; 2026 Anjuan Rey Enterprises</p>
+</footer>
+
+</div>
+</body>
+</html>

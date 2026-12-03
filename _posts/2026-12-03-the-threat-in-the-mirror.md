@@ -6,7 +6,7 @@ date: "2026-12-03"
 permalink: /blog/the-threat-in-the-mirror/
 categories:
   - Tech
-excerpt: "AI makes scams more convincing, but the biggest threat to your digital life is still the person in the mirror, and a handful of habits fixes most of it."
+excerpt: "AI breaking encryption isn't the biggest threat to your digital life. The biggest threat is the person you see in the mirror every day, and a handful of habits can make that person better."
 comments: true
 image: "/images/the-threat-in-the-mirror.png"
 ---

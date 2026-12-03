@@ -32,9 +32,7 @@ Notice what that scam used. No AI. No hacking. Just my home address, a little fe
 
 When something sounds urgent, don't panic. The big attacks that knock banks, hospitals, and government services offline mostly target large organizations. For most of us, the main risk is being caught offguard with our defensives down. So, here's how you can turn the person in the mirror from your biggest risk into your best defense.
 
-**Slow down before you click.** Outages are a scammer's favorite moment, because that's when an email, text, or voice message offering "help" or a refund feels believable. Judge a message by what it asks you to do, not by how well it's written. Urgency, money, and requests for your login are the red flags. If something looks like it came from your bank, don't use the link. Open the official app or call the number on the back of your card. If a call scares you, that's your cue to hang up and call the agency back at a number you look up yourself.
-
-**Use AI as a second opinion, not a verdict.** It's fine to paste a suspicious message into a chatbot and ask what it thinks. Just don't treat its reassurance as proof, and strip out your personal details first. Never paste passwords, payment information, or verification codes into an AI tool.
+**Slow down.** Urgency is an attacker's favorite tool, because that's when an email, text, or voice message offering "help" or a refund feels believable. Judge a message by what it asks you to do, not by the danger it describes. Telling you to move fast and requests for your login/password are the red flags. If something looks like it came from a site you use, don't use the link. Open the official app or call an official contact number. If a call scares you, that's your cue to hang up and call the agency back at a number you look up yourself.
 
 **Lock the front door.** Turn on two-factor authentication everywhere you can. Stop reusing passwords, especially for your main email and your bank. Your email is the master key to everything else, because it's where every password reset goes. Let a password manager create and remember strong passwords for you, and switch to passkeys where they're offered. A passkey only works on the real website, so a convincing fake page gets nothing.
 
@@ -44,6 +42,8 @@ When something sounds urgent, don't panic. The big attacks that knock banks, hos
 
 **Take your name off the mailbox.** The less of you there is online, the less there is to steal. Delete old accounts you no longer use. Opt out of the data brokers that sell your name, address, and phone number. If you live in California, the state's free [Delete Request and Opt-out Platform (DROP)](https://privacy.ca.gov/drop/) lets you ask every registered data broker to delete your information with a single request.
 
-None of this is new advice, but most people need to develop new habits that offer real protection from scams from AI or just another human trying to take advantage of you. Cybercrime tools are getting better, but your time is better spent improving the person in the mirror.
+**Research.** It's fine to paste a suspicious message into a search field and see what comes back. Just don't treat its reassurance as proof, and strip out your personal details first. Never paste passwords, payment information, or verification codes into an online tool.
+
+None of this is new advice, but most people need to develop new habits that offer real protection from scams whether they come from AI or just another human trying to take advantage of you. Cybercrime tools are getting better, but your time is better spent improving the person in the mirror.
 
 Pick one things and do it today.

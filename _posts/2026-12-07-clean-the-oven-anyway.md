@@ -14,7 +14,7 @@ image: "/images/clean-the-oven-anyway.png"
 {% include image.html url="/images/clean-the-oven-anyway.png" alt="Graphic novel illustration of a man in rubber gloves cleaning an oven in an empty apartment." %}
 
 
-About 20 years ago, I had just did a dry run of data conversion code that executed perfectly except for one record. I looked at the record that failed and instantly knew why it was dropped. I was about to share the good news with my client counterpart when I got tthe news that the project had just been cancelled.
+About 20 years ago, I had just did a dry run of data conversion code that executed perfectly except for one record. I looked at the record that failed and instantly knew why it was dropped. I was about to share the good news with my client counterpart when I got the news that the project had just been cancelled.
 
 It was around 2006, and I was the data conversion lead on a consulting project for a software company moving its sales data out of two legacy systems and into a cloud CRM. I had one junior developer reporting to me, and we were deep in the work when the client announced it was being acquired by a much larger company resulting in the cancellation. 
 

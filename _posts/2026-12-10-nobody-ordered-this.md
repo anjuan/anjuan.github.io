@@ -49,8 +49,6 @@ Here are a few ways to build it.
 
 **Spend AI speed on experiments, not releases.** Point the new speed at learning. Use AI to build three rough prototypes in the time it used to take to build one, put them in front of real customers, and throw away the two that don't land. Cheap code should make it easier to say no, not harder.
 
-**Give everyone the right to ask, "Who's going to pay for this?"** Make it normal, even expected, for an engineer in sprint planning or a designer in a review to ask that question without it sounding like insubordination. Then look at adoption together after launch, and be willing to remove what nobody uses.
+**Give everyone the right to ask, "How do we know customers want this?"** Make it normal, even expected, for an engineer in sprint planning or a designer in a review to ask that question without it sounding like insubordination. Then look at adoption together after launch, and be willing to remove what nobody uses.
 
 The cooks were never the problem. The best kitchens are the ones where the chef walks out to the dining room, watches people eat, and comes back knowing what to make next. AI can make your kitchen faster. Only your people can make sure it's cooking the right thing.
-
-So, when was the last time an engineer on your team sat in on a customer conversation?

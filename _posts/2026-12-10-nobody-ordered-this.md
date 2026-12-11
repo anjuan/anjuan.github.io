@@ -7,7 +7,7 @@ permalink: /blog/nobody-ordered-this/
 categories:
   - Tech
   - Leadership
-excerpt: "Most software features go unused, AI lets teams build the wrong thing faster, and product, design, and engineering deciding together beats any tool."
+excerpt: "AI allows teams to build what no one wants to buy faster than ever. Getting product, design, and engineering to work together beats any tool."
 comments: true
 image: "/images/nobody-ordered-this.png"
 ---

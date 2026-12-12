@@ -34,6 +34,19 @@
 		display: block;
 	}
 
+/* Paint the whole list white so the page behind it can't show through
+   the gaps between items or along the list's transparent border. */
+.site-nav ul.menu {
+		background: #fff;
+	}
+
+/* Drop the desktop underline spacing (3px border + 2px padding) that
+   left a see-through band under each item on mobile. */
+.site-nav .menu > li {
+		border-bottom: 0;
+		padding: 0;
+	}
+
 .site-nav .menu li {
 		display: block;
 		margin: 0;

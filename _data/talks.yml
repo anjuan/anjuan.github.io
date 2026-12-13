@@ -1,0 +1,43 @@
+# Talks shown as tiles on the Talks page (talks.md), in this order.
+#
+# Each tile's picture is a still from the talk's recording. For a talk with a
+# `youtube` video ID, script/talk_images.py saves that video's thumbnail as
+# images/talks/<youtube>.jpg, and the Talk images GitHub Action runs it for
+# you whenever this file changes on master. Until the file exists, the tile
+# loads the thumbnail straight from YouTube. A talk with no `youtube` gets a
+# plain tile with its title on a colored background.
+#
+# Fields:
+#   title      Talk title shown on the tile
+#   url        The talk's own page
+#   youtube    YouTube video ID of the recording used for the tile's still
+#   recording  Where that recording was made (optional, shown under the title)
+#   note       Extra line under the tile, HTML allowed (optional)
+
+- section: Burnout
+  talks:
+    - title: Managing the Burnout Burndown
+      url: /talks/managing-the-burnout-burndown/
+      youtube: BDnWcZobdrA
+      note: 'Presented with <a href="https://aneikasimmons.com/">Dr. Aneika Simmons</a>'
+
+- section: Engineering Leadership
+  talks:
+    - title: Leadership Lessons from the Agile Manifesto
+      url: /talks/leadership-lessons-from-the-agile-manifesto/
+      youtube: bvGLTNrJ5io
+      recording: LeadDev London
+    - title: Technical Leadership Through the Underground Railroad
+      url: /talks/technical-leadership-through-the-underground-railroad/
+      youtube: 9HuvC1ME68I
+      recording: LeadDev Austin
+    - title: "Remotely Operated: Managing Scattered Teams"
+      url: /talks/remotely-operated-managing-scattered-teams/
+      youtube: n2FeCZ26pQk
+
+- section: Inclusion and Diversity
+  talks:
+    - title: Lending Privilege
+      url: /talks/lending-privilege/
+      youtube: hyiMathkUrQ
+      recording: Stretch Conference Budapest

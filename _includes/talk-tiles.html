@@ -1,0 +1,46 @@
+{% comment %}
+  Talks as a grid of tiles, one section per group in _data/talks.yml.
+  Each tile links to the talk's page and shows a still from its recording:
+  the committed copy in images/talks/ when it exists, otherwise YouTube's
+  own thumbnail, otherwise a plain colored tile with the title.
+{% endcomment %}
+<div class="talk-sections">
+{% for group in site.data.talks %}
+  <section class="talk-section" aria-labelledby="talks-{{ group.section | slugify }}">
+    <h2 id="talks-{{ group.section | slugify }}">{{ group.section }}</h2>
+    <ul class="talk-grid">
+    {% for talk in group.talks %}
+      {% assign still = nil %}
+      {% if talk.youtube %}
+        {% assign local_path = "/images/talks/" | append: talk.youtube | append: ".jpg" %}
+        {% assign local = site.static_files | where: "path", local_path | first %}
+        {% if local %}
+          {% assign still = local_path | prepend: site.baseurl %}
+        {% else %}
+          {% assign still = "https://i.ytimg.com/vi/" | append: talk.youtube | append: "/hqdefault.jpg" %}
+        {% endif %}
+      {% endif %}
+      <li class="talk-tile">
+        <a class="talk-tile-link" href="{{ talk.url | prepend: site.baseurl }}">
+          {% if still %}
+          <span class="talk-tile-media">
+            <img src="{{ still }}" alt="" width="640" height="360" loading="lazy" decoding="async">
+            <span class="talk-tile-play" aria-hidden="true"></span>
+          </span>
+          {% else %}
+          <span class="talk-tile-media talk-tile-media--plain" aria-hidden="true">
+            <span class="talk-tile-plain-title">{{ talk.title }}</span>
+          </span>
+          {% endif %}
+          <span class="talk-tile-body">
+            <span class="talk-tile-title">{{ talk.title }}</span>
+            {% if talk.recording %}<span class="talk-tile-meta">Recorded at {{ talk.recording }}</span>{% endif %}
+          </span>
+        </a>
+        {% if talk.note %}<p class="talk-tile-note">{{ talk.note }}</p>{% endif %}
+      </li>
+    {% endfor %}
+    </ul>
+  </section>
+{% endfor %}
+</div>

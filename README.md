@@ -21,4 +21,8 @@ python3 script/post_images.py
 
 Until it runs, a new post still appears in the list using the default image from `default_post_image` in `_config.yml` (or the full-size image if the post has an `image:` line but no thumbnail yet).
 
+## Adding a talk
+
+The Talks page at `/talks/` shows each talk as a tile with a still from its recording. The list lives in `_data/talks.yml`: add the talk's title, its page, and the YouTube ID of the recording to use for the still. The **Talk images** GitHub Action (`.github/workflows/talk-images.yml`) then runs `script/talk_images.py`, which saves that video's thumbnail to `images/talks/` and commits it. Until it does, the tile loads the thumbnail straight from YouTube. A talk with no `youtube:` ID gets a plain tile with its title on a colored background.
+
 I'm not sure this will help with search engine optimization, but, here goes: Anjuan operates at the intersection of business and technology by relentlessly focusing on delivering delight to customers while effectively using engineering resources. He’s currently a Technical Program Manager at Questback. When leading projects, he prefers Agile practices but will choose the right approach for the conditions on the ground. Anjuan works primarily in web application development and contributes to open source projects as often as possible.

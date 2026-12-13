@@ -13,7 +13,7 @@ layout: default
 
   Sections appear in this order and are left out when the page has nothing
   for them: Watch the talk, About this talk, Outline, More recordings,
-  Podcasts, What attendees said, More talks.
+  Podcasts and interviews, What attendees said, More talks.
 {% endcomment %}
 {% assign entry = nil %}
 {% assign entry_group = nil %}
@@ -67,7 +67,7 @@ layout: default
         {% if has_about %}<li><a href="#about">About</a></li>{% endif %}
         {% if page.outline %}<li><a href="#outline">Outline</a></li>{% endif %}
         {% if page.recordings %}<li><a href="#recordings">More recordings</a></li>{% endif %}
-        {% if page.podcasts %}<li><a href="#podcasts">Podcasts</a></li>{% endif %}
+        {% if page.podcasts %}<li><a href="#podcasts">Podcasts and interviews</a></li>{% endif %}
         {% if page.testimonials %}<li><a href="#feedback">What attendees said</a></li>{% endif %}
       </ul>
     </nav>
@@ -182,7 +182,7 @@ layout: default
 
     {% if page.podcasts %}
     <section id="podcasts" class="talk-section" aria-labelledby="podcasts-heading">
-      <h2 id="podcasts-heading">Podcasts</h2>
+      <h2 id="podcasts-heading">Podcasts and interviews</h2>
       <p class="talk-section-intro">Conversations about this talk's ideas.</p>
       <ul class="talk-podcasts">
         {% for pod in page.podcasts %}
@@ -233,7 +233,7 @@ layout: default
 
     <section class="talk-section talk-more" aria-labelledby="more-heading">
       <h2 id="more-heading">More talks</h2>
-      {% include talk-tiles.html exclude=page.url heading_level=3 %}
+      {% include talk-tiles.html exclude=page.url prefer=entry_group limit=3 heading_level=3 %}
       <p class="talk-back"><a href="{{ '/talks/' | prepend: site.baseurl }}">See all talks</a></p>
     </section>
 

@@ -28,6 +28,24 @@ slides: https://speakerdeck.com/anjuan/managing-the-burnout-burndown
 recordings:
   - title: NDC Sydney (virtual)
     youtube: YUEvsk9TzmM
+  - title: NDC Sydney 2024
+    youtube: b14Q8Rzz5Yg
+  - title: NDC Oslo 2022 (keynote)
+    youtube: p0oTrCZ5acE
+  - title: NDC Conferences (keynote)
+    youtube: yl41A7UVrPE
+  - title: Craft Conference 2021, with Dr. Aneika Simmons
+    youtube: NZxuFZNo3YM
+  - title: Heartifacts 2020, with Dr. Aneika Simmons
+    youtube: RjYOEYVAv64
+  - title: Alt::BrightonRuby 2020
+    youtube: f6_G_exwwsg
+  - title: DevConf Live 2020
+    youtube: C0NOI0G1Uxw
+  - title: DevRelCon London 2019
+    youtube: Lji6ApUdE3I
+  - title: LeadDev New York, with Dr. Aneika Simmons
+    youtube: e2dgOfedI3A
 
 podcasts:
   - title: Mays MasterCast
@@ -42,6 +60,10 @@ podcasts:
   - title: Hanselminutes with Scott Hanselman
     player: https://player.simplecast.com/2d123c36-a90d-4372-9caa-bd35cb4a1f08?dark=true
     height: 200
+  - title: "SlashData: Save yourself from burnouts in DevRel"
+    youtube: AgHleiO0sbI
+  - title: "Texas A&M Mays Full-Time MBA: Building Burnout Resistant Teams"
+    youtube: 1Icg0R13-HI
 
 testimonials:
   - event: LeadDev New York

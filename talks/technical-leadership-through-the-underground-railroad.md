@@ -36,4 +36,6 @@ recordings:
     youtube: kopTiMg5u9E
   - title: True University, UC Berkeley
     youtube: EqYb5hJJBvU
+  - title: QCon London 2020
+    youtube: UCtZyfpAPG8
 ---

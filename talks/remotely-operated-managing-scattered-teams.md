@@ -39,7 +39,7 @@ recordings:
 testimonials:
   - event: QCon Plus 2021
     quotes:
-      - text: Great speaker. Nice to hear a recognizable Story with a lot of suggesties and tips.
+      - text: Great speaker. Nice to hear a recognizable story with a lot of suggestions and tips.
       - text: Very easy to follow and practical.
-      - text: Presentation was great and on spot. I really liked how he pointed out that principles of management in office and remote are the same. And then we have to do a little more to make the remote option work, but it can be done successful (pre COVID!!!!) today (in COVID) and beyond.
+      - text: Presentation was great and on spot. I really liked how he pointed out that principles of management in office and remote are the same. And then we have to do a little more to make the remote option work, but it can be done successfully (pre COVID!!!!) today (in COVID) and beyond.
 ---

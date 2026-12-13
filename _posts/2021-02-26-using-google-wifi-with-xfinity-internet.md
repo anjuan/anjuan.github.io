@@ -45,7 +45,7 @@ I used the Google Home app to inspect my wireless network and verify that I was 
 
 ## **Add Ports Via a Switch**
 
-One major reason why I use Google Wifi instead of Google Nest Wifi is the ability to use internet backhaul. The Google Nest nodes don't have any ethernet ports at all so they can only use wireless communication to the router. Every Google Wifi node has two ethernet ports: one for internet into the device and one for internet out of the device. This allows every node to use a wired connection for communicating over the mesh instead of adding overhead to the wireless network.
+One major reason why I use Google Wifi instead of Google Nest Wifi is the ability to use ethernet backhaul. The Google Nest nodes don't have any ethernet ports at all so they can only use wireless communication to the router. Every Google Wifi node has two ethernet ports: one for internet into the device and one for internet out of the device. This allows every node to use a wired connection for communicating over the mesh instead of adding overhead to the wireless network.
 
 Since the xFi's ethernet ports in bridge mode are disabled, I had to find another way to add ethernet ports to my setup. So, I purchased a [5-port gigabit ethernet switch (affiliate link)](https://amzn.to/3svTWkn) which I put between the xFi and the primary Google Wifi router (using port 1 on the switch). I then connected the ethernet cables that led to the other Google Wifi nodes to the other four ports.
 

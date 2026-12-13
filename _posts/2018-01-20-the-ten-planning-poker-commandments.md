@@ -45,7 +45,7 @@ Ideally, the Product Owner is present during the sizing exercise to answer any b
 
 # 8 - “You shall not steal the estimate of another."
 
-It's easy for junior members of the team to not be intimidated by senior members of the team. This is avoided by having all Planning Poker participants reveal their sizes at the same time. However, it's important that everyone stick to the size they've chosen unless they find technical information they had not considered.
+It's easy for junior members of the team to be intimidated by senior members of the team. This is avoided by having all Planning Poker participants reveal their sizes at the same time. However, it's important that everyone stick to the size they've chosen unless they find technical information they had not considered.
 
 # 9 - “You shall not prematurely show your estimate. That is an abomination."
 

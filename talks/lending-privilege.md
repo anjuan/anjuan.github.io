@@ -109,7 +109,7 @@ testimonials:
         url: https://twitter.com/aimee_maree
   - event: OSCON
     quotes:
-      - text: '@anjuan just game a stellar Ignite on lending privilege'
+      - text: '@anjuan just gave a stellar Ignite on lending privilege'
         name: Duane O'Brien
         url: https://twitter.com/DuaneOBrien
       - text: "Lending Privilege by @anjuan at Ignite #OSCON is <3 Using your birth + selected privilege to support others. Can't wait to share this video."

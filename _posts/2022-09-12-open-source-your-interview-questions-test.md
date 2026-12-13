@@ -59,7 +59,7 @@ Your interview questions are a reflection of your values. If you only ask engine
 
 If you make your interview questions public, then you have the opportunity to get feedback on your questions or get proposals for better questions than the ones currently on your list. Interviewing can be a time and resource heavy process, and companies often don't have the bandwidth to regularly assess the quality, effectiveness, and completeness of their questions. Publicizing your questions can be a great force function for making them better.
 
-## **How to Make Your Open Source Your Interview Questions**
+## **How to Open Source Your Interview Questions**
 
 Open sourcing your interview questions is fairly straightforward:
 

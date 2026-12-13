@@ -6,14 +6,14 @@ date: "2022-09-02"
 permalink: /my-favorite-1on1-questions/
 categories:
   - Work
-excerpt: "Effective 1:1 meetings have been a vitally important of my management style for years. Here are my favorite 1:1 questions, and I also include some of the techniques I use to make 1:1s effective relationship and career building experiences."
+excerpt: "Effective 1:1 meetings have been a vitally important part of my management style for years. Here are my favorite 1:1 questions, and I also include some of the techniques I use to make 1:1s effective relationship and career building experiences."
 comments: true
 image: "/images/my-favorite-1on1-questions-banner.jpg"
 ---
 
 {% include image.html url="/images/my-favorite-1on1-questions-banner.jpg" alt="Two people sitting across from each other working on laptops." caption="Photo courtesy of wocintechchat.com" %}
 
-I've led software engineering teams since the 1990s having spent more than a decade at Accenture, followed by a stint at Deloitte, then I experienced the startup life at a few ventures, and now I'm a Staff Engineering Manager at GitHub. There are many practices I use as a manager, but one of my favorites is the 1:1 (also called a "1-on-1", "one one one", or "one to one"). This post includes my favorite 1:1 questions and techniques. But, first, let's start with the basics.
+I've led software engineering teams since the 1990s having spent more than a decade at Accenture, followed by a stint at Deloitte, then I experienced the startup life at a few ventures, and now I'm a Staff Engineering Manager at GitHub. There are many practices I use as a manager, but one of my favorites is the 1:1 (also called a "1-on-1", "one on one", or "one to one"). This post includes my favorite 1:1 questions and techniques. But, first, let's start with the basics.
 
 ## Basics
 
@@ -49,7 +49,7 @@ I like the first 1:1 to be very informal. I usually don't have any agenda and ch
 
 ### **Second 1:1**
 
-The second 1:1 is where I start to get more structured, and start the help my direct get to know me and, hopefully, encourage them to get to start opening up to me. I share the following information about me and then give them time to share the same.
+The second 1:1 is where I start to get more structured, and start to help my direct get to know me and, hopefully, encourage them to get to start opening up to me. I share the following information about me and then give them time to share the same.
 
 * **Pronouns:** he/him/his
 * **Location:** Houston, TX, USA
@@ -67,7 +67,7 @@ If one of my directs is surprised by a promotion outcome or their rewards, then 
 
 Within the first three months of working with a direct, I start asking relationship building questions on the last 1:1 of a month. These are meant to help me better understand the person (not just the role) I'm managing. I usually answer the question first to give them a sense of how to formulate their answer (and also signal that it's safe to share non-work interests).
 
-I've sourced most of these questions (in this section and also this entire post) from Peoplebox's [Ultimate List of One on One Meeting Questions](https://www.peoplebox.ai/t/one-on-one-meeting-template-manager-questions-list). I also selected some from a set of "getting to know you" cards from a restaurant in Houston called [Daily Gather](https://www.dailygather.com/). Here are a list of my favorite relationship building questions (in the rough order I tend to ask them):
+I've sourced most of these questions (in this section and also this entire post) from Peoplebox's [Ultimate List of One on One Meeting Questions](https://www.peoplebox.ai/t/one-on-one-meeting-template-manager-questions-list). I also selected some from a set of "getting to know you" cards from a restaurant in Houston called [Daily Gather](https://www.dailygather.com/). Here is a list of my favorite relationship building questions (in the rough order I tend to ask them):
 
 * **What books are you planning to read in the next 12 months?**
 * **What's your proudest accomplishment?**
@@ -149,7 +149,7 @@ At this point, my directs have formed their initial impressions of me. However, 
 
 ### **After Six Months**
 
-At this point, my directs have a sense of my management style and probably also has confirmed what they like and don't like about it. These questions provide opportunities for my directs to give me vital feedback that I can use to refine how we work together. I also use these questions to identify the hours where my directs will benefit from more direction and coaching from me.
+At this point, my directs have a sense of my management style and probably also have confirmed what they like and don't like about it. These questions provide opportunities for my directs to give me vital feedback that I can use to refine how we work together. I also use these questions to identify the hours where my directs will benefit from more direction and coaching from me.
 
 If my directs don't offer clear responses to these questions or respond with something like "everything is fine.", then I know that I need to invest more in building trust with them. 
 

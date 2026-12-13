@@ -7,7 +7,7 @@ title: Managing the Burnout Burndown
 permalink: /talks/managing-the-burnout-burndown/
 
 description: |-
-  In addition to managing backlogs and burndown charts, software engineers have to follow an ever-changing software landscape, manage team dynamics, and navigate office politics. Developers are, almost by definition, highly capable and strongly driven individuals. These traits are indispensable to success in creating working code, but they are also the very traits that make developers susceptible to burn out. People who can get things done often find themselves overwhelmed by their to-do lists. This talk will provide a framework for reducing burnout and consistently keeping stress levels in a managed state.
+  In addition to managing backlogs and burndown charts, software engineers have to follow an ever-changing software landscape, manage team dynamics, and navigate office politics. Developers are, almost by definition, highly capable and strongly driven individuals. These traits are indispensable to success in creating working code, but they are also the very traits that make developers susceptible to burnout. People who can get things done often find themselves overwhelmed by their to-do lists. This talk will provide a framework for reducing burnout and consistently keeping stress levels in a managed state.
 
 outline:
   - "Burnout in Tech"

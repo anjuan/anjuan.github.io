@@ -71,7 +71,7 @@ However, the conference nicely offered to have my son stream his talk from Houst
 
 I usually don't discuss details of my corporate speaking events because they are usually not open to the public. However, I can share that 2017 provided more opportunities to speak at corporate events than I could have imagined at the start of the year.
 
- As I learned last year, corporate events pay speakers more than conferences, but they also far more likely to be rescheduled or even cancelled. More than half of the corporate events I spoke at last year were rescheduled. However, this flexibility in timing is also a positive because I can find availability in my schedule to accommodate the corporate event organizers. This is not true for conferences which are almost always fixed to dates on the calendar.
+ As I learned last year, corporate events pay speakers more than conferences, but they are also far more likely to be rescheduled or even cancelled. More than half of the corporate events I spoke at last year were rescheduled. However, this flexibility in timing is also a positive because I can find availability in my schedule to accommodate the corporate event organizers. This is not true for conferences which are almost always fixed to dates on the calendar.
 
 ## Summary of 2017
 

@@ -146,7 +146,7 @@ You want to throw them back, right? All of those doubles will be hard to play, a
 
 Few leaders select everyone on their team and even the ones you pick may not meet your expectations. So, it's important to deeply inspect your team and understand each person's strengths and weaknesses. This won't be as obvious as reading a set of domino tiles, but you'll be able to understand what your team can and cannot do if you pay attention.
 
-I've been lucky to lead a lot of teams with high performing individuals, but teams need more than just talented people. Even small teams can have two or more people in conflict with each other, and, as a leader, it's your job to guide that conflict to a conclusion. Also, some teams may have a lot of talent and cohesion, but they engage is wasteful practices that limit what they can do.
+I've been lucky to lead a lot of teams with high performing individuals, but teams need more than just talented people. Even small teams can have two or more people in conflict with each other, and, as a leader, it's your job to guide that conflict to a conclusion. Also, some teams may have a lot of talent and cohesion, but they engage in wasteful practices that limit what they can do.
 
 As a leader, you also have strengths and weaknesses, and you have to be honest with yourself about them. Lead with your strengths and make exercising them a daily part of your leadership style. Supplement your weaknesses by either getting better (if you have a weakness in a core area) or delegating those areas to people who excel in them.
 
@@ -292,7 +292,7 @@ Check this out:
 </html>
 <br>
 
-I've been in this scenario many times. I have big five (5-5) in my hand, but it's the only five I have. I also have a lot of another number (like fours). Do I play big five first and get ten points? No! That would make me unable to play a five for the rest of the game. So, instead of going for the quick money, I play big four (4-4) which sets it as the spinner. More often the not, since I have so many fours, the person going after me won't be able to play.
+I've been in this scenario many times. I have big five (5-5) in my hand, but it's the only five I have. I also have a lot of another number (like fours). Do I play big five first and get ten points? No! That would make me unable to play a five for the rest of the game. So, instead of going for the quick money, I play big four (4-4) which sets it as the spinner. More often than not, since I have so many fours, the person going after me won't be able to play.
 
 ### **Leadership Lesson**
 
@@ -302,7 +302,7 @@ It's hard to say no to opportunities, but you have to determine if the inevitabl
 
 ## **Let's Play!**
 
-{% include image.html url="/images/cairo-dominoes.jpg" alt="Dominoes in Cairo" caption="This is me playing dominoes in Cairo, Egypt in the 1990s. I couldn't speak arabic, but my partner and I killed it. Never play against a guy wearing a scarf with that much confidence." %}
+{% include image.html url="/images/cairo-dominoes.jpg" alt="Dominoes in Cairo" caption="This is me playing dominoes in Cairo, Egypt in the 1990s. I couldn't speak Arabic, but my partner and I killed it. Never play against a guy wearing a scarf with that much confidence." %}
 
 I love playing dominoes, and I've learned a lot about leading teams from the game. Also, if you ever want to play, I usually have a set of tiles not too far away!
 

@@ -38,7 +38,7 @@ As I reviewed proposal after proposal, I began to see a pattern for what made a 
 
 While large conferences seek a variety of topics, most events have a fixed set of subjects they want to explore. After all, if a conference provides a rich table of subjects that attendees would find interesting, then more people will buy tickets which contributes to the bottom line of the conference budget. A sign of a conference that will lose money is seeing several speakers in rooms with just a handful of attendees. One way to avoid this is to select proposals on subjects that people who read through the conference website will find relevant to their work.
 
-I consider the subject criterion based on whether a proposal meets the spirit and theme of the conference. For tightly focused conferences, this is easy. A proposal called, "Extreme Data Analytics in Python" would not be a subject that many attendees at a Docker conference would find interesting. However, "Becoming a Container Polygot: Docker, Kubernetes, Mesos, and CoreOS" would seem much more compelling.
+I consider the subject criterion based on whether a proposal meets the spirit and theme of the conference. For tightly focused conferences, this is easy. A proposal called, "Extreme Data Analytics in Python" would not be a subject that many attendees at a Docker conference would find interesting. However, "Becoming a Container Polyglot: Docker, Kubernetes, Mesos, and CoreOS" would seem much more compelling.
 
 Being good at coming up with titles really helps evaluators determine if your proposal is on a relevant subject matter. However, in my opinion, clear beats cute. If you can't come up with a creative title for your proposal, then make sure your title at least clearly describes the subject of your proposal. You'll just have to refine your idea in the other sections of your submission.
 
@@ -72,12 +72,12 @@ There are many online resources for writing effective bios, but they should at l
 
 Of course, just like resumes, bios often fail to reflect the true capabilities of a person. So, videos are extremely useful for determining how the people who will run the session come across to audiences. Don't worry about the quality of the video. Most evaluators care more about the content of the video and how well you present it. I strongly believe that presentation videos should be included even if the CFP does not explicitly ask for one.
 
-If your proposal includes multiple speakers, then you should includes bios and videos of each speaker. Most proposals provide bios of all speakers, but many try to just include videos of the best speakers in the group (or, the most well known ones).
+If your proposal includes multiple speakers, then you should include bios and videos of each speaker. Most proposals provide bios of all speakers, but many try to just include videos of the best speakers in the group (or, the most well known ones).
 
 # The Benefits of STARS
 
 The STARS criteria provide two main benefits: consistency and balance.
 
-Once the initial excitement about having the honor of influencing the programming for a conference you love wears off, it can be a slog to go through several hundred proposals. The STARS criteria keep me honest by providing a consistent way to evaluate proposals whether I'm starting the first one in my set or are on proposal #171. 
+Once the initial excitement about having the honor of influencing the programming for a conference you love wears off, it can be a slog to go through several hundred proposals. The STARS criteria keep me honest by providing a consistent way to evaluate proposals whether I'm starting the first one in my set or am on proposal #171. 
 
 The STARS criteria also provide a balanced way to evaluate proposals. If you're a popular speaker who sloppily submits a proposal that is not relevant to the conference, should be a 40-minute talk instead of a 4-hour workshop for your ego, and lacks sufficient detail for the committee to recommend, then your submission will suffer under STARS. On the other hand, if you're new to the speaking circuit, but you've put together a thoughtful proposal that is on a highly relevant subject matter, targeted to a core audience of the conference, and clearly explains what that audience will gain from attending your session? The STARS system will reward you for your diligence.

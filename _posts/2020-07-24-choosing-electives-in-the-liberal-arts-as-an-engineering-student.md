@@ -17,7 +17,7 @@ Steve Jobs famously said that part of Apple's ability to create almost magical p
 
 > "It's in Apple's DNA that technology alone is not enough. It's technology married with liberal arts, married with the humanities, that yields the results that make our hearts sing.”
 
-When I was an undergraduate [electrical engineering student at the University of Texas at Austin](http://www.ece.utexas.edu/) in the 1990s, I also realized that "technology alone is not enough". I had a long list of required classes including various types of calculus, circuit analysis, algorithms, computer programming, modern physics, and other deeply technical courses. I enjoyed these classes, but I knew I needed more to become person I wanted to be when I graduated.
+When I was an undergraduate [electrical engineering student at the University of Texas at Austin](http://www.ece.utexas.edu/) in the 1990s, I also realized that "technology alone is not enough". I had a long list of required classes including various types of calculus, circuit analysis, algorithms, computer programming, modern physics, and other deeply technical courses. I enjoyed these classes, but I knew I needed more to become the person I wanted to be when I graduated.
 
 Fortunately, my degree plan also included a few free electives that I could use to select courses from outside the engineering department. I put a lot of thought into which classes to choose. Even at that young age, I didn't want to take easy classes that wouldn't challenge me. However, I also wanted a break from the rigor of my technical classes. I remember reading through the expansive course catalog to see what options would pique my interest and also expand my understanding of the world.
 
@@ -33,7 +33,7 @@ As a leader, this course prepared me to always consider the impact of the produc
 
 ## Black Literature
 
-My Black Literature elective built on my already deep interest in the [Harlem Renaissance](https://www.history.com/topics/roaring-twenties/harlem-renaissance) and the Black Civil Rights movement that formed in high school. My junior and senior major projects in my high school Honor's English courses were on Langston Hughes and Malcolm X.
+My Black Literature elective built on my already deep interest in the [Harlem Renaissance](https://www.history.com/topics/roaring-twenties/harlem-renaissance) and the Black Civil Rights movement that formed in high school. My junior and senior major projects in my high school Honors English courses were on Langston Hughes and Malcolm X.
 
 This college level course exposed me to other writers and poets from the United States but also from the African continent. It expanded my understanding of the beauty of my people's struggle and how words can channel the often untold truths of our lives.
 

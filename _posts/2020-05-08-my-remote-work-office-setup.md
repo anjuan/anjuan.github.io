@@ -6,7 +6,7 @@ date: "2020-05-04"
 permalink: /blog/my-remote-work-office-setup/
 categories:
   - Remote Work
-excerpt: "Here's the lowdown on my remote office setup.."
+excerpt: "Here's the lowdown on my remote office setup."
 comments: true
 image: "/images/remote-office-header.jpg"
 ---
@@ -17,13 +17,13 @@ I've worked remotely on and off for several years, and I've been lucky to work f
 
 I'm in Zoom meetings for work several hours each day, and I also do a fair amount of speaking at virtual conferences. That means I appear on other people's screens quite often, and I regularly get asked about my remote office setup. The feedback I've generally received is that my audio and video are notable for their clarity and crispness. This high quality is due to the investments I've made into building out my home office, and I'm going to share what I think makes my configuration so great. Since so many people are still trying to figure out how to work from home, my hope is that this post is a guide for the things that will make working remotely a great experience.
 
-I should add that I've worked for a few companies over the years that provided a stipend for kitting out my remote office. So, I'm fully aware of how much financial privilege that's been provided to me. However, I hope this article gives everyone at least an idea of the types of gear that can use to upgrade your remote experience, and individual budgets can be adjusted accordingly.
+I should add that I've worked for a few companies over the years that provided a stipend for kitting out my remote office. So, I'm fully aware of how much financial privilege that's been provided to me. However, I hope this article gives everyone at least an idea of the types of gear that you can use to upgrade your remote experience, and individual budgets can be adjusted accordingly.
 
 ## The Location of My Office in My Home
 
 {% include image.html url="/images/mclaran-first-floor.gif" alt="McLaran Layout" caption="My remote office is in the room marked 'Study' on this floor plan." %}
 
-My wife and I purchased our current home in 2014, and it came with a nice office (called "Study" in the floor plan above) on the first floor of the northwest corner of the house. Two things to note about the image above is that my house faces north and the actual build of our house is a mirror image of the floor plan you see. So, the north side of my house is at the bottom of the image, and you take a right turn from the main entrance to enter my office.
+My wife and I purchased our current home in 2014, and it came with a nice office (called "Study" in the floor plan above) on the first floor of the northwest corner of the house. Two things to note about the image above are that my house faces north and the actual build of our house is a mirror image of the floor plan you see. So, the north side of my house is at the bottom of the image, and you take a right turn from the main entrance to enter my office.
 
 The builder's floor plan called for the West Wall of the study to just be a regular wall with no windows. However, my wife thought that would result in a room that was too dark so she had the bright idea of adding three windows. I can tell you that she was absolutely right, and I'm so glad we went with her idea. You'll see those three windows later in this post.
 
@@ -104,8 +104,8 @@ The circular desk beneath my wife's picture is a place to put random items that 
 
 | Letter | Description |
 |:-----:|:--------------------|
-| Ⓐ     |  [Inkeltech Ring Light (18 inch, 60 W), Adjustable 3000-6000 K Color Temparature](https://amzn.to/2WHtk1J)            |
-| Ⓑ     |   [Dell Computer Ultrashrp 24.-Inch LED Monitor](https://amzn.to/3du1ZH8)               |
+| Ⓐ     |  [Inkeltech Ring Light (18 inch, 60 W), Adjustable 3000-6000 K Color Temperature](https://amzn.to/2WHtk1J)            |
+| Ⓑ     |   [Dell Computer UltraSharp 24.-Inch LED Monitor](https://amzn.to/3du1ZH8)               |
 | Ⓒ     |   [Logitech Brio Ultra HD Webcam](https://amzn.to/2WeZtOV)              | 
 | Ⓓ     |  MacBook Pro (Retina, 15-inch, Mid 2015)             |
 | Ⓔ     |  [HP 25-Inch LED Monitor](https://amzn.to/2YSuYA2) |
@@ -183,11 +183,11 @@ You can also see another view of the bench.
 | Ⓖ     |   Fancy Labeling System |
 
 <br>
-The South Wall has what I consider to be my break area. The top of the wall have the various degrees my wife and I have earned over the years. I also have a collection of items (mostly badges) I've collected from being an international speaker.
+The South Wall has what I consider to be my break area. The top of the wall has the various degrees my wife and I have earned over the years. I also have a collection of items (mostly badges) I've collected from being an international speaker.
 
 I have a coffee machine (single serve, unfortunately) to properly caffeinate myself throughout the day, healthy snacks, etc. I've thought about getting a water cooler, but that may be going too far.
 
-The tray with the folders are, to borrow from Star Trek fandom, my own personal [Memory Alpha](https://memory-alpha.fandom.com/wiki/Portal:Main). Each slot stands for a year, and the folders each have 12 dividers. Each folder is meant to hold written letters I received from 1993 to 2003. Those were the years when I received a lot of correspondence starting from my college years to my second year of marriage. I'm slowly sorting and placing those envelopes and letters into the folders. Letters from this decade are particularly precious to me because I stopped getting letters afterwards due to the near ubiquitous use of email for correspondence after 2003.
+The tray with the folders is, to borrow from Star Trek fandom, my own personal [Memory Alpha](https://memory-alpha.fandom.com/wiki/Portal:Main). Each slot stands for a year, and the folders each have 12 dividers. Each folder is meant to hold written letters I received from 1993 to 2003. Those were the years when I received a lot of correspondence starting from my college years to my second year of marriage. I'm slowly sorting and placing those envelopes and letters into the folders. Letters from this decade are particularly precious to me because I stopped getting letters afterwards due to the near ubiquitous use of email for correspondence after 2003.
 
 ## West Wall (Library and Kitchen)
 
@@ -208,7 +208,7 @@ The tray with the folders are, to borrow from Star Trek fandom, my own personal 
 
 The West Wall has my library and kitchen. The top of the wall has those three windows that my wife wisely pushed to get added to the build of our home. I have a statue in each individual window that I initially didn't ascribe any purpose. However, I now think of them as symbols of three ways that humanity has tried to find meaning in life: thought, religion, and glory. These are the things I contemplate when I'm standing at my desk on the other side of the office and thinking through a challenging problem.
 
-The top of the bookshelves have what I call "power ups". These are things that I can look at from my desk when I need some positive vibes. They are a picture of my wife and I from our engagement photos and a photo we took on our wedding day. I also have a hand drawn portrait given as a speaker gift when I spoke at the [Craft Conference](https://craft-conf.com/) in Budapest years ago. This was one of my first international speaking gigs so this drawing reminds me of another significant milestone in my life.
+The top of the bookshelves has what I call "power ups". These are things that I can look at from my desk when I need some positive vibes. They are a picture of my wife and I from our engagement photos and a photo we took on our wedding day. I also have a hand drawn portrait given as a speaker gift when I spoke at the [Craft Conference](https://craft-conf.com/) in Budapest years ago. This was one of my first international speaking gigs so this drawing reminds me of another significant milestone in my life.
 
 The three bookshelves have a hodgepodge of books. They are in desperate need of organizing, but I always have other priorities in my list of things to do. I occasionally turn my webcam around and do video meetings where a bookshelf would make a better backdrop than a map.
 

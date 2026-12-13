@@ -44,9 +44,9 @@ I went on to try several different types of paper based notebooks, and I eventua
 
 {% include image.html url="/images/favorite-paper-journal.jpg" alt="Favorite Paper Journals" caption="Despite not having a wire binding, this is what my favorite paper journal looks like open to a blank set of pages." %}
 
-This [planner and notebook](https://amzn.to/3aPDK4s) (*affiliate link*) was the one the met most of these requirements, and I loved it!
+This [planner and notebook](https://amzn.to/3aPDK4s) (*affiliate link*) was the one that met most of these requirements, and I loved it!
 
-However, the physicality of paper notebooks was also a weakness. I always feared losing my paper notebooks, and that would mean losing months if not years of irreplaceable thoughts. Also, I once lived in an apartment in Houston that was flooded during a hurricane. Not only did a I lose several photo albums, a number of my paper journals were ruined. I still have an innate fear of losing my paper journals due to another natural disaster.
+However, the physicality of paper notebooks was also a weakness. I always feared losing my paper notebooks, and that would mean losing months if not years of irreplaceable thoughts. Also, I once lived in an apartment in Houston that was flooded during a hurricane. Not only did I lose several photo albums, a number of my paper journals were ruined. I still have an innate fear of losing my paper journals due to another natural disaster.
 
 ### Apps and Styli
 
@@ -62,7 +62,7 @@ My experiences with physical and electronic ways to journal weren't optimal, but
 
 * The writing experience had to be close to using a pen and paper.
 * My journal entries should be backed up to the cloud in case of loss or theft.
-* My entries should sync between devices to that I can get to the latest version of my journal entries.
+* My entries should sync between devices so that I can get to the latest version of my journal entries.
 * The application should be easy to use with an intuitive structure for organizing my entries.
 * There should be some basic search function so that I can easily find old entries based on keywords
 * The feature set should not be overwhelming and not have functionality that I didn't need
@@ -77,9 +77,9 @@ I initially used Notability with the same simple styli I used with other apps. H
 
 Writing in the Notability app with an Apple Pencil was almost exactly like writing using a pen and paper. I could focus on writing instead of constantly trying to ignore the nagging feeling that what I was doing didn't feel like writing.
 
-Notability also has an "infinite scroll" approach to pages. That means that you keep writing and the page keeps scrolling as your write. Some note-taking apps force you to go to a new page when you reach the bottom of the current page. I found that to be very distracting since it took away from the writing experience.
+Notability also has an "infinite scroll" approach to pages. That means that you keep writing and the page keeps scrolling as you write. Some note-taking apps force you to go to a new page when you reach the bottom of the current page. I found that to be very distracting since it took away from the writing experience.
 
-You can also chose from a variety of cloud providers to automatically back up your entries in Notability. I use Google Drive, and I like knowing that if I ever lose my iPad, I can always get to my Journal entries in either PDF or Notability's special format.
+You can also choose from a variety of cloud providers to automatically back up your entries in Notability. I use Google Drive, and I like knowing that if I ever lose my iPad, I can always get to my Journal entries in either PDF or Notability's special format.
 
 Notability is very simple to use, and the app creators have resisted the urge to throw every bell and whistle into the app. For example, there are a set number of colors to choose from instead of having a huge number of options to pick from a color wheel. Also, Notability selects and erases based on strokes instead of pixels. So, getting "close enough" works for when you need to manipulate something on the page.
 
@@ -119,7 +119,7 @@ These prompts are great for the days when it's hard to think of something to wri
 
 ## Future Upgrades
 
-I really like using Notability and the Apple Pencil to record my journal entries. It's the combination I've spent years trying to find. However, I do have few ideas for how I want to upgrade my setup.
+I really like using Notability and the Apple Pencil to record my journal entries. It's the combination I've spent years trying to find. However, I do have a few ideas for how I want to upgrade my setup.
 
 ### 12.9-inch iPad Pro (4th Generation)
 
@@ -131,7 +131,7 @@ I'm currently using the first generation Apple Pencil, and I'd like to eventuall
 
 ### Apple Magic Keyboard
 
-I've also been keeping my eye on [Apple's Magic Keyboad](https://amzn.to/35kWgQO) (*affiliate link*). I think it's way too expensive now, but I could see myself buying one when the price eventually goes down. It would be nice to have a keyboard, but I would primarily use it as a protective case and stand for the iPad.
+I've also been keeping my eye on [Apple's Magic Keyboard](https://amzn.to/35kWgQO) (*affiliate link*). I think it's way too expensive now, but I could see myself buying one when the price eventually goes down. It would be nice to have a keyboard, but I would primarily use it as a protective case and stand for the iPad.
 
 ## Finding What Works for You
 

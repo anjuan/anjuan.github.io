@@ -15,7 +15,7 @@ image: "/images/black-slack.png"
 
 As a Black person who has worked in the technology sector for two decades, I can attest to the value of community. When you often find yourself at companies and tech events where no one else looks like you, knowing there is a place where others can relate to you is powerful. Having a community is particularly useful in an industry that has [demonstrated difficulties in hiring people like you](http://www.nytimes.com/2016/02/26/upshot/dont-blame-recruiting-pipeline-for-lack-of-diversity-in-tech.html?_r=0).
 
-There are several [Slack](https://slack.com/) groups for Blacks who work in the technology industry. They all create valuable safe spaces, but each one approaches community in a difference way. Since these are Slack groups, most are closed and require an invite to join. However, several have created signup forms that you can use to get an automatic invite. 
+There are several [Slack](https://slack.com/) groups for Blacks who work in the technology industry. They all create valuable safe spaces, but each one approaches community in a different way. Since these are Slack groups, most are closed and require an invite to join. However, several have created signup forms that you can use to get an automatic invite. 
 
 Here are a few of the Slack groups for Black technologists.
 

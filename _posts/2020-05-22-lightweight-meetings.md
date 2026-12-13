@@ -47,7 +47,7 @@ The facilitator is responsible for making sure the meeting accomplishes its obje
 
 * Schedules the meeting
 * Makes sure the other meeting roles are filled
-* Determine the participants
+* Determines the participants
 * Develops the agenda
 * Provides helpful documentation, links, etc., for participants to read before the meeting
 * Prepares meeting materials
@@ -117,13 +117,13 @@ You’re not finished when the meeting is over. There are tactical things facili
 
 ### Promptly Distribute Meeting Artifacts
 
-It’s important to distribute the artifacts (notes, updated documents, decisions, recordings, etc.) of the meeting as soon as you can. This provides the participates with a fresh reminder of what was done in the meeting. It also quickly makes the information available for anyone who couldn’t attend the meeting.
+It’s important to distribute the artifacts (notes, updated documents, decisions, recordings, etc.) of the meeting as soon as you can. This provides the participants with a fresh reminder of what was done in the meeting. It also quickly makes the information available for anyone who couldn’t attend the meeting.
 
 We work in a fast paced environment where things change quickly. That means that information can get stale very quickly. So, keep your meeting information as fresh as possible by getting it out as soon as possible.
 
 ### Give Time Back
 
-Some argue that a meeting should alway start on time, but that's not always practical. You'll have some participants that are always early and some that are always late. So, start the meeting when the right people are present. Since you should only invite people who are essential for the meeting to be successful, that means you'll probably have to wait until all of the people you invited show up.
+Some argue that a meeting should always start on time, but that's not always practical. You'll have some participants that are always early and some that are always late. So, start the meeting when the right people are present. Since you should only invite people who are essential for the meeting to be successful, that means you'll probably have to wait until all of the people you invited show up.
 
 However, you should try to give people time back at the end of the meeting. For a 30 minute meeting, try to end 5 minutes early. For a 60 minute meeting, try to end 10 minutes early. Ending early gives participants a chance to take a break before their next meeting or activity.
 

@@ -31,7 +31,7 @@ This is a sign that the recruiting team and hiring managers may not treat the in
 
 ## Exhausted Employees
 
-Most companies follow the traditional format of an initial phone screen (to make sure you match the impression suggested by your resume), a phone screen with the hiring manager (to get a sense of if you can do the job), and then an office visit (to see how you interact with your potential new colleagues). I've had a number of office visits in my career, and I have, on more than one occasion, noticed an employee who seems totally exhausted (e.g., blood shot eyes, excessive yawning, and general lethargy).
+Most companies follow the traditional format of an initial phone screen (to make sure you match the impression suggested by your resume), a phone screen with the hiring manager (to get a sense of if you can do the job), and then an office visit (to see how you interact with your potential new colleagues). I've had a number of office visits in my career, and I have, on more than one occasion, noticed an employee who seems totally exhausted (e.g., bloodshot eyes, excessive yawning, and general lethargy).
 
 What was particularly shocking in these cases was that most of the other employees didn't seem to notice the fraught state of their colleague. If you see an employee who seems on the verge of collapse during the interview process, that's a sign that overwork and exhaustion are acceptable experiences for employees even when the company is trying to present itself in the best light.
 
@@ -51,7 +51,7 @@ A last minute cancellation by a member of the executive team may indicate that t
 
 Office visits occasionally include an interview with a panel of employees. This gives multiple people the opportunity to assess you at the same time. It's a major red flag if, during the panel interview, one or more members work on their laptops or mobile phones. While it's possible that these devices are being used to take notes, you can normally tell if that's the case based on the frequency of eye contact being given and their general level of engagement.
 
-This behavior could be a sign that employees of the company are so overworked that they cannot be fully present when a candidate for employment is before them. This may an indicator that you won't be treated with respect if you join the organization.
+This behavior could be a sign that employees of the company are so overworked that they cannot be fully present when a candidate for employment is before them. This may be an indicator that you won't be treated with respect if you join the organization.
 
 ## Conclusion
 

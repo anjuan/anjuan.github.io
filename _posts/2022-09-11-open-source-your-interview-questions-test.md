@@ -21,7 +21,7 @@ Being interviewed is hard. Often, we are being asked complicated questions by st
 
 Most companies conduct interviews to select the best people to fill their open roles. Since hiring processes are expensive and can have long cycles, it makes sense to reduce as much friction as possible. I believe that making your interview questions public can add significant effectiveness and efficiency to your hiring processes. More importantly, I think that your hiring process will become more accessible, inclusive and fair.
 
-I've worked in the software development industry for my entire career (almost 25 years), and I'm very familiar with the types of interviews in that industry. This includes the initial pre-screen (usually done by HR), a "person" screen, and technical test that's either done in person or as a take home exercise. Manager roles usually have questions around people management and Product and Design roles usually have a case study presentation. I think all of these types of questions can be made public.
+I've worked in the software development industry for my entire career (almost 25 years), and I'm very familiar with the types of interviews in that industry. This includes the initial pre-screen (usually done by HR), a "person" screen, and a technical test that's either done in person or as a take home exercise. Manager roles usually have questions around people management and Product and Design roles usually have a case study presentation. I think all of these types of questions can be made public.
 
 ## **Reasons to Make Your Interview Questions Public**
 
@@ -35,7 +35,7 @@ If candidates know the questions in advance, then they can tailor their backgrou
 
 ### **Level the Playing Field**
 
-I already mentioned that candidates can find company interview questions by searching repositories or talking to people who have been through the process. They can also hire interviewing coaches or consultants who can provide company interview questions and how to answer them. However, these methods are often easier to employ by candidates who have a lot of privilege. A single parent who works a job without a lot of flexibly probably won't have time to do extensive searches through online interview question banks. Also, knowing people who have been through the interview process is usually a function of being in the same demographic group as the people who already work at the company.
+I already mentioned that candidates can find company interview questions by searching repositories or talking to people who have been through the process. They can also hire interviewing coaches or consultants who can provide company interview questions and how to answer them. However, these methods are often easier to employ by candidates who have a lot of privilege. A single parent who works a job without a lot of flexibility probably won't have time to do extensive searches through online interview question banks. Also, knowing people who have been through the interview process is usually a function of being in the same demographic group as the people who already work at the company.
 
 Some people don't like providing off-the-cuff answers so they may struggle when a question is posed to them. They may think "I don't know the answer" and, therefore, not give one instead of sharing what they know. Women are often socialized to not feel qualified if they don't know all of the answers, and this results in fewer women making it through interview processes.
 
@@ -43,7 +43,7 @@ If you want to create a hiring process that doesn't further privilege the privil
 
 ### **Better Support Neurodiversity**
 
-Some candidates my be neurodiverse meaning that they have ways of thinking that are often diagnosed as autism, dyslexia, attention deficit hyperactivity disorder (ADHD), Tourette Syndrome, etc. These candidates can have difficulty focusing or may struggle to articulate complex concepts in new environments. Providing the interview questions in advance can help these candidates demonstrate their alignment with your needs.
+Some candidates may be neurodiverse meaning that they have ways of thinking that are often diagnosed as autism, dyslexia, attention deficit hyperactivity disorder (ADHD), Tourette Syndrome, etc. These candidates can have difficulty focusing or may struggle to articulate complex concepts in new environments. Providing the interview questions in advance can help these candidates demonstrate their alignment with your needs.
 
 ### **Go Beyond "Right" and "Wrong" Answers**
 
@@ -53,7 +53,7 @@ I prefer to ask questions that see how the candidate thinks about problems. Thes
 
 ### **Broadcast Your Values**
 
-You interview questions are a reflection of your values. If you only ask engineers questions about writing code and not about how they work in teams, then that tells candidates a lot about your priorities. Making your interview questions public is a great way to let the market know what's really important to your organization.
+Your interview questions are a reflection of your values. If you only ask engineers questions about writing code and not about how they work in teams, then that tells candidates a lot about your priorities. Making your interview questions public is a great way to let the market know what's really important to your organization.
 
 ### **Get Better Interview Questions**
 
@@ -65,13 +65,13 @@ Open sourcing your interview questions is fairly straightforward:
 
 ### **Choose a Location for Your Question Bank**
 
-Most companies already have an internal list of questions (often called a "question bank"). You can take this existing list and put it in a publicly accessible location. I have some bias, but GitHub is a great place to put your question bank. You can also add the questions to the pages of your website that discusses careers and hiring.
+Most companies already have an internal list of questions (often called a "question bank"). You can take this existing list and put it in a publicly accessible location. I have some bias, but GitHub is a great place to put your question bank. You can also add the questions to the pages of your website that discuss careers and hiring.
 
 ### **Share the Question Bank**
 
 Once you've placed your question bank in a public place, you need to make sure that candidates can find it. A great place to put the link is in the emails that companies send to candidates informing them that they have made it to the interview phase of the hiring process.  You can also place the link in the job description for each role or make them part of the application process.
 
-If putting all of your interview questions out at once seems daunting, you can follow a process of "progressive revelation". By that, I mean you can send the link to the initial screen for people who make it that stage. However, only the candidates that pass the initial screen get the questions to the next stage. You can continue to parcel out the questions as people progress through your process.
+If putting all of your interview questions out at once seems daunting, you can follow a process of "progressive revelation". By that, I mean you can send the link to the initial screen for people who make it to that stage. However, only the candidates that pass the initial screen get the questions to the next stage. You can continue to parcel out the questions as people progress through your process.
 
 ### **Companies That Have Open Sourced Their Interview Questions**
 

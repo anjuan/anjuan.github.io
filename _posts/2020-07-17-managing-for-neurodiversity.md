@@ -11,7 +11,7 @@ comments: true
 image: "/images/managing-for-neurodiversity.jpg"
 ---
 
-{% include image.html url="/images/managing-for-neurodiversity.jpg" alt="Rubix Cube" caption="Photo by Imran Bangash on Unsplash" %}
+{% include image.html url="/images/managing-for-neurodiversity.jpg" alt="Rubik's Cube" caption="Photo by Imran Bangash on Unsplash" %}
 
 I'm passionate about being an inclusive leader. I invest a lot of my leadership style into creating team environments that are welcoming to everyone. Most people understand inclusion as creating a sense of belonging for everyone regardless of race, gender, physical ability, sexual orientation, religion, age, and other characteristics. However, making space for people whose brains work in different ways is a fairly new way of thinking about inclusion.
 
@@ -35,7 +35,7 @@ Your team member has difficulty focusing on one thing for a sustained period of 
 
 ### **Remediation: An Ordered Backlog and Limit WIP**
 
-A common practice in Agile software development is having a product backlog sorted in priority order that informs the work of the development team. The work is often displayed on a "board" where it moves from various states like "Not Started", "In Progress", "In Peer Review", "QA", and "Done". To keep work flowing, many Agile teams put "Work in Progress" (WIP) limit on each column. This makes sure that only a certain number of items can be each state. If a column is at its WIP limit, then the team swarms to unblock things downstream.
+A common practice in Agile software development is having a product backlog sorted in priority order that informs the work of the development team. The work is often displayed on a "board" where it moves from various states like "Not Started", "In Progress", "In Peer Review", "QA", and "Done". To keep work flowing, many Agile teams put a "Work in Progress" (WIP) limit on each column. This makes sure that only a certain number of items can be in each state. If a column is at its WIP limit, then the team swarms to unblock things downstream.
 
 Even if you aren't practicing Agile software development, using the concepts of an ordered backlog and WIP limits can be a powerful way to manage tasks. Provide a list of things for your team member to work on and make sure they are in priority order. Make sure they know that an item has to be completed before the next one can be started.
 
@@ -49,7 +49,7 @@ Your team member has trouble tuning out the external environment. They tend to b
 
 ### **Remediation: Environment Design**
 
-Create an environment that limits distractions. If possible, position this person in a part of the office that has low traffic and a door that can be closed. Also, suggest that they remove distractions by silencing notifications and using a separate computer for things like email, chat. etc.
+Create an environment that limits distractions. If possible, position this person in a part of the office that has low traffic and a door that can be closed. Also, suggest that they remove distractions by silencing notifications and using a separate computer for things like email, chat, etc.
 
 ### **How This Helps the Entire Team**
 

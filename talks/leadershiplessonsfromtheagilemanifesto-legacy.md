@@ -14,7 +14,7 @@ permalink: /my-talks/leadershiplessonsfromtheagilemanifesto/
 
 ## Abstract
 
-Whether you’re a Tech Lead, Engineering Manager, or Project Manager for an engineering team, you probably weren’t handed an instruction manual when you were given your first team to lead. This talk will show you how to apply the principles in the Manifesto Agile Manifesto to become a better leader.
+Whether you’re a Tech Lead, Engineering Manager, or Project Manager for an engineering team, you probably weren’t handed an instruction manual when you were given your first team to lead. This talk will show you how to apply the principles in the Agile Manifesto to become a better leader.
 
 ## Description
 
@@ -26,7 +26,7 @@ This session will help attendees understand the principles behind the Manifesto 
 
 * The Hero-Developer’s Journey
 * Remembering the Revolution
-* Individuals and Interactions: Preserve Dignity and All Costs
+* Individuals and Interactions: Preserve Dignity at All Costs
 * Working Software: Working Always Ships Faster than Perfect
 * Customer Collaboration: Customers Trust Colleagues, Not Contracts
 * Responding to Change: Don’t Fear Surprises, Fear Inflexibility

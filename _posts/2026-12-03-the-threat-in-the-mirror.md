@@ -30,7 +30,7 @@ Then I searched online and found that it was a well-known scam, so I hung up. I 
 
 Notice what that scam used. No AI. No hacking. Just my home address, a little fear, and a lot of official-sounding numbers. Real courts send jury summonses by mail, and [the federal courts](https://www.uscourts.gov/news/2017/06/08/scams-target-citizens-false-jury-service-claims) warn that they don't call demanding payment or personal information. The caller didn't need to break into anything. He just needed a piece of personal information and to keep me on the phone.
 
-When something sounds urgent, don't panic. The big attacks that knock banks, hospitals, and government services offline mostly target large organizations. For most of us, the main risk is being caught offguard with our defensives down. So, here's how you can turn the person in the mirror from your biggest risk into your best defense.
+When something sounds urgent, don't panic. The big attacks that knock banks, hospitals, and government services offline mostly target large organizations. For most of us, the main risk is being caught off guard with our defenses down. So, here's how you can turn the person in the mirror from your biggest risk into your best defense.
 
 **Slow down.** Urgency is an attacker's favorite tool, because that's when an email, text, or voice message offering "help" or a refund feels believable. Judge a message by what it asks you to do, not by the danger it describes. Telling you to move fast and requests for your login/password are the red flags. If something looks like it came from a site you use, don't use the link. Open the official app or call an official contact number. If a call scares you, that's your cue to hang up and call the agency back at a number you look up yourself.
 
@@ -46,4 +46,4 @@ When something sounds urgent, don't panic. The big attacks that knock banks, hos
 
 None of this is new advice, but most people need to develop new habits that offer real protection from scams whether they come from AI or just another human trying to take advantage of you. Cybercrime tools are getting better, but your time is better spent improving the person in the mirror.
 
-Pick one things and do it today.
+Pick one thing and do it today.

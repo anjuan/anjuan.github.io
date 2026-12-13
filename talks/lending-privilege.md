@@ -7,7 +7,7 @@ title: Lending Privilege
 permalink: /talks/lending-privilege/
 
 abstract: |-
-  Diversity and inclusion have become hot topics, but you may not know how you can make a difference. This talk will help you understand that, no matter your background, you have some form of privilege and can lend it to to create a more fair and equitable world for everyone.
+  Diversity and inclusion have become hot topics, but you may not know how you can make a difference. This talk will help you understand that, no matter your background, you have some form of privilege and can lend it to create a more fair and equitable world for everyone.
 
 description: |-
   Privilege is access to societal and economic benefits based on characteristics you possess. The most well understood forms of privilege are birth privileges like racial, gender, and physical privilege, but there are also selected privileges like religion, education, and career.

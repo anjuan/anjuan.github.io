@@ -13,7 +13,7 @@ image: "/images/lead-dev-live.jpg"
 
 {% include image.html url="/images/lead-dev-live.jpg" alt="LeadDev Live on Screen" caption="A LeadDev Live attendee tweeted this picture showing the live feed and the conversation in Slack." %}
 
-I've taking part in a series of conferences called The Lead Developer (“LeadDev”) for several years. The conference is normally an in-person event in four cities throughout the year: New York City, London, Berlin, and Austin. The LeadDev New York event was scheduled for early April 2020  was and expected to draw more than 800 attendees. However, in the wake of the rapid global spread of novel coronavirus, the organizers made the difficult decision in early March to cancel the conference in NYC. However, they pivoted to a free online experience called [LeadDev Live](https://live.theleaddev.com/) which drew 10,000 registrations and thousands of people watched online. By some measures, LeadDev Live was more successful than what would have been achieved by the original LeadDev New York event.
+I've taken part in a series of conferences called The Lead Developer (“LeadDev”) for several years. The conference is normally an in-person event in four cities throughout the year: New York City, London, Berlin, and Austin. The LeadDev New York event was scheduled for early April 2020 and was expected to draw more than 800 attendees. However, in the wake of the rapid global spread of novel coronavirus, the organizers made the difficult decision in early March to cancel the conference in NYC. However, they pivoted to a free online experience called [LeadDev Live](https://live.theleaddev.com/) which drew 10,000 registrations and thousands of people watched online. By some measures, LeadDev Live was more successful than what would have been achieved by the original LeadDev New York event.
 
 ## Lessons Learned
 
@@ -23,9 +23,9 @@ I was invited to be co-host for LeadDev Live, and I received a behind-the-scenes
 
 * **Live Panels:** The panels were conducted live, and this allowed the event to be interactive. The panels covered topics relevant to the themes of the conference. There were dedicated Slack channels that handled audience Q&A after each panel.
 
-* **Look and Feel:** The event could have easily felt like a disjointed collection of online videos filmed by a few dozen people. However, by editing the videos, coaching the hosts and panelists to adjust their cameras to have similar framing, and other methods, the experience felt like a classic LeadDev event even though it was done in an unprecedented way. I think GDO can dos something similar.
+* **Look and Feel:** The event could have easily felt like a disjointed collection of online videos filmed by a few dozen people. However, by editing the videos, coaching the hosts and panelists to adjust their cameras to have similar framing, and other methods, the experience felt like a classic LeadDev event even though it was done in an unprecedented way. I think GDO can do something similar.
 
-* **Backup Content:** The organizers selected videos from past conferences to play in the event of a major technical difficulty. This allowed the audience to view quality content while the technical team scrambled to devise a solution. They also recorded testimonials from attendees at pasts events to provide additional buffer content.
+* **Backup Content:** The organizers selected videos from past conferences to play in the event of a major technical difficulty. This allowed the audience to view quality content while the technical team scrambled to devise a solution. They also recorded testimonials from attendees at past events to provide additional buffer content.
 
 * **On Demand Access:** The registrations let the event organizers know to expect an international audience, and the event had to be presented across all time zones. Viewers could watch the sessions live or access the recordings later in an asynchronous manner.
 

@@ -23,7 +23,7 @@ We approached setting our kids up to successfully learn online based on what I'v
 
 The learning environment you create for your kids is a critical part of their ability to navigate this new version of school. You want to maximize their virtual experience while removing any distractions that will make it hard for them to focus.
 
-We're fortunate to live in a house that has an area called a "learning center" upstairs. When ours kids went to school, this part of the house wasn't used very much. Now that they will start learning online every day,we've transformed it into a key part of their education experience.
+We're fortunate to live in a house that has an area called a "learning center" upstairs. When our kids went to school, this part of the house wasn't used very much. Now that they will start learning online every day, we've transformed it into a key part of their education experience.
 
 ### Internet
 
@@ -53,13 +53,13 @@ We went further and ordered some light therapy lamps (also called "[Seasonal Aff
 
 ### Invest in Quality Equipment
 
-You'll want to get the best possible equipment for your teens. That includes the computer, keyboard, mouse, monitor, and microphone they'll use ever school day. We also recommend getting a secondary monitor for each student since that provides one monitor for video calls and another monitor for doing work.
+You'll want to get the best possible equipment for your teens. That includes the computer, keyboard, mouse, monitor, and microphone they'll use every school day. We also recommend getting a secondary monitor for each student since that provides one monitor for video calls and another monitor for doing work.
 
 It's easy to spend a **lot** of money buying equipment for your teens to use at home. However, compared to even a decade ago, computing power is relatively cheap. You may even have old computer equipment around your house that you can re-purpose and use. You can also buy what your budget allows for now and then upgrade later.
 
 ## Minimize Distractions
 
-When school starts for my teens, we'll collect their phones and the power cords of the gaming consoles the night before every school day. That guarantees that ours teens won't be tempted to play on their phones or get in a few rounds on a video game when they're supposed to be learning.
+When school starts for my teens, we'll collect their phones and the power cords of the gaming consoles the night before every school day. That guarantees that our teens won't be tempted to play on their phones or get in a few rounds on a video game when they're supposed to be learning.
 
 We even recommend keeping video game consoles and other distractions out of the room where your teens will be learning. That will reduce the risk of them even thinking about how to finish that new version of *Fortnite* when they should be listening to their teacher.
 
@@ -67,7 +67,7 @@ We even recommend keeping video game consoles and other distractions out of the 
 
 Your teens will need to over-communicate with their teachers and peers. When you don't occupy the same physical space with someone, then you don't get the non-verbal communication visuals that humans subconsciously use to process tone and intent.
 
-Your teens should send a weekly check-in email to their teachers. They will resist doing this, but you should insist that they do it. This is just a quick email summarizing what your teens have learned that week and make sure that haven't missed anything.
+Your teens should send a weekly check-in email to their teachers. They will resist doing this, but you should insist that they do it. This is just a quick email summarizing what your teens have learned that week and make sure that they haven't missed anything.
 
 ## Social
 
@@ -75,7 +75,7 @@ There are all kinds of social cues that are missed when you're remote from other
 
 ### Hygiene
 
-Your teens may wonder what's the point, but they need to shower, put on deorderant, brush their teeth, comb their hair, and tend to the same rules of hygiene they followed when they went to school. First, this helps them mentally prepare for learning. Second, their siblings will appreciate it. If you have an only child, then **you'll** appreciate it when you walk past the learning area you've set up in your home.
+Your teens may wonder what's the point, but they need to shower, put on deodorant, brush their teeth, comb their hair, and tend to the same rules of hygiene they followed when they went to school. First, this helps them mentally prepare for learning. Second, their siblings will appreciate it. If you have an only child, then **you'll** appreciate it when you walk past the learning area you've set up in your home.
 
 ### Dress
 
@@ -97,7 +97,7 @@ Time management is a critical life skill, and learning from home is a great oppo
 
 ### Ease into the Day
 
-Don't let your kids roll out of bed and immediately login to their first virtual class. It's important that they have some ritual before they start their school day. This could be as simple as eating breakfast or, if safe to do so, taking a walk around the block.
+Don't let your kids roll out of bed and immediately log in to their first virtual class. It's important that they have some ritual before they start their school day. This could be as simple as eating breakfast or, if safe to do so, taking a walk around the block.
 
 ### Class Hours
 
@@ -117,7 +117,7 @@ Your teens need to get in study groups. This is a great practice that will help 
 
 ### After Action Review
 
-Check-in with your teens at the end of each day. They should let you know the highlights of what happened and also share any issues they need your help to resolve. We make the daily check-in a requirement for getting their phones and game console power cords back. This incentivizes them to come to us for the check-in (instead of trying to hunt them down).
+Check in with your teens at the end of each day. They should let you know the highlights of what happened and also share any issues they need your help to resolve. We make the daily check-in a requirement for getting their phones and game console power cords back. This incentivizes them to come to us for the check-in (instead of trying to hunt them down).
 
 ## Manage Expectations
 

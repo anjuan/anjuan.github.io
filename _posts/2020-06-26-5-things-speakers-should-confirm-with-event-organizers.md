@@ -27,7 +27,7 @@ However, there have been times when I'm asked to put a spin on my talk. For exam
 
 Again, this may seem obvious, but the date and time of the presentation is crucial to confirm up front. I sometimes get speaking opportunities in rapid succession, and I have an entire document that I use to track them. It's also important to make sure to remember that event organizers talk about time relative to their *local time* rather than your home timezone.
 
-For international events, I also make check to see if there are any major holidays in the country I'm visiting close to the time of the event. It's possible that finding a hotel or even flying into the country can be difficult or impossible if a major local holiday is going on. This information helps me book my travel in an informed way.
+For international events, I also check to see if there are any major holidays in the country I'm visiting close to the time of the event. It's possible that finding a hotel or even flying into the country can be difficult or impossible if a major local holiday is going on. This information helps me book my travel in an informed way.
 
 ## 3 - Location
 
@@ -39,7 +39,7 @@ I'll often pull up Google Street View just to make sure I have a visual picture 
 
 You'll need to confirm the audio setup used by the venue in the room where you'll be speaking. Most places will have a standard setup with a podium and a big projector behind you that will show your slides. However, what connector do you need to hook your laptop to their system? Will you even need your laptop at all because they will provide one for you? Will a clicker be provided, too?
 
-I personally prefer to use my own equipment (laptop,clicker, etc.) because it removes variables and reduces risk. I rehearse using my own equipment, and I know it works. There's a lot of uncertainty if I use someone else's gear.
+I personally prefer to use my own equipment (laptop, clicker, etc.) because it removes variables and reduces risk. I rehearse using my own equipment, and I know it works. There's a lot of uncertainty if I use someone else's gear.
 
 ## 5 - Sensitive Subjects
 
@@ -47,4 +47,4 @@ Whether you're speaking to tech communities at conferences or employees at corpo
 
 ## Conclusion
 
-These five items are critical things speakers need to confirm with event organizers far in advance, but there are many more details you'll need to nail down. I've open sourced on GitHub the [speaker agreement template](https://github.com/anjuan/speaker-agreement) (written in LaTeX) that I use to align with the needs of the event. This is document is extremely useful for making sure you and the event organizers are on the same page.
+These five items are critical things speakers need to confirm with event organizers far in advance, but there are many more details you'll need to nail down. I've open sourced on GitHub the [speaker agreement template](https://github.com/anjuan/speaker-agreement) (written in LaTeX) that I use to align with the needs of the event. This document is extremely useful for making sure you and the event organizers are on the same page.

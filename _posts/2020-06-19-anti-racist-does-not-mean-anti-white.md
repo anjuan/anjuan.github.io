@@ -15,7 +15,7 @@ image: "/images/anti-racist-does-not-mean-anti-white-header.jpg"
 
 I'm glad to see continued energy around the Anti-Racist movement, especially in the tech industry. However, I want to address something that's probably in the back of a lot of people's minds:
 
-"If we help Black people, then what will that take away from White people?
+"If we help Black people, then what will that take away from White people?"
 
 Few people would say that out loud, but I know people are thinking it. It's similar to what I heard people say early in my career when I championed women in tech:
 

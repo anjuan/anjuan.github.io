@@ -15,7 +15,7 @@ image: "/images/myths-about-public-speakers-header.jpg"
 
 I've been lucky to have created a successful secondary career as a public speaker. I've given talks from Los Angeles to London and from Boston to Bogotá. I love getting on stage and taking the audience on the journey of my talk.
 
-Since speaking in public is consistently ranked as one of people's greatest fears, public speakers have an aura of mystique. This causes people to view us as a separate class of human beings. While this perception may feel nice sometimes, it can make it hard for people to try their hand at public speaking since it seems so extraordinary. .However, we're regular people just like the folks in the audience. So, I want to dispel some of the myths about public speakers that can keep people from taking the stage.
+Since speaking in public is consistently ranked as one of people's greatest fears, public speakers have an aura of mystique. This causes people to view us as a separate class of human beings. While this perception may feel nice sometimes, it can make it hard for people to try their hand at public speaking since it seems so extraordinary. However, we're regular people just like the folks in the audience. So, I want to dispel some of the myths about public speakers that can keep people from taking the stage.
 
 **Disclaimer:** This post is written from the perspective of speakers who primarily speak at tech events while maintaining full time jobs as tech practitioners. Other types of speakers may indeed be magical beings, but we are not.
 
@@ -41,7 +41,7 @@ When it comes to your experiences and your passions, you're the expert, and audi
 
 Speaking is actually a lot of hard work. At any given second on stage, a speaker has to deliver the words that are coming out of their mouth, make sure they're on the right slide, think about what needs to be said next, remember what's on the next slide, scan the audience to see if they are still with you, and keep an eye out for any unexpected bodily functions.
 
-Also, a speaker is probably under the influence of caffeine or some other energy boosting substance when you see them on stage. That's probably because we just got off a light night flight, stayed up late talking to our loved ones assuring them that we would come back, stayed up a few more hours catching up on work, slept a few hours in whatever hotel that was secured by the event organizers, made it to the venue to hop on a work call right before our talk, and dealt with at least one technical disaster right before walking on stage. That twinkle in our eyes is whatever jolt of energy we forced into our bodies a few minutes before you see us.
+Also, a speaker is probably under the influence of caffeine or some other energy boosting substance when you see them on stage. That's probably because we just got off a late night flight, stayed up late talking to our loved ones assuring them that we would come back, stayed up a few more hours catching up on work, slept a few hours in whatever hotel that was secured by the event organizers, made it to the venue to hop on a work call right before our talk, and dealt with at least one technical disaster right before walking on stage. That twinkle in our eyes is whatever jolt of energy we forced into our bodies a few minutes before you see us.
 
 However, you can learn to do the work of speaking. One of the best ways to become comfortable on stage is to rehearse, rehearse, and then rehearse many more times. I have talks I've given countless times, but I always run through them before the next time I have an opportunity to present them. That's what helps speakers seem so at ease. We know exactly what we're going to say and how we're going to say it. That's the benefit of constant practice.
 
@@ -49,7 +49,7 @@ However, you can learn to do the work of speaking. One of the best ways to becom
 
 The number of talks I give varies per year, but, since I post about my talks on social media, people often think that I'm always at speaking events. I think this is because pictures of someone in front of a crowd register in people's minds more than other types of pictures that people post online (food, pets, random beaches around the world, the people they're temporarily dating, etc.).
 
-I do a lot of things other than gives talks on stage. I have a full time job, a marriage, three kids, hobbies, and a ton of responsibilities. I make time to be a public speaker because I'm a teacher at heart. I also think that what I have to say can help people become the best versions of who they are.
+I do a lot of things other than give talks on stage. I have a full time job, a marriage, three kids, hobbies, and a ton of responsibilities. I make time to be a public speaker because I'm a teacher at heart. I also think that what I have to say can help people become the best versions of who they are.
 
 So, you have time to be a speaker! Think about how much time you spend on:
 

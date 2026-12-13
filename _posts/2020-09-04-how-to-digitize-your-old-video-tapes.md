@@ -51,7 +51,7 @@ DV was introduced in 1999, and it's a digital format created by multiple video c
 
 Once I understood the formats, I was able to intelligently organize my tapes. I moved the boxes of tapes from the attic to my home office. I realized that each box had a mix of VHS, Video8, Hi8, and MiniDV tapes. So, I separated all of the tapes into boxes by format (VHS tapes in one box, Video8 tapes in another box, etc).
 
-I then updated the labels on the tape. Thankfully, my wife and I were the ones who originally labeled the tapes so they had pretty good descriptions and usually included the year the recording was made. I just had to make a few updates here and there.
+I then updated the labels on the tapes. Thankfully, my wife and I were the ones who originally labeled the tapes so they had pretty good descriptions and usually included the year the recording was made. I just had to make a few updates here and there.
 
 I then organized the tapes by date so that the oldest tapes were at the front of each box. This was important because older tapes are more susceptible to deterioration, and I wanted to digitize them first.
 
@@ -83,7 +83,7 @@ There are a variety of connectors you can use to connect your video players to y
 
 You're now ready to start digitizing your collection. I recommend using the highest possible video and audio settings in the Elgato video capture software. These tapes are in formats that existed way before high definition video was possible so you want to capture the original recording in the highest possible quality.
 
-I started with oldest tapes in the oldest format (VHS) then did moved on to the newer formats (Video8, then Hi8, and finally MiniDV). I always started with the oldest tapes in each format. My thinking was to start digitizing the videos that were in the most vulnerable states (i.e., oldest in technology and oldest in how much time had elapsed since the original recording).
+I started with the oldest tapes in the oldest format (VHS) then moved on to the newer formats (Video8, then Hi8, and finally MiniDV). I always started with the oldest tapes in each format. My thinking was to start digitizing the videos that were in the most vulnerable states (i.e., oldest in technology and oldest in how much time had elapsed since the original recording).
 
 Keep in mind that you have to digitize each tape in real time. So, if you have a tape with four hours of video, you'll have to play the tape for four hours while it's being digitized. I suggest that you do this overnight. The software makes it easy to trim the part of the digital file that you don't need.
 

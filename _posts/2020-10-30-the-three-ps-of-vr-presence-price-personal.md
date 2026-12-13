@@ -15,7 +15,7 @@ image: "/images/pexels-fauxels-3183164.jpg"
 
 “In photography there is a reality so subtle that it becomes more real than reality.”
 
-Famed photographer Alfred Stieglitz uttered these words to underscore the power of the camera. While we live in a time when cameras are everywhere, Stiglitz began his career in the 19th century when photography was a mere novelty. Photographs were not taken as seriously as other art forms such as paintings, sculptures, and music, and this drove Stieglitz to tirelessly labor for an increased appreciation of the pictures that cameras could produce.
+Famed photographer Alfred Stieglitz uttered these words to underscore the power of the camera. While we live in a time when cameras are everywhere, Stieglitz began his career in the 19th century when photography was a mere novelty. Photographs were not taken as seriously as other art forms such as paintings, sculptures, and music, and this drove Stieglitz to tirelessly labor for an increased appreciation of the pictures that cameras could produce.
 
 We are now seeing the emergence of another medium that struggles to gain the respect accorded to established media forms: virtual reality (VR). While consumers have an embarrassment of riches when it comes to movies, television shows, and video games, VR has yet to present content compelling enough for mass adoption. However, VR is poised to make the leap from novelty to ubiquitous technology far faster and with wider implications than photography.
 
@@ -29,7 +29,7 @@ Presence is a term used to describe the almost overwhelming feeling of “realne
 
 ## **Price**
 
-[Samsung’s Gear VR](https://www.samsung.com/global/galaxy/gear-vr/) demonstrated that VR could be delivered to the masses at an affordable price point. Although a Galaxy phone were required for the Gear VR to work, millions of those headsets were available to consumers, often subsidized by wireless carriers. The Gear VR demonstrated that virtual reality could be priced at a point that anyone who owned a smartphone could afford.
+[Samsung’s Gear VR](https://www.samsung.com/global/galaxy/gear-vr/) demonstrated that VR could be delivered to the masses at an affordable price point. Although a Galaxy phone was required for the Gear VR to work, millions of those headsets were available to consumers, often subsidized by wireless carriers. The Gear VR demonstrated that virtual reality could be priced at a point that anyone who owned a smartphone could afford.
 
 ## **Personal Experiences**
 
@@ -53,11 +53,11 @@ VR will transform the entertainment industry by changing content from passive in
 
 ### **Sports**
 
-Sporting events are now starting to be made available as VR experiences using current technology. However, future uses of VR will revolutionize many aspects of modern athletics. Most sports require the construction of seating areas for spectators ranging in complexity from simple stands to massive stadiums. Providing a way to view sporting events using VR will significantly reduce the investment in building spaces for spectators. Furthermore, the best seats, whether at mid-court or mid-field, will be able to support an almost unlimited number of customers who can all enjoy a premium experience. The sound of the sporting event will be provided by real time surround sound, and users can also chose friends around the world to privately join them during the event. VR will provide the experience of a private suite in an athletic arena to far more people than possible today. It’s also possible that VR will reverse the trend of building progressively bigger stadiums. Eventually, sporting events will require spaces not much bigger than the playing field.
+Sporting events are now starting to be made available as VR experiences using current technology. However, future uses of VR will revolutionize many aspects of modern athletics. Most sports require the construction of seating areas for spectators ranging in complexity from simple stands to massive stadiums. Providing a way to view sporting events using VR will significantly reduce the investment in building spaces for spectators. Furthermore, the best seats, whether at mid-court or mid-field, will be able to support an almost unlimited number of customers who can all enjoy a premium experience. The sound of the sporting event will be provided by real time surround sound, and users can also choose friends around the world to privately join them during the event. VR will provide the experience of a private suite in an athletic arena to far more people than possible today. It’s also possible that VR will reverse the trend of building progressively bigger stadiums. Eventually, sporting events will require spaces not much bigger than the playing field.
 
 ### **Travel**
 
-The travel industry will also be radically changed by VR. Virtually any place on land, sea, or space will be accessible to anyone regardless of their age or level of physically ability. The Grand Canyon, the Eiffel Tower, the Great Pyramids, or even the surface of the Moon can be explored at a price that most consumers can afford. VR may even make space exploration easier by launching rovers with VR recording equipment to places like Mars to map the surface of the planet. These maps will be used to create immersive VR training sessions for astronauts on Earth well before they make the long journey to the Red Planet.
+The travel industry will also be radically changed by VR. Virtually any place on land, sea, or space will be accessible to anyone regardless of their age or level of physical ability. The Grand Canyon, the Eiffel Tower, the Great Pyramids, or even the surface of the Moon can be explored at a price that most consumers can afford. VR may even make space exploration easier by launching rovers with VR recording equipment to places like Mars to map the surface of the planet. These maps will be used to create immersive VR training sessions for astronauts on Earth well before they make the long journey to the Red Planet.
 
 ### **Society and Inclusion**
 

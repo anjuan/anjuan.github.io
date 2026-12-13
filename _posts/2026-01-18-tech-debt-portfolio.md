@@ -15,6 +15,7 @@ image: "/images/tech-debt-portfolio.png"
 
 
 Every senior engineer understands technical debt. We take shortcuts to ship faster, knowing we'll pay interest later. But here's what most of us miss: our careers accumulate debt too, and, unlike code, we can't refactor our past selves.
+
 Think of your career as a codebase. Early on, you moved fast, copying and pasting solutions, learning just enough to be dangerous, saying yes to every project because you needed the experience. That was fine. You were in your own personal startup, validating your product-market fit as an engineer.
 
 But somewhere around the senior level, the technical debt compounds. You're the "JavaScript person" but you've never touched Rust. You're incredible at backend systems but terrified of talking to customers. You can architect complex distributed systems but panic when asked to present to executives. Each gap is like a `// TODO: fix this properly later` comment that you keep skipping over in code reviews.

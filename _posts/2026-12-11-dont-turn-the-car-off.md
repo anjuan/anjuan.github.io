@@ -53,7 +53,7 @@ This is why status pages usually have more than two states. When a website posts
 
 When Google's SRE team [wrote about postmortem action items](https://static.googleusercontent.com/media/sre.google/en//static/pdf/login_spring17_09_lunney.pdf), they sorted the work into kinds of fixes, including items that mitigate the next incident and items that prevent it from happening again. They also named the most common way postmortems fail: "The most common shortcoming is lack of follow-up." The surest way to make sure an action item never gets done, they wrote, is to leave it without an owner.
 
-Ordering the jump box was a good action item. It had an owner (me), a clear definition of done (the car starts tomorrow morning), and a deadline that mattered. It didn't fix the root cause. The repair shop still has to has to provide the appropriate battery for my car. But it made sure the next morning wouldn't turn into another three-hour wait in a parking lot, and it got the car to the people who could fix the real problem.
+Ordering the jump box was a good action item. It had an owner (me), a clear definition of done (the car starts tomorrow morning), and a deadline that mattered. It didn't fix the root cause. The repair shop still has to provide the appropriate battery for my car. But it made sure the next morning wouldn't turn into another three-hour wait in a parking lot, and it got the car to the people who could fix the real problem.
 
 Your postmortems need both kinds of items. The repair item keeps the next incident from hurting as much, and the prevention item keeps it from happening at all. Teams that only write the big prevention items end up with a backlog nobody finishes. Teams that only write the small repair items keep buying jump starters.
 

@@ -7,7 +7,7 @@ permalink: /about/
 <section class="about-hero">
   <div class="about-hero-text">
     <p class="talk-eyebrow">Family first</p>
-    <p class="talk-lede">Hello! Most of the content on this site is about my career in technology, but, if you really want to know what I care about, look no further than my family. No matter whatever level of success I achieve, nothing will be more meaningful or significant to me than my family.</p>
+    <p class="talk-lede">Hello! Most of the content on this site is about my career in technology, but, if you really want to know what I care about, look no further than my family. No matter what level of success I achieve, nothing will be more meaningful or significant to me than my family.</p>
     <p class="talk-actions">
       <a class="talk-button talk-button--primary" href="/contact/">Contact me</a>
       <a class="talk-button" href="/blog/">Read the blog</a>

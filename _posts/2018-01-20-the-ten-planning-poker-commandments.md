@@ -25,11 +25,11 @@ The Definition of Ready is a list of characteristics, agreed upon by the Scrum D
 
 # 3 - “You shall not take the Definition of Done in vain, for the work will not leave Developers unpunished who size ignorant of the Definition of Done."
 
-The Definition of Done is a list of the characteristics a user story need to have in order to consider it done. When estimating, it's vitally important to think it terms of the entire development process including designing, testing, and deployment in addition to writing code.
+The Definition of Done is a list of the characteristics a user story needs to have in order to consider it done. When estimating, it's vitally important to think in terms of the entire development process including designing, testing, and deployment in addition to writing code.
 
 # 4 - “Remember completed stories, to keep them holy. You completed stories of various sizes in previous sprints, and you should use those as a relative guide for estimating. You shall not size without considering completed stories, you or your son or your daughter, your tester or your designer or your programmer or the manager who stays with you. For in previous stories the team made the heavens and the earth, the sea and all that is in them, and sized them all; therefore the work has been made shippable and made holy."
 
-Planning Poker is an exercise is relative sizing. It's important that you look at completed stories for examples of various sizes. You can then compare these to the stories being sized and determine if they are larger or smaller.
+Planning Poker is an exercise in relative sizing. It's important that you look at completed stories for examples of various sizes. You can then compare these to the stories being sized and determine if they are larger or smaller.
 
 # 5 - “Honor your fellow estimators, that your work may be Done in the upcoming sprint."
 

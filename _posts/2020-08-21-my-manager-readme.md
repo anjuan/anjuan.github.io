@@ -13,7 +13,7 @@ image: "/images/manager-readme-header.jpg"
 
 {% include image.html url="/images/manager-readme-header.jpg" alt="Matrix Code" caption="Image by Comfreak from Pixabay" %}
 
-I wrote this for a company that asked all managers to create a "User Manual" for their teams. This type of document it also known as a manager README. A [README file](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/about-readmes) in a code repository describes the project and how to use it. So, a [manager README](https://medium.com/@kawomersley/why-and-how-to-share-your-manager-readme-plus-heres-mine-8a4fe188ee1b) is meant to describe how to understand and interact with a manager.
+I wrote this for a company that asked all managers to create a "User Manual" for their teams. This type of document is also known as a manager README. A [README file](https://docs.github.com/en/github/creating-cloning-and-archiving-repositories/about-readmes) in a code repository describes the project and how to use it. So, a [manager README](https://medium.com/@kawomersley/why-and-how-to-share-your-manager-readme-plus-heres-mine-8a4fe188ee1b) is meant to describe how to understand and interact with a manager.
 
 Manager READMEs began circulating online a couple of years ago by prominent leaders at tech companies. However, they became controversial since some were self-serving shortcuts to get team members to behave in a certain way instead of doing the hard work of building trust. I understand that skepticism, and I have tried to write this in a way that avoids many of the pitfalls of manager READMEs.
 
@@ -44,7 +44,7 @@ If successful, this document will answer your questions about how we can form an
 While not sufficient to fully understand a person, I believe that personality tests (particularly [MBTI and KTS](https://blog.adioma.com/16-personality-types/)) are great tools to bring a little science to understanding how people operate. I don't think any one personality test can explain how someone works, but I think seeing the results of several personality tests can be useful. I’ve taken a number of personality tests over time, and here are my results from the major ones:
 
 * Myers-Briggs Type Indicator (MBTI): [INTJ](https://personalityjunkie.com/the-intj/)
-* Keirsey Temperament Sorter (MTS): [Rational Mastermind](http://www.advisorteam.com/groups/teamreport/processor_fx.aspx?id=aWQ9RTQsSTYsUzMsTjE2LEY3LFQxMixKMTEsUDkmc291cmNlPTEmY3JlZGl0PSZuYW1lPURvbm9yLCAyOTIyJmluc3RydW1lbnQ9MDEmZGVzY3JpcHRvcj0wNA%3D%3D-2sogNzF6ESU%3D)
+* Keirsey Temperament Sorter (KTS): [Rational Mastermind](http://www.advisorteam.com/groups/teamreport/processor_fx.aspx?id=aWQ9RTQsSTYsUzMsTjE2LEY3LFQxMixKMTEsUDkmc291cmNlPTEmY3JlZGl0PSZuYW1lPURvbm9yLCAyOTIyJmluc3RydW1lbnQ9MDEmZGVzY3JpcHRvcj0wNA%3D%3D-2sogNzF6ESU%3D)
 * DISC Personality Model: [Supporter](https://www.crystalknows.com/disc/s-personality-type)
 * Animal Temperament: [Beaver](http://marketingbysos.com/wp-content/uploads/2013/06/SOS-PersonalityTypes.pdf)
 * Love Language: [Words of Affirmation](https://verilymag.com/2015/08/five-love-languages-dr-gary-chapman-words-of-affirmation-marriage-preparation-romance-relationships)

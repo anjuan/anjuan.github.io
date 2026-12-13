@@ -1,0 +1,28 @@
+{% comment %}
+  The Workshops page: one card per workshop, from the page's `workshops`
+  front matter. Styles are in _sass/_workshops.scss and reuse the talk
+  pages' colors, type and buttons so the two pages read as one site.
+{% endcomment %}
+<ol class="workshop-grid">
+  {% for workshop in page.workshops %}
+  <li class="workshop-card">
+    <p class="talk-eyebrow">Workshop {{ forloop.index }}</p>
+    <h2 class="workshop-title">{{ workshop.title }}</h2>
+    {% if workshop.outcomes %}
+    <h3 class="workshop-label">What participants take away</h3>
+    <ul class="workshop-outcomes">
+      {% for outcome in workshop.outcomes %}<li>{{ outcome }}</li>{% endfor %}
+    </ul>
+    {% endif %}
+  </li>
+  {% endfor %}
+</ol>
+
+<section class="workshop-cta" aria-labelledby="workshop-cta-heading">
+  <h2 id="workshop-cta-heading">Bring a workshop to your team</h2>
+  <p>Tell us a little about your group and what you're hoping to change, and we'll suggest the workshop that fits.</p>
+  <p class="talk-actions">
+    <a class="talk-button talk-button--primary" href="{{ '/contact/' | prepend: site.baseurl }}">Contact me</a>
+    <a class="talk-button" href="{{ '/talks/' | prepend: site.baseurl }}">See my talks</a>
+  </p>
+</section>

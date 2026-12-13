@@ -14,12 +14,6 @@ description: |-
 
   This session will help attendees understand the principles behind the Manifesto for Agile Software Development and how to practically apply them directly to their daily leadership decisions.
 
-photo:
-  src: /images/talks/photos/leadership-lessons-from-the-agile-manifesto.jpg
-  width: 1200
-  height: 662
-  caption: Giving my Leadership Lessons from the Agile Manifesto talk at The Lead Developer UK in London.
-
 outline:
   - "The Hero-Developer’s Journey"
   - "Remembering the Revolution"

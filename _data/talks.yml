@@ -44,3 +44,9 @@
       url: /talks/lending-privilege/
       youtube: hyiMathkUrQ
       recording: Stretch Conference Budapest
+
+# PREVIEW ONLY: shows what a talk with no recording looks like.
+- section: Preview only
+  talks:
+    - title: A talk with no recording yet
+      url: /talks/

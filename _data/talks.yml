@@ -50,3 +50,9 @@
   talks:
     - title: A talk with no recording yet
       url: /talks/
+    - title: "Agile Manifesto option: Full Stack Toronto"
+      url: /talks/
+      youtube: 14d_j1XKgRM
+    - title: "Agile Manifesto option: DevOpsDays Seattle"
+      url: /talks/
+      youtube: cZ781sgseJY

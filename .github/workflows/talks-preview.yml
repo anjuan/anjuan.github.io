@@ -23,6 +23,10 @@ jobs:
         with:
           ruby-version: "3.3"
           bundler-cache: true
+      - name: Save recording stills
+        run: |
+          python3 -m pip install --quiet Pillow PyYAML
+          python3 script/talk_images.py
       - name: Build
         run: bundle exec jekyll build -d _site
         env:
@@ -71,6 +75,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898323+github-actions[bot]@users.noreply.github.com"
-          git add preview/*.png
+          git add preview/*.png images/talks
           git commit -m "Talks page preview screenshots" || exit 0
           git push origin "HEAD:${{ github.ref_name }}"

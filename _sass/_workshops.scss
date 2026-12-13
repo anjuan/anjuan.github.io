@@ -1,0 +1,90 @@
+/*------ workshops page (workshops.md, _includes/workshop-cards.html) ------ */
+//
+// Cards in the same style as the Talks page tiles: white, a light border,
+// rounded corners, purple headings and the orange eyebrow label.
+
+article ol.workshop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: $spacing-unit * 0.8;
+  margin: $spacing-unit 0;
+  padding: 0;
+  list-style: none;
+
+  > li:before {
+    content: none;
+  }
+}
+
+.workshop-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  margin: 0;
+  padding: $spacing-unit * 0.8;
+  border: 1px solid $grey-color-light;
+  border-top: 4px solid $clemson-purple;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .06);
+
+  .talk-eyebrow {
+    margin-bottom: .3em;
+  }
+}
+
+.post-content h2.workshop-title {
+  margin: 0 0 .6em;
+  font-family: 'Titillium Web', sans-serif;
+  font-size: $fs-xl;
+  font-weight: 600;
+  line-height: 1.2;
+  color: $clemson-purple;
+}
+
+.post-content h3.workshop-label {
+  margin: 0 0 .4em;
+  font-family: $font-sans;
+  font-size: $fs-sm;
+  font-style: normal;
+  font-weight: $fw-semibold;
+  color: $grey-color-dark;
+}
+
+article ul.workshop-outcomes {
+  margin: 0;
+  padding-left: 1.2em;
+  font-size: $fs-base * .95;
+  line-height: 1.5;
+
+  li {
+    margin-bottom: .4em;
+  }
+}
+
+.workshop-cta {
+  margin: $spacing-unit * 1.4 0 $spacing-unit;
+  padding: $spacing-unit * 0.8 $spacing-unit;
+  border-radius: 8px;
+  background: #f1edf6;   // the same pale purple as the talk page fact pills
+
+  @include media-query($on-palm) {
+    padding: $spacing-unit * 0.7;
+  }
+
+  > h2 {
+    margin: 0 0 .4em;
+    font-family: 'Titillium Web', sans-serif;
+    font-size: $fs-2xl;
+    font-weight: 600;
+    color: $clemson-purple;
+  }
+
+  p {
+    max-width: 42rem;
+  }
+
+  .talk-actions {
+    margin-bottom: 0;
+  }
+}

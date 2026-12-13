@@ -1,0 +1,82 @@
+/*------ Book Me page (booking.md) ------ */
+//
+// Same pieces as the talk and workshop pages: the lead paragraph, purple
+// buttons and "On this page" links at the top, purple section headings,
+// white cards with a purple top edge, and the pale purple closing panel
+// (.workshop-cta in _workshops.scss).
+
+.booking-intro p {
+  max-width: 42rem;
+  font-size: $fs-lg;
+  line-height: 1.55;
+  color: #333;
+
+  @include media-query($on-palm) {
+    font-size: $fs-base;
+  }
+}
+
+.booking-toc {
+  padding-bottom: $spacing-unit;
+  margin-bottom: $spacing-unit;
+  border-bottom: 1px solid $grey-color-light;
+}
+
+.booking-section > p {
+  max-width: 42rem;
+}
+
+article ul.booking-cards {
+  display: grid;
+  // Two across on wider screens so four cards make an even 2 by 2.
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: $spacing-unit * 0.8;
+  margin: $spacing-unit * 0.8 0 0;
+
+  @include media-query($on-palm) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  padding: 0;
+  list-style: none;
+
+  > li:before {
+    content: none;
+  }
+}
+
+// The organizer asks: the long travel card spans the full width, with
+// the two shorter cards side by side under it.
+article ul.booking-cards--wide > li:first-child {
+  grid-column: 1 / -1;
+}
+
+.booking-card {
+  min-width: 0;
+  margin: 0;
+  padding: $spacing-unit * 0.8;
+  border: 1px solid $grey-color-light;
+  border-top: 4px solid $clemson-purple;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .06);
+
+  h3 {
+    margin: 0 0 .5em;
+    font-family: 'Titillium Web', sans-serif;
+    font-size: $fs-lg;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.25;
+    color: $clemson-purple;
+  }
+
+  p {
+    margin: 0 0 .75em;
+    font-size: $fs-base * .95;
+    line-height: 1.55;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}

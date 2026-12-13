@@ -28,9 +28,14 @@
 
 article ul.booking-cards {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  // Two across on wider screens so four cards make an even 2 by 2.
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: $spacing-unit * 0.8;
   margin: $spacing-unit * 0.8 0 0;
+
+  @include media-query($on-palm) {
+    grid-template-columns: minmax(0, 1fr);
+  }
   padding: 0;
   list-style: none;
 
@@ -39,9 +44,10 @@ article ul.booking-cards {
   }
 }
 
-// The organizer asks have more text, so they get wider cards.
-article ul.booking-cards--wide {
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+// The organizer asks: the long travel card spans the full width, with
+// the two shorter cards side by side under it.
+article ul.booking-cards--wide > li:first-child {
+  grid-column: 1 / -1;
 }
 
 .booking-card {

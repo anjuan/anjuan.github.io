@@ -1,0 +1,74 @@
+name: Talks page preview (temporary)
+
+# Builds the site and screenshots /talks/ at desktop and phone widths, then
+# commits the screenshots to this preview branch. Lives only on the preview
+# branch; it is not part of the pull request.
+
+on:
+  push:
+    branches: [talks-video-tiles-preview]
+    paths: [".github/workflows/talks-preview.yml", "preview/trigger"]
+
+permissions:
+  contents: write
+
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+      - name: Build
+        run: bundle exec jekyll build -d _site
+        env:
+          LANG: C.UTF-8
+          LC_ALL: C.UTF-8
+      - name: Screenshot
+        run: |
+          npm init -y >/dev/null
+          npm install --silent playwright@1.49.1
+          npx playwright install --with-deps chromium >/dev/null
+          (cd _site && python3 -m http.server 4000 >/dev/null 2>&1 &)
+          sleep 2
+          mkdir -p preview
+          cat > shot.js <<'JS'
+          const { chromium } = require('playwright');
+          (async () => {
+            const b = await chromium.launch();
+            const shots = [
+              ['desktop', { width: 1280, height: 900 }, 1],
+              ['phone', { width: 390, height: 844 }, 2],
+            ];
+            for (const [name, viewport, scale] of shots) {
+              const p = await b.newPage({ viewport, deviceScaleFactor: scale });
+              await p.goto('http://localhost:4000/talks/', { waitUntil: 'networkidle' });
+              for (const img of await p.$$('img')) { await img.scrollIntoViewIfNeeded(); }
+              await p.waitForTimeout(1500);
+              await p.evaluate(() => window.scrollTo(0, 0));
+              await p.screenshot({ path: `preview/talks-${name}.png`, fullPage: true });
+              if (name === 'desktop') {
+                const t = await p.$('.talk-tile-link');
+                await p.keyboard.press('Tab');
+                await t.focus();
+                await t.screenshot({ path: 'preview/talks-focus.png' });
+                const box = await p.$('.talk-sections');
+                await box.screenshot({ path: 'preview/talks-tiles.png' });
+              }
+              await p.close();
+            }
+            await b.close();
+          })();
+          JS
+          node shot.js
+      - name: Commit screenshots
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898323+github-actions[bot]@users.noreply.github.com"
+          git add preview/*.png
+          git commit -m "Talks page preview screenshots" || exit 0
+          git push origin "HEAD:${{ github.ref_name }}"

@@ -1,0 +1,58 @@
+/*------ About page (about.md) ------ */
+//
+// Same pieces as the home, talk, workshop and Book Me pages: an orange
+// label, the lead paragraph and purple buttons at the top, purple section
+// headings, and the pale purple closing panel (.workshop-cta in
+// _workshops.scss). The family photo sits beside the opening paragraph.
+
+.about-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 340px;
+  gap: $spacing-unit * 1.2;
+  align-items: center;
+  padding-bottom: $spacing-unit;
+  margin-bottom: $spacing-unit;
+  border-bottom: 1px solid $grey-color-light;
+
+  @include media-query($on-palm) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: $spacing-unit * 0.8;
+  }
+
+  .talk-lede {
+    margin-bottom: $spacing-unit * 0.8;
+  }
+
+  .talk-actions {
+    margin-bottom: 0;
+  }
+}
+
+.about-photo {
+  margin: 0;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, .12);
+  }
+
+  figcaption {
+    margin-top: .5em;
+    font-family: $font-sans;
+    font-size: $fs-sm;
+    color: $grey-color;
+    text-align: center;
+  }
+
+  // On a phone the photo comes first, the full width of the screen.
+  @include media-query($on-palm) {
+    order: -1;
+  }
+}
+
+.about-section > p {
+  max-width: 42rem;
+}

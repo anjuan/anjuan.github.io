@@ -7,7 +7,8 @@ _data/talks.yml as a tile with a still from its recording. When a talk has a
 otherwise loads YouTube's thumbnail directly. Keeping a copy in the repo makes
 the page faster and keeps the tile working if YouTube's image URLs change.
 
-For every talk with a `youtube:` ID and no images/talks/<id>.jpg yet, this
+For every talk with a `youtube:` ID, no `image:` of its own and no
+images/talks/<id>.jpg yet, this
 script downloads the video's best available thumbnail from YouTube, crops it
 to 16:9 (YouTube pads smaller sizes with black bars), resizes it to 640x360
 and saves it as a JPEG. It never overwrites an existing file, so to change a
@@ -86,7 +87,8 @@ def main():
     made, failed = 0, []
     for talk in talks():
         video_id = str(talk.get("youtube") or "").strip()
-        if not video_id:
+        # A talk with its own `image` doesn't use the recording's still.
+        if not video_id or talk.get("image"):
             continue
         path = os.path.join(OUT_DIR, f"{video_id}.jpg")
         if os.path.exists(path):

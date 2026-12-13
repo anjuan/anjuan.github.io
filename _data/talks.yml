@@ -19,6 +19,7 @@
     - title: Managing the Burnout Burndown
       url: /talks/managing-the-burnout-burndown/
       youtube: BDnWcZobdrA
+      recording: RailsConf Atlanta
       note: 'Presented with <a href="https://aneikasimmons.com/">Dr. Aneika Simmons</a>'
 
 - section: Engineering Leadership
@@ -34,6 +35,7 @@
     - title: "Remotely Operated: Managing Scattered Teams"
       url: /talks/remotely-operated-managing-scattered-teams/
       youtube: n2FeCZ26pQk
+      recording: Craft Conference (virtual)
 
 - section: Inclusion and Diversity
   talks:

@@ -12,6 +12,7 @@
 #   title      Talk title shown on the tile
 #   url        The talk's own page
 #   youtube    YouTube video ID of the recording used for the tile's still
+#   image      A picture to use instead of the recording's still (optional)
 #   recording  Where that recording was made (optional, shown under the title)
 #   note       Extra line under the tile, HTML allowed (optional)
 
@@ -29,6 +30,8 @@
       url: /talks/leadership-lessons-from-the-agile-manifesto/
       youtube: bvGLTNrJ5io
       recording: LeadDev London
+      # The recording's thumbnail is only a title card, so use the stage photo.
+      image: /images/talks/leadership-lessons-from-the-agile-manifesto-stage.jpg
     - title: Technical Leadership Through the Underground Railroad
       url: /talks/technical-leadership-through-the-underground-railroad/
       youtube: 9HuvC1ME68I
@@ -50,9 +53,3 @@
   talks:
     - title: A talk with no recording yet
       url: /talks/
-    - title: "Agile Manifesto option: Full Stack Toronto"
-      url: /talks/
-      youtube: 14d_j1XKgRM
-    - title: "Agile Manifesto option: DevOpsDays Seattle"
-      url: /talks/
-      youtube: cZ781sgseJY

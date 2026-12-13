@@ -5,14 +5,17 @@
   ::after covers the whole tile, so anywhere on the tile opens the talk,
   while a link in the tile's note stays clickable on its own.
 
-  The still is the committed copy in images/talks/ when it exists, otherwise
+  The picture is the talk's `image` when it has one, then the committed copy
+  of its recording's still in images/talks/ when it exists, otherwise
   YouTube's own thumbnail, otherwise a plain colored panel with the title.
 {% endcomment %}
 <ul class="talk-grid">
 {% for group in site.data.talks %}
   {% for talk in group.talks %}
     {% assign still = nil %}
-    {% if talk.youtube %}
+    {% if talk.image %}
+      {% assign still = talk.image | prepend: site.baseurl %}
+    {% elsif talk.youtube %}
       {% assign local_path = "/images/talks/" | append: talk.youtube | append: ".jpg" %}
       {% assign local = site.static_files | where: "path", local_path | first %}
       {% if local %}

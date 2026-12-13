@@ -32,5 +32,5 @@ I’ve set up this form to make it easy to contact me. Once you submit it, I’l
     <h2 id="send-me-a-message">Send me a message</h2>
     <p>All fields are required. Inviting me to speak or run a workshop? <a href="/booking/">Book Me</a> has what event organizers need.</p>
   </div>
-  <iframe class="contact-form-frame" title="Contact form" src="https://docs.google.com/forms/d/e/1FAIpQLSfon5TfI6Ziy2pvAYhsP24Fc8nGACP1whptOtc5fJOtnZFBCQ/viewform?embedded=true" width="640" height="1250" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+  <iframe class="contact-form-frame" title="Contact form" srcdoc="&lt;body style=&quot;margin:0;background:#ede7f6;font:16px sans-serif;display:flex;align-items:center;justify-content:center;height:100vh;color:#555&quot;&gt;Google Form appears here&lt;/body&gt;" width="640" height="1250" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
 </section>

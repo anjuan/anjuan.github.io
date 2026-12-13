@@ -1,0 +1,241 @@
+---
+layout: default
+---
+{% comment %}
+  One layout for every talk's own page. The page's front matter holds the
+  content; this file decides the order and look, so every talk page reads
+  the same way. README.md ("Adding a talk") lists the fields.
+
+  The talk's group label (Burnout, Engineering Leadership, ...), its main
+  recording and where that recording was made come from the talk's entry in
+  _data/talks.yml, matched by the page's url, so the Talks page tile and the
+  talk page always agree. A page can override them with `featured`.
+
+  Sections appear in this order and are left out when the page has nothing
+  for them: Watch the talk, About this talk, Outline, More recordings,
+  Podcasts, What attendees said, More talks.
+{% endcomment %}
+{% assign entry = nil %}
+{% assign entry_group = nil %}
+{% for group in site.data.talks %}
+  {% for t in group.talks %}
+    {% if t.url == page.url %}
+      {% assign entry = t %}
+      {% assign entry_group = group.section %}
+    {% endif %}
+  {% endfor %}
+{% endfor %}
+{% assign featured_id = page.featured.youtube | default: entry.youtube %}
+{% assign featured_where = page.featured.title | default: entry.recording %}
+{% assign recording_count = page.recordings | size %}
+{% if featured_id %}{% assign recording_count = recording_count | plus: 1 %}{% endif %}
+{% assign quote_count = 0 %}
+{% for group in page.testimonials %}{% assign quote_count = quote_count | plus: group.quotes.size %}{% endfor %}
+{% assign has_about = false %}
+{% if page.description or page.photo or page.pitch or page.slides_note %}{% assign has_about = true %}{% endif %}
+
+<div class="post talk-page">
+
+  <nav class="talk-crumbs" aria-label="Breadcrumb">
+    <a href="{{ '/talks/' | prepend: site.baseurl }}">Talks</a>
+    <span class="talk-crumbs-sep" aria-hidden="true">/</span>
+    <span aria-current="page">{{ page.title }}</span>
+  </nav>
+
+  <header class="talk-hero">
+    {% if entry_group %}<p class="talk-eyebrow">{{ entry_group }}</p>{% endif %}
+    <h1 class="post-title talk-title">{{ page.title }}</h1>
+    {% if page.abstract %}<div class="talk-lede">{{ page.abstract | markdownify }}</div>{% endif %}
+
+    <ul class="talk-facts">
+      {% if entry.note %}<li>{{ entry.note }}</li>{% endif %}
+      {% if recording_count > 0 %}<li>{{ recording_count }} recording{% if recording_count != 1 %}s{% endif %}</li>{% endif %}
+      {% if page.testimonials %}<li>Feedback from {{ page.testimonials.size }} event{% if page.testimonials.size != 1 %}s{% endif %}</li>{% endif %}
+    </ul>
+
+    {% if featured_id or page.slides %}
+    <p class="talk-actions">
+      {% if featured_id %}<a class="talk-button talk-button--primary" href="#watch">Watch the talk</a>{% endif %}
+      {% if page.slides %}<a class="talk-button" href="{{ page.slides }}">View the slides</a>{% endif %}
+    </p>
+    {% endif %}
+
+    <nav class="talk-toc" aria-label="On this page">
+      <span class="talk-toc-label">On this page:</span>
+      <ul>
+        {% if featured_id %}<li><a href="#watch">Watch</a></li>{% endif %}
+        {% if has_about %}<li><a href="#about">About</a></li>{% endif %}
+        {% if page.outline %}<li><a href="#outline">Outline</a></li>{% endif %}
+        {% if page.recordings %}<li><a href="#recordings">More recordings</a></li>{% endif %}
+        {% if page.podcasts %}<li><a href="#podcasts">Podcasts</a></li>{% endif %}
+        {% if page.testimonials %}<li><a href="#feedback">What attendees said</a></li>{% endif %}
+      </ul>
+    </nav>
+  </header>
+
+  <article class="post-content talk-body">
+
+    {% if featured_id %}
+    <section id="watch" class="talk-section" aria-labelledby="watch-heading">
+      <h2 id="watch-heading">Watch the talk</h2>
+      <div class="talk-video">
+        <iframe src="https://www.youtube-nocookie.com/embed/{{ featured_id }}"
+                title="{{ page.title | escape }}{% if featured_where %} at {{ featured_where | escape }}{% endif %} (YouTube video)"
+                width="1280" height="720"
+                allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen></iframe>
+      </div>
+      {% if featured_where %}<p class="talk-caption">Recorded at {{ featured_where }}.</p>{% endif %}
+    </section>
+    {% endif %}
+
+    {% if has_about %}
+    <section id="about" class="talk-section" aria-labelledby="about-heading">
+      <h2 id="about-heading">About this talk</h2>
+      <div class="talk-about{% if page.photo %} talk-about--with-photo{% endif %}">
+        <div class="talk-about-text">
+          {{ page.description | markdownify }}
+          {% if page.pitch %}
+          <h3>Why I give this talk</h3>
+          {{ page.pitch | markdownify }}
+          {% endif %}
+          {% if page.slides_note %}
+          <h3>About the slides</h3>
+          {{ page.slides_note | markdownify }}
+          {% endif %}
+        </div>
+        {% if page.photo %}
+        <figure class="talk-photo">
+          <img src="{{ page.photo.src | prepend: site.baseurl }}" alt="{{ page.photo.alt | default: page.photo.caption | escape }}"
+               width="{{ page.photo.width | default: 1200 }}" height="{{ page.photo.height | default: 800 }}" loading="lazy" decoding="async">
+          {% if page.photo.caption %}<figcaption>{{ page.photo.caption }}</figcaption>{% endif %}
+        </figure>
+        {% endif %}
+      </div>
+    </section>
+    {% endif %}
+
+    {% if page.outline %}
+    <section id="outline" class="talk-section" aria-labelledby="outline-heading">
+      <h2 id="outline-heading">Outline</h2>
+      <ol class="talk-outline">
+        {% for item in page.outline %}
+          {% if item.group %}
+          <li class="talk-outline-group">
+            <span class="talk-outline-label">{{ item.group }}</span>
+            <ul>
+              {% for sub in item.items %}<li>{{ sub }}</li>{% endfor %}
+            </ul>
+          </li>
+          {% else %}
+          <li>{{ item }}</li>
+          {% endif %}
+        {% endfor %}
+      </ol>
+    </section>
+    {% endif %}
+
+    {% if page.recordings %}
+    <section id="recordings" class="talk-section" aria-labelledby="recordings-heading">
+      <h2 id="recordings-heading">More recordings</h2>
+      <p class="talk-section-intro">The same talk at other events. Each one opens where the recording is hosted.</p>
+      <ul class="talk-grid talk-grid--compact">
+        {% for rec in page.recordings %}
+          {% assign still = nil %}
+          {% assign rec_url = rec.url %}
+          {% assign rec_site = rec.site %}
+          {% if rec.youtube %}
+            {% assign local_path = "/images/talks/" | append: rec.youtube | append: ".jpg" %}
+            {% assign local = site.static_files | where: "path", local_path | first %}
+            {% if local %}
+              {% assign still = local_path | prepend: site.baseurl %}
+            {% else %}
+              {% assign still = "https://i.ytimg.com/vi/" | append: rec.youtube | append: "/hqdefault.jpg" %}
+            {% endif %}
+            {% if rec.url == nil %}{% assign rec_url = "https://www.youtube.com/watch?v=" | append: rec.youtube %}{% endif %}
+            {% assign rec_site = rec.site | default: "YouTube" %}
+          {% elsif rec.drive %}
+            {% assign rec_url = "https://drive.google.com/file/d/" | append: rec.drive | append: "/view" %}
+            {% assign rec_site = rec.site | default: "Google Drive" %}
+          {% endif %}
+        <li class="talk-tile">
+          {% if still %}
+          <div class="talk-tile-media">
+            <img src="{{ still }}" alt="" width="640" height="360" loading="lazy" decoding="async">
+            <span class="talk-tile-play" aria-hidden="true"></span>
+          </div>
+          {% else %}
+          <div class="talk-tile-media talk-tile-media--plain" aria-hidden="true">
+            <span class="talk-tile-plain-title">{{ rec_site }}</span>
+          </div>
+          {% endif %}
+          <div class="talk-tile-body">
+            <h3 class="talk-tile-title"><a class="talk-tile-link" href="{{ rec_url }}">{{ rec.title }}</a></h3>
+            {% if rec_site %}<p class="talk-tile-meta">Watch on {{ rec_site }}</p>{% endif %}
+          </div>
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endif %}
+
+    {% if page.podcasts %}
+    <section id="podcasts" class="talk-section" aria-labelledby="podcasts-heading">
+      <h2 id="podcasts-heading">Podcasts</h2>
+      <p class="talk-section-intro">Conversations about this talk's ideas.</p>
+      <ul class="talk-podcasts">
+        {% for pod in page.podcasts %}
+        <li class="talk-podcast">
+          {% if pod.title %}
+          <h3 class="talk-podcast-title">{% if pod.url %}<a href="{{ pod.url }}">{{ pod.title }}</a>{% else %}{{ pod.title }}{% endif %}</h3>
+          {% endif %}
+          {% if pod.youtube %}
+          <div class="talk-video">
+            <iframe src="https://www.youtube-nocookie.com/embed/{{ pod.youtube }}"
+                    title="{{ pod.title | default: 'Podcast episode' | escape }} (YouTube video)"
+                    width="1280" height="720" loading="lazy"
+                    allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allowfullscreen></iframe>
+          </div>
+          {% elsif pod.player %}
+          <iframe class="talk-podcast-player" src="{{ pod.player }}"
+                  title="{{ pod.title | default: 'Podcast episode' | escape }} (audio player)"
+                  height="{{ pod.height | default: 160 }}" loading="lazy" allow="autoplay"></iframe>
+          {% endif %}
+        </li>
+        {% endfor %}
+      </ul>
+    </section>
+    {% endif %}
+
+    {% if page.testimonials %}
+    <section id="feedback" class="talk-section" aria-labelledby="feedback-heading">
+      <h2 id="feedback-heading">What attendees said</h2>
+      {% for group in page.testimonials %}
+      <h3 class="talk-quote-event">{{ group.event }}</h3>
+      <ul class="talk-quotes">
+        {% for q in group.quotes limit: 6 %}{% include talk-quote.html quote=q %}{% endfor %}
+      </ul>
+      {% if group.quotes.size > 6 %}
+      {% assign more = group.quotes.size | minus: 6 %}
+      <details class="talk-quotes-more">
+        <summary>Show {{ more }} more from {{ group.event }}</summary>
+        <ul class="talk-quotes">
+          {% for q in group.quotes offset: 6 %}{% include talk-quote.html quote=q %}{% endfor %}
+        </ul>
+      </details>
+      {% endif %}
+      {% endfor %}
+    </section>
+    {% endif %}
+
+    <section class="talk-section talk-more" aria-labelledby="more-heading">
+      <h2 id="more-heading">More talks</h2>
+      {% include talk-tiles.html exclude=page.url heading_level=3 %}
+      <p class="talk-back"><a href="{{ '/talks/' | prepend: site.baseurl }}">See all talks</a></p>
+    </section>
+
+  </article>
+</div>

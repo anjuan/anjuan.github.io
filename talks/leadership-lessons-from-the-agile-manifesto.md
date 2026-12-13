@@ -38,9 +38,6 @@ recordings:
   - title: QCon San Francisco
     url: https://www.infoq.com/presentations/agile-manifesto-principles-leader
     site: InfoQ
-  - title: Rocky Mountain Ruby
-    url: http://confreaks.tv/videos/rockymountainruby2017-leadership-lessons-from-the-agile-manifesto
-    site: Confreaks
 
 testimonials:
   - event: LeadDev London

@@ -26,8 +26,6 @@ outline:
 slides: https://speakerdeck.com/anjuan/managing-the-burnout-burndown
 
 recordings:
-  - title: DevRelCon London
-    drive: 1o7lkruTV8P9DaCW9Q8p6VSEZpMxgLpAq
   - title: NDC Sydney (virtual)
     youtube: YUEvsk9TzmM
 
@@ -44,8 +42,6 @@ podcasts:
   - title: Hanselminutes with Scott Hanselman
     player: https://player.simplecast.com/2d123c36-a90d-4372-9caa-bd35cb4a1f08?dark=true
     height: 200
-  - title: Under the Hood of Developer Marketing
-    url: https://www.stitcher.com/podcast/under-the-hood-of-developer-marketing/e/67318353
 
 testimonials:
   - event: LeadDev New York

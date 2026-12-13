@@ -53,8 +53,8 @@ jobs:
               for (const [name, viewport, scale] of shots) {
                 const p = await b.newPage({ viewport, deviceScaleFactor: scale });
                 await p.goto(`http://localhost:4000/talks/${slug}/`, { waitUntil: 'networkidle' });
-                for (const img of await p.$$('img')) { await img.scrollIntoViewIfNeeded(); }
-                await p.waitForTimeout(2500);
+                for (const el of await p.$$('img, iframe')) { await el.scrollIntoViewIfNeeded(); await p.waitForTimeout(300); }
+                await p.waitForTimeout(4000);
                 await p.evaluate(() => window.scrollTo(0, 0));
                 await p.screenshot({ path: `preview/${slug}-${name}.png`, fullPage: true });
                 await p.close();

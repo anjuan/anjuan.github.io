@@ -42,7 +42,7 @@ jobs:
           mkdir -p preview
           cat > shot.js <<'JS'
           const { chromium } = require('playwright');
-          const pages = ['managing-the-burnout-burndown','leadership-lessons-from-the-agile-manifesto','technical-leadership-through-the-underground-railroad','remotely-operated-managing-scattered-teams','lending-privilege'];
+          const pages = ['','fortrans-ai-playbook','from-mvp-to-github-com','a-permission-system-for-trust','backwards-compatible','debugging-diversity','managing-the-burnout-burndown'];
           (async () => {
             const b = await chromium.launch();
             const shots = [
@@ -52,11 +52,11 @@ jobs:
             for (const slug of pages) {
               for (const [name, viewport, scale] of shots) {
                 const p = await b.newPage({ viewport, deviceScaleFactor: scale });
-                await p.goto(`http://localhost:4000/talks/${slug}/`, { waitUntil: 'networkidle' });
+                await p.goto(`http://localhost:4000/talks/${slug ? slug + '/' : ''}`, { waitUntil: 'networkidle' });
                 for (const el of await p.$$('img, iframe')) { await el.scrollIntoViewIfNeeded(); await p.waitForTimeout(300); }
                 await p.waitForTimeout(4000);
                 await p.evaluate(() => window.scrollTo(0, 0));
-                await p.screenshot({ path: `preview/${slug}-${name}.png`, fullPage: true });
+                await p.screenshot({ path: `preview/${slug || 'index'}-${name}.png`, fullPage: true });
                 await p.close();
               }
             }

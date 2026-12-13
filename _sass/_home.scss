@@ -1,6 +1,17 @@
 /*------ home page (index.html) ------ */
 //
-// Built from the same pieces as the talk, workshop and Book Me pages.
+// Built from the same pieces as the talk, workshop and Book Me pages. The
+// page is an article with .post-content so it gets the same reading font and
+// the same talk tile grid as the other pages.
+
+.home {
+  margin-bottom: 0;
+
+  // The site italicizes h3 in posts; the home page keeps its labels upright.
+  h3 {
+    font-style: normal;
+  }
+}
 
 .home-hero {
   display: grid;

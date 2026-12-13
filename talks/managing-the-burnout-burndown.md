@@ -32,13 +32,17 @@ recordings:
     youtube: YUEvsk9TzmM
 
 podcasts:
-  - youtube: nNdUYYmczAU
-  - youtube: ZZmfwIOiVx8
+  - title: Mays MasterCast
+    youtube: nNdUYYmczAU
+  - title: Jimmie Johnson's leadership podcast
+    youtube: ZZmfwIOiVx8
   - player: https://player.acast.com/betterfasterhappier/episodes/5d45e5ce833846051f8618c2
     height: 110
-  - player: https://anchor.fm/cohere/embed/episodes/Burnout-with-Aneika-and-Anjuan-Simmons-eddv1l/a-a22i5n0
+  - title: Cohere
+    player: https://anchor.fm/cohere/embed/episodes/Burnout-with-Aneika-and-Anjuan-Simmons-eddv1l/a-a22i5n0
     height: 102
-  - player: https://player.simplecast.com/2d123c36-a90d-4372-9caa-bd35cb4a1f08?dark=true
+  - title: Hanselminutes with Scott Hanselman
+    player: https://player.simplecast.com/2d123c36-a90d-4372-9caa-bd35cb4a1f08?dark=true
     height: 200
   - title: Under the Hood of Developer Marketing
     url: https://www.stitcher.com/podcast/under-the-hood-of-developer-marketing/e/67318353

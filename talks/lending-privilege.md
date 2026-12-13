@@ -59,7 +59,8 @@ podcasts:
     url: https://soundcloud.com/user-699370465/inspire20-anjuan-simmons
     player: https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/847154221&color=%231b5da0&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true
     height: 166
-  - player: https://art19.com/shows/inside-intercom/episodes/8100eaed-8d23-444a-a558-39ddd28ac68f/embed?theme=dark-custom
+  - title: Inside Intercom
+    player: https://art19.com/shows/inside-intercom/episodes/8100eaed-8d23-444a-a558-39ddd28ac68f/embed?theme=dark-custom
     height: 200
 
 testimonials:

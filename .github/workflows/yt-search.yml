@@ -1,0 +1,79 @@
+name: YouTube talk search (temporary)
+on:
+  push:
+    branches: [talk-pages-design-preview]
+    paths: [".github/workflows/yt-search.yml"]
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q yt-dlp
+      - name: Search
+        run: |
+          mkdir -p preview
+          : > preview/yt-flat.jsonl
+          while IFS= read -r q; do
+            [ -z "$q" ] && continue
+            yt-dlp --flat-playlist -j "ytsearch40:$q" 2>/dev/null \
+              | python3 -c "import sys,json
+          q=sys.argv[1]
+          for l in sys.stdin:
+              d=json.loads(l)
+              print(json.dumps({'q':q,'id':d.get('id'),'title':d.get('title'),'channel':d.get('channel') or d.get('uploader'),'duration':d.get('duration'),'views':d.get('view_count'),'desc':(d.get('description') or '')[:300]}))" "$q" >> preview/yt-flat.jsonl || true
+          done <<'Q'
+          Anjuan Simmons
+          "Anjuan Simmons" talk
+          "Anjuan Simmons" keynote
+          "Anjuan Simmons" interview
+          "Anjuan Simmons" podcast
+          "Anjuan Simmons" GitHub
+          "Anjuan Simmons" Help Scout
+          "Anjuan Simmons" LeadDev
+          Anjuan Simmons Lending Privilege
+          Anjuan Simmons Agile Manifesto
+          Anjuan Simmons burnout
+          Anjuan Simmons Underground Railroad
+          Anjuan Simmons remote teams
+          Anjuan Simmons engineering manager
+          Anjuan Simmons AI agents
+          Anjuan Simmons GitHub Universe
+          Anjuan Simmons Ruby
+          Anjuan Simmons DevOpsDays
+          Anjuan Simmons QCon
+          Anjuan Simmons panel
+          Anjuan Simmons O'Reilly
+          Anjuan and Aneika Simmons
+          Q
+          python3 - <<'PY'
+          import json
+          seen={}
+          for l in open('preview/yt-flat.jsonl'):
+              d=json.loads(l); seen.setdefault(d['id'],d)
+          print(len(seen),'unique')
+          PY
+      - name: Full metadata for likely matches
+        run: |
+          python3 - <<'PY'
+          import json,subprocess
+          seen={}
+          for l in open('preview/yt-flat.jsonl'):
+              d=json.loads(l); seen.setdefault(d['id'],d)
+          out=open('preview/yt-full.jsonl','w')
+          for vid,d in seen.items():
+              r=subprocess.run(['yt-dlp','-j','--skip-download','--no-warnings',f'https://www.youtube.com/watch?v={vid}'],capture_output=True,text=True,timeout=120)
+              if r.returncode!=0:
+                  out.write(json.dumps({'id':vid,'error':r.stderr[-200:],'title':d.get('title'),'channel':d.get('channel')})+'\n'); continue
+              j=json.loads(r.stdout)
+              text=(j.get('title','')+' '+(j.get('description') or '')).lower()
+              if 'anjuan' not in text and 'aneika' not in text: continue
+              out.write(json.dumps({'id':vid,'title':j.get('title'),'channel':j.get('channel'),'date':j.get('upload_date'),'duration':j.get('duration'),'views':j.get('view_count'),'desc':(j.get('description') or '')[:1500]})+'\n')
+          PY
+          wc -l preview/yt-full.jsonl; grep -c error preview/yt-full.jsonl || true
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add preview/yt-*.jsonl
+          git commit -m "YouTube search results" && git push

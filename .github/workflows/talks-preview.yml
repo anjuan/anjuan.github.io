@@ -53,10 +53,12 @@ jobs:
               await p.screenshot({ path: `preview/talks-${name}.png`, fullPage: true });
               if (name === 'desktop') {
                 const t = await p.$('.talk-tile-link');
+                const tile = await p.$('.talk-tile');
                 await p.keyboard.press('Tab');
                 await t.focus();
-                await t.screenshot({ path: 'preview/talks-focus.png' });
-                const box = await p.$('.talk-sections');
+                await p.waitForTimeout(400);
+                await tile.screenshot({ path: 'preview/talks-focus.png' });
+                const box = await p.$('.talk-grid');
                 await box.screenshot({ path: 'preview/talks-tiles.png' });
               }
               await p.close();

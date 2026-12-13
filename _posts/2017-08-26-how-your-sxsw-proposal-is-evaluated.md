@@ -23,15 +23,15 @@ SXSW provides a big stage for presenting your ideas, and there is a lot of compe
 
 There are three parties in the selection process, and each one has a percentage influence in what gets accepted:
 
-* 30% - Public Votes (every idea can receive votes from the public
+* 30% - Public Votes (every idea can receive votes from the public)
 * 30% - Staff (seasoned experts who know what makes a great SXSW experience)
 * 40% - Advisory Board (an international group of industry experts)
 
 ## The Panel Picker
 
-Every year, SXSW announces that the [Panel Picker](panelpicker.sxsw.com) is open for proposals. The Panel Picker is an online tool that anyone can use to describe their idea for what should be a session at SXSW. It allows you to describe the session organizer (who may or may not be one of the speakers), the title of your idea and intended audience, track, format (solo presentation, dual presentation, panel, etc.) a description of your session, the three questions it will answer, resources to support your idea (videos, slides, etc.), and the people will participate in your session.
+Every year, SXSW announces that the [Panel Picker](panelpicker.sxsw.com) is open for proposals. The Panel Picker is an online tool that anyone can use to describe their idea for what should be a session at SXSW. It allows you to describe the session organizer (who may or may not be one of the speakers), the title of your idea and intended audience, track, format (solo presentation, dual presentation, panel, etc.) a description of your session, the three questions it will answer, resources to support your idea (videos, slides, etc.), and the people who will participate in your session.
 
-The Panel picker is also the voting interface. Voters can see the title, description, questions, proposed speakers, organizer, and resources provided to support the idea. Voters can also leave comments.
+The Panel Picker is also the voting interface. Voters can see the title, description, questions, proposed speakers, organizer, and resources provided to support the idea. Voters can also leave comments.
 
 ## The Evaluator Tool
 
@@ -51,7 +51,7 @@ The next field is a final "Yes or No" answer to the question "Do you see this as
 
 ## Getting My Yes
 
-It takes a lot for me to vote *Yes* for a proposal in the evaluator interface. As a member of the AB, we are charged to find the best of the best of the best. I have to find nuggets of platinum (not just gold) in the hundred of proposals in my set. Here are a few things that can help you idea shine.
+It takes a lot for me to vote *Yes* for a proposal in the evaluator interface. As a member of the AB, we are charged to find the best of the best of the best. I have to find nuggets of platinum (not just gold) in the hundreds of proposals in my set. Here are a few things that can help your idea shine.
 
 ### Title
 
@@ -62,13 +62,13 @@ Create a catchy Title that is focused and specific. Combine ideas to express the
 
 As of this writing, you can attach two videos (one hosted on YouTube and the other hosted on Vimeo) to your PanelPicker entry. Make sure you attach well produced videos that match the context of your idea. Ideally, the video should feature the speaker (if a solo panel) or several of the panel members (if a dual or panel presentation) listed under the Speakers section. It's even better if the video shows the speaker(s) talking about the topic of the panel.
 
-The evaluator tool used by members of the AB shows the videos as icons that, when clicked, open the vides in Youtube or Vimeo. Please include a video in your proposal. It is very difficult to judge the speaking and presentation skills that will be present in the session without a video. In fact, not including a video is almost an automatic "No" from me when it comes to the question "Do you see this as part of our event?". I can't agree to what I can't see.
+The evaluator tool used by members of the AB shows the videos as icons that, when clicked, open the videos in YouTube or Vimeo. Please include a video in your proposal. It is very difficult to judge the speaking and presentation skills that will be present in the session without a video. In fact, not including a video is almost an automatic "No" from me when it comes to the question "Do you see this as part of our event?". I can't agree to what I can't see.
 
 One benefit of including a video from Vimeo is that you can replace the video later. This is important because once you submit your PanelPicker proposal it is locked by the system. However, if you include a Vimeo video, you can update the video with new information or just provide a better produced video.
 
 ### Links
 
-You can also attach a link to slides hosted on services like Slideshare or Speakerdeck. Slides are very helpful for evaluating how you put together your ideas, and I highly recommend including them.  Make sure these are links to pages you control. That way, you can modify these pages after you submit your proposal which locks it in the system. This is key if you want to provide updated information like breaking news or even additional slide content.
+You can also attach a link to slides hosted on services like SlideShare or Speakerdeck. Slides are very helpful for evaluating how you put together your ideas, and I highly recommend including them.  Make sure these are links to pages you control. That way, you can modify these pages after you submit your proposal which locks it in the system. This is key if you want to provide updated information like breaking news or even additional slide content.
 
 The recent version of the PanelPicker also lets you provide another resource link. You can use this to link to your personal site or to another site that better explains your idea.
 

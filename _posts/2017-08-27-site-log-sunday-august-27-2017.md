@@ -12,11 +12,11 @@ comments: true
 
 This is the first post in an irregularly scheduled series of the work I'm doing building out this site. This site is my personal repository of my content on the internet, but it's also an expression of what I've learned using Jekyll to create a website. That includes learning more about GitHub, Markdown, HTML, CSS, and other tech topics.
 
-Here is what I've done to bring the site it's current version.
+Here is what I've done to bring the site to its current version.
 
 ## Choosing a Template
 
-I had an idea of what I wanted based on the layout I personally like when viewing websites. Generally, I like a top navigation scheme with a lightweight design. I did a google search for `jekyll themes` and found the descriptively named [Jekyll Themes](http://jekyllthemes.org/) site.
+I had an idea of what I wanted based on the layout I personally like when viewing websites. Generally, I like a top navigation scheme with a lightweight design. I did a Google search for `jekyll themes` and found the descriptively named [Jekyll Themes](http://jekyllthemes.org/) site.
 
 I browsed several pages of this site until I settled on two options: [Moon](http://jekyllthemes.org/themes/moon/) by Taylan Tati and [Steve's NGVB (No-Good-Very-Bad) Theme](http://jekyllthemes.org/themes/svm-ngvb/) by Steven V. Miller. The Jekyll Themes site lets you look at the source of the templates in GitHub as well as demo a working version. The Moon theme had a very snazzy design, but I liked the straight-forward design of Steven's theme. Steven's theme was also structured similarly to the version of my site hosted on Google Sites.
 
@@ -58,7 +58,7 @@ Within a matter of hours, I received this response:
 >
 > Steve
 
-After making a few commits, I confirmed that my contributions to by website's repository were now being counted!
+After making a few commits, I confirmed that my contributions to my website's repository were now being counted!
 
 ## More Edits
 

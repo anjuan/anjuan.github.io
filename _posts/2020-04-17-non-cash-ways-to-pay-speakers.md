@@ -6,7 +6,7 @@ date: "2020-04-17"
 permalink: /blog/non-cash-ways-to-pay-speakers/
 categories:
   - Speaking
-excerpt: "Event organizers have a wide variety of ways compensate speakers for their time without making direct cash payments."
+excerpt: "Event organizers have a wide variety of ways to compensate speakers for their time without making direct cash payments."
 comments: true
 image: "/images/ekaterina-shevchenko-ZLTlHeKbh04-unsplash.jpg"
 ---
@@ -33,7 +33,7 @@ There are few things nicer than getting an unexpected gift. Providing some token
 
 I once received a pair of cowboy boots from a conference held in Nashville, Tennessee. The conference had to plan in advance by asking me for my shoe size when I registered for my speaker ticket. I was very appreciative of this gesture, and I still remember that conference when I wear my boots even though that event was years ago.
 
-Let's be honest. It takes a certain amount of vanity to get on stage in front of hundreds of people and expect them to benefit from what you have to say. You can appeal to this vanity by providing personalized gifts like bags or chargers. You can also have a special "speaker" version of the conference shirt or hoodie that's identifies as a speaker and includes their name.
+Let's be honest. It takes a certain amount of vanity to get on stage in front of hundreds of people and expect them to benefit from what you have to say. You can appeal to this vanity by providing personalized gifts like bags or chargers. You can also have a special "speaker" version of the conference shirt or hoodie that identifies them as a speaker and includes their name.
 
 There are two events in Budapest that offer hand drawn pictures of the speaker and then give them to the speakers in a nice frame. I really cherish these pieces of personalized art, and I wish more events did the same. To pull this off, the event organizers asked for headshots in advance, and the artist included the conference's symbol in the drawing. I've also seen other speakers receive these portraits with an interesting background image like the skyline of the host city. Others had their portraits drawn in the likeness of their favorite super hero.
 
@@ -71,7 +71,7 @@ While these ideas will require some room in your budget (and have to wait until 
 
 ### Lump Sum Reimbursement
 
-If the speaker is arranging their own travel arrangements, event organizers can offer a lump sum reimbursement. That means that instead of directly paying the exact cost of the flight, hotel, etc.), the speaker can be offered a set amount that they will be reimbursed. This requires knowing a reasonable range of travel costs based on the speaker's point of origin. This benefits the speaker by letting them pocket the difference if they find great deals for their travel costs. Speakers can also get creative with how they arrange their travel. For example, some may choose to use reward miles for their flights and then get the cash value from the reimbursement.
+If the speaker is arranging their own travel arrangements, event organizers can offer a lump sum reimbursement. That means that instead of directly paying the exact cost of the flight, hotel, etc., the speaker can be offered a set amount that they will be reimbursed. This requires knowing a reasonable range of travel costs based on the speaker's point of origin. This benefits the speaker by letting them pocket the difference if they find great deals for their travel costs. Speakers can also get creative with how they arrange their travel. For example, some may choose to use reward miles for their flights and then get the cash value from the reimbursement.
 
 ### Fly first class or business class
 
@@ -89,7 +89,7 @@ Event organizers can use the event itself as a way to make speakers feel welcome
 
 Most events provide speakers a green room, but you can take it up a notch by providing upgraded snacks and coffee. You can also negotiate with your food service provider to give speakers an upgraded version of the meals provided during the event.
 
-Speakers often have to use green rooms to take calls before and after their speaking slot, so having hygienically cleaned noise cancelling bluetooth headphones can make this an easier experience.
+Speakers often have to use green rooms to take calls before and after their speaking slot, so having hygienically cleaned noise cancelling Bluetooth headphones can make this an easier experience.
 
 ### Concierge
 
@@ -109,7 +109,7 @@ I've been to conferences hosted at beautiful museums, opera houses, train statio
 
 ### Experiences
 
-While this requires a substantial budget, providing experiences for speakers that they may not have access to in their home cities is great way to reward them for their time. This can include golfing, sailing, fishing, hiking, etc.
+While this requires a substantial budget, providing experiences for speakers that they may not have access to in their home cities is a great way to reward them for their time. This can include golfing, sailing, fishing, hiking, etc.
 
 
 # Summary

@@ -25,11 +25,11 @@ The Definition of Ready is a list of characteristics, agreed upon by the Scrum D
 
 # 3 - “You shall not take the Definition of Done in vain, for the work will not leave Developers unpunished who size ignorant of the Definition of Done."
 
-The Definition of Done is a list of the characteristics a user story need to have in order to consider it done. When estimating, it's vitally important to think it terms of the entire development process including designing, testing, and deployment in addition to writing code.
+The Definition of Done is a list of the characteristics a user story needs to have in order to consider it done. When estimating, it's vitally important to think in terms of the entire development process including designing, testing, and deployment in addition to writing code.
 
 # 4 - “Remember completed stories, to keep them holy. You completed stories of various sizes in previous sprints, and you should use those as a relative guide for estimating. You shall not size without considering completed stories, you or your son or your daughter, your tester or your designer or your programmer or the manager who stays with you. For in previous stories the team made the heavens and the earth, the sea and all that is in them, and sized them all; therefore the work has been made shippable and made holy."
 
-Planning Poker is an exercise is relative sizing. It's important that you look at completed stories for examples of various sizes. You can then compare these to the stories being sized and determine if they are larger or smaller.
+Planning Poker is an exercise in relative sizing. It's important that you look at completed stories for examples of various sizes. You can then compare these to the stories being sized and determine if they are larger or smaller.
 
 # 5 - “Honor your fellow estimators, that your work may be Done in the upcoming sprint."
 
@@ -45,7 +45,7 @@ Ideally, the Product Owner is present during the sizing exercise to answer any b
 
 # 8 - “You shall not steal the estimate of another."
 
-It's easy for junior members of the team to not be intimidated by senior members of the team. This is avoided by having all Planning Poker participants reveal their sizes at the same time. However, it's important that everyone stick to the size they've chosen unless they find technical information they had not considered.
+It's easy for junior members of the team to be intimidated by senior members of the team. This is avoided by having all Planning Poker participants reveal their sizes at the same time. However, it's important that everyone stick to the size they've chosen unless they find technical information they had not considered.
 
 # 9 - “You shall not prematurely show your estimate. That is an abomination."
 

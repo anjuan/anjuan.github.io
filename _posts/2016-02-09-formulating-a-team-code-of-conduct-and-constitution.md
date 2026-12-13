@@ -10,7 +10,7 @@ excerpt: "A Code of Conduct and Constitution can help your team manage how they 
 comments: true
 ---
 
-I believe that company and team culture are vital aspects of any Agile team. Culture plays out in every day interactions from how we treat each other to how we conduct meetings. I have found it useful to help my teams come up with a Code of Conduct and Team Constitution to document the culture of the team.
+I believe that company and team culture are vital aspects of any Agile team. Culture plays out in everyday interactions from how we treat each other to how we conduct meetings. I have found it useful to help my teams come up with a Code of Conduct and Team Constitution to document the culture of the team.
 
 Your culture reflects the behaviors that are rewarded or punished within your organization. A clear Code of Conduct and an accepted Constitution can help your team define their culture and make it easier for new people to integrate into the team.
 

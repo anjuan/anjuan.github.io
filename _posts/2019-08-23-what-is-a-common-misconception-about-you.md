@@ -17,7 +17,7 @@ I work at a fully remote company, and one of the services we use to help us know
 
 This question came into my inbox from Know Your Team this morning: **What’s a common misconception people might have about you?** 
 
-I thought a lot of my answer, and here's my reply:
+I thought a lot about my answer, and here's my reply:
 
 Wow, this question is a great opportunity to practice vulnerability!
 

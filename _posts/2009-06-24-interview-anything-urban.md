@@ -10,7 +10,7 @@ excerpt: "Here's an interview I did with AnythingUЯBAN about my experience bein
 comments: true
 ---
 
-*I'm reprinting an interview that I did with AnythingUЯBAN about Black in the technology field. You can find the original [here](https://anythingurban.typepad.com/the_manchild_swagga/2009/06/get-to-know-anjuan-simmons-black-male-and-in-it.html).*
+*I'm reprinting an interview that I did with AnythingUЯBAN about being Black in the technology field. You can find the original [here](https://anythingurban.typepad.com/the_manchild_swagga/2009/06/get-to-know-anjuan-simmons-black-male-and-in-it.html).*
 
 
 # Get To Know: Anjuan Simmons (Black, Male, and in IT)

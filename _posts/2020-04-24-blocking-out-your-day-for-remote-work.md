@@ -75,7 +75,7 @@ Similar to the Opening Block, it's important to have something that symbolizes t
 
 ## Arranging the Blocks
 
-Now that you understand the blocks, you can arrange them on your calendar. Yes, I recommend actually going into your calendar management tool and entering the blocks as events. You may want to mark these blocks as private so that they don't show up if you share your calendar with others. Or, you may want them to be pubic so that other people don't schedule time on top of your blocks.
+Now that you understand the blocks, you can arrange them on your calendar. Yes, I recommend actually going into your calendar management tool and entering the blocks as events. You may want to mark these blocks as private so that they don't show up if you share your calendar with others. Or, you may want them to be public so that other people don't schedule time on top of your blocks.
 
 Since Meeting Blocks can be tough to move, you may want to try using them as anchors for the other blocks. For example, you may have a weekly mid-morning status meeting. You can put an Opening Block and a Work Block before the Meeting Block occupied by the status meeting and then follow it with another Work Block and then a Break Block.
 

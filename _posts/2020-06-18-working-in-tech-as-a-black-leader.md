@@ -21,7 +21,7 @@ image: "/images/cloaked-bird-of-prey.jpg"
 
 I've worked in software development for over 20 years, and most of my career has been in management. I want to share something about the reality of working as a Black man fulfilling leadership roles in tech.
 
-I've been responsible for shipping countless features and managing large numbers of people. However, for most of the people I manage, I'm probably the first manager they've had who has been a Black man. So, I always labor under the possibility that I may be seen as a "token hire"
+I've been responsible for shipping countless features and managing large numbers of people. However, for most of the people I manage, I'm probably the first manager they've had who has been a Black man. So, I always labor under the possibility that I may be seen as a "token hire."
 
 Look, I've never seen a "let's hire unqualified Black people" program at any place I've worked. There is definitely not a "let's keep paying Black people large amounts of money even if they suck" program. If you don't deliver as a manager, you're going to quickly get fired.
 
@@ -29,7 +29,7 @@ So, the idea that I've built a career in tech just based on the color of my skin
 
 Therefore, I do my work with a bit of a chip on my shoulder. I try to be impeccable in how I present myself. Being late to a meeting? No way. Producing sloppy work? Can't have that. However, carrying this chip is a burden on top of what is already a really hard job.
 
-One reason I started speaking at tech conferences was to "show my work" and try to portray the thoughtfulness and deep understanding I have about working in software development. I'm usually the only Black man on the list speakers and sometimes the only Black man at the event.
+One reason I started speaking at tech conferences was to "show my work" and try to portray the thoughtfulness and deep understanding I have about working in software development. I'm usually the only Black man on the list of speakers and sometimes the only Black man at the event.
  
 There's not a lot of role models for what I do. There are fewer role models for where I want to go with my career. In a lot of ways, my progression requires going "where no one (like me) has gone before". And, I do all of this surrounded by systematic racism.
 

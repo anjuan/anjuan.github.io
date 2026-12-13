@@ -17,7 +17,7 @@ I've played [Werewolf](https://en.wikipedia.org/wiki/Mafia_(party_game)) (and th
 
 # A Word of Caution
 
-Werewolf is a game that requires deception and simulated killing. The deception is similar to other games like [chess](https://en.wikipedia.org/wiki/Chess) or [Monopoly](https://en.wikipedia.org/wiki/Monopoly_(game)) where you often have to hide your true intentions in order to win the game. The killing is similar to [dodgeball](https://en.wikipedia.org/wiki/Dodgeball) where you're figuratively removed from the game (albeit in an often graphically gruesome way). The elements of lying and dramatized murder can be uncomfortable to some players. Some Narrators may want to soften the violent aspects of the game and user terms like "exile" instead of "kill".
+Werewolf is a game that requires deception and simulated killing. The deception is similar to other games like [chess](https://en.wikipedia.org/wiki/Chess) or [Monopoly](https://en.wikipedia.org/wiki/Monopoly_(game)) where you often have to hide your true intentions in order to win the game. The killing is similar to [dodgeball](https://en.wikipedia.org/wiki/Dodgeball) where you're figuratively removed from the game (albeit in an often graphically gruesome way). The elements of lying and dramatized murder can be uncomfortable to some players. Some Narrators may want to soften the violent aspects of the game and use terms like "exile" instead of "kill".
 
 # Prerequisites
 
@@ -67,7 +67,7 @@ You're a regular member of the town. Perhaps you're a baker, merchant, or soldie
 
 During the day you seem to be a regular Townsperson. However, you've been kissed by the Night and transform into a Werewolf when the sun sets. Your new nature compels you to kill and eat a Townsperson every night. When the Narrator sends a private message assigning this role to you, you'll also be told the other players who are also Werewolves. How many Werewolves should you have? It depends on the number of players:
 
-* 6-8 Players : 1 Werwolf
+* 6-8 Players : 1 Werewolf
 * 9-11 Players : 2 Werewolves
 * 12-14 Players: 3 Werewolves
 * 15-17 Players: 4 Werewolves
@@ -112,7 +112,7 @@ The Narrator announces the start of the first night phase by saying, "Townspeopl
 
 {% include image.html url="/images/Start-Game.png" alt="Zoom Start Game" caption="This is the Zoom interface at night with all cameras off (except the narrator) and everyone still in the game with the Raise Hand icon next to their name in the Participants List. Magnus and Wanda are the two Werewolves." %}
 
-The Narrator prompts the Werewolves for their actions by saying, "Werewolves, who do you to kill?" The players with the Werewolf role should confer over private message with each other and select a victim. It's important to avoid accidentally sending a private message to someone who is not a Werewolf or to all of the participants. Once the Werewolves agree on who to kill, they **all** have to send a private message to the Narrator. This makes sure that the selected victim is a unanimous decision. If the private messages to the Narrator don't name the same victim, the Narrator should say, "Werewolves, you have to agree." If one or more Werewolves don't name a victim, the Narrator should say, "Werewolves, I need everyone to send me the name of who you want to kill." The Werewolves **must** select a person to kill every night, and the decision must be unanimous.
+The Narrator prompts the Werewolves for their actions by saying, "Werewolves, who do you want to kill?" The players with the Werewolf role should confer over private message with each other and select a victim. It's important to avoid accidentally sending a private message to someone who is not a Werewolf or to all of the participants. Once the Werewolves agree on who to kill, they **all** have to send a private message to the Narrator. This makes sure that the selected victim is a unanimous decision. If the private messages to the Narrator don't name the same victim, the Narrator should say, "Werewolves, you have to agree." If one or more Werewolves don't name a victim, the Narrator should say, "Werewolves, I need everyone to send me the name of who you want to kill." The Werewolves **must** select a person to kill every night, and the decision must be unanimous.
 
 The Narrator then prompts the Seer by saying, "Seer, who do you want to identify?" The player with the Seer role should send the name of another player to the Narrator over private message. The Narrator should respond over private message with, "That person is a Werewolf" or "That person is not a Werewolf". No other information should be provided to the Seer.
 
@@ -128,7 +128,7 @@ The Narrator says, "Townspeople, wake up" and all players left in the game turn 
 
 ## An Unprotected Townsperson is Killed by the Werewolves
 
-If the person selected by the Werewolves was not saved by the Healer, then the Narrator announces the death of that player. The Narrator can be dramatic by saying something like, "Everyone wakes up to see a trail of blood leading to the forrest. There you find Peter's mangled remains by the Great Oak. Curiously, there are deep claw marks in the bark of the surrounding trees. It looks like Peter put up a fight." Once someone is dead, they lower their hand to indicate in the Participants List that they are no longer in the game. Dead players can keep their cameras on during future Night phases. **It's important that dead players say nothing once removed from the game. They shouldn't announce their role, thoughts about who the Werewolves are, or share any information. The Narrator may mute them or remove them from the Zoom room if necessary.**
+If the person selected by the Werewolves was not saved by the Healer, then the Narrator announces the death of that player. The Narrator can be dramatic by saying something like, "Everyone wakes up to see a trail of blood leading to the forest. There you find Peter's mangled remains by the Great Oak. Curiously, there are deep claw marks in the bark of the surrounding trees. It looks like Peter put up a fight." Once someone is dead, they lower their hand to indicate in the Participants List that they are no longer in the game. Dead players can keep their cameras on during future Night phases. **It's important that dead players say nothing once removed from the game. They shouldn't announce their role, thoughts about who the Werewolves are, or share any information. The Narrator may mute them or remove them from the Zoom room if necessary.**
 
 ## A Protected Townsperson Was Attacked by the Werewolves
 
@@ -158,7 +158,7 @@ The game continues round after round until all of the Werewolves are killed by t
 
 The Narrator may allow the players to reveal their roles once the game is over.
 
-{% include image.html url="/images/End-Game.png" alt="Zoom End-Game" caption="This is the Zoom interface at the end of the game. The Townspeople managed to kill of Magnus, but the Werewolves have decimated most of the Townspeople. So, with only one Werewolf and another Townsperson left in the game, the Werewolves win." %}
+{% include image.html url="/images/End-Game.png" alt="Zoom End-Game" caption="This is the Zoom interface at the end of the game. The Townspeople managed to kill off Magnus, but the Werewolves have decimated most of the Townspeople. So, with only one Werewolf and another Townsperson left in the game, the Werewolves win." %}
 
 # Summary
 

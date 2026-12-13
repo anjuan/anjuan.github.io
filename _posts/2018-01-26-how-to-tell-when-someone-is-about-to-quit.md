@@ -35,7 +35,7 @@ People who are about to quit often change their movements. Instead of joining th
 
 Time is the most precious non-renewable resource, and how people spend their time tells you a lot about them. If a co-worker, who normally goes months without vacation, suddenly starts asking about the vacation policy then that's a sign they may be about to quit. They are either about to use vacation time to attend interviews, or they want to know how much they will be paid out in unused vacation.
 
-Changes in punctuality is another sign that someone may be leaving your company. Colleagues who are normally punctual in their arrival time to the office and always show up to meetings on time sometimes start running late when they're looking for other opportunities. It can be tough managing interviews and maintaining the schedule of a company you're trying to leave.
+Changes in punctuality are another sign that someone may be leaving your company. Colleagues who are normally punctual in their arrival time to the office and always show up to meetings on time sometimes start running late when they're looking for other opportunities. It can be tough managing interviews and maintaining the schedule of a company you're trying to leave.
 
 Furthermore, if co-workers who normally attend the regular happy hour after work or other evening activities suddenly stop showing up, then they may be socially closing off in anticipation of their future severance from your organization.
 
@@ -45,7 +45,7 @@ We often make our workspaces a representation of our personalities and interests
 
 ## Repository Changes
 
-A lot of the value a team creates is stored in knowledge repostories and code repositories. So, co-workers planning to leave often start making copies of these assets. They will start downloading lots of files from knowledge repositories like SharePoint and Confluence. Or, they will clone code repositories outside of the parts of the codebase in which they normally work. This is hard to see unless you have admin access to these repositories, but it can be one of the most concrete signs that someone is planning their exit. 
+A lot of the value a team creates is stored in knowledge repositories and code repositories. So, co-workers planning to leave often start making copies of these assets. They will start downloading lots of files from knowledge repositories like SharePoint and Confluence. Or, they will clone code repositories outside of the parts of the codebase in which they normally work. This is hard to see unless you have admin access to these repositories, but it can be one of the most concrete signs that someone is planning their exit. 
 
 ## Responsibility Changes
 

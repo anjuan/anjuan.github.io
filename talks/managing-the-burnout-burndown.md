@@ -7,7 +7,7 @@ title: Managing the Burnout Burndown
 permalink: /talks/managing-the-burnout-burndown/
 
 description: |-
-  In addition to managing backlogs and burndown charts, software engineers have to follow an ever-changing software landscape, manage team dynamics, and navigate office politics. Developers are, almost by definition, highly capable and strongly driven individuals. These traits are indispensable to success in creating working code, but they are also the very traits that make developers susceptible to burn out. People who can get things done often find themselves overwhelmed by their to-do lists. This talk will provide a framework for reducing burnout and consistently keeping stress levels in a managed state.
+  In addition to managing backlogs and burndown charts, software engineers have to follow an ever-changing software landscape, manage team dynamics, and navigate office politics. Developers are, almost by definition, highly capable and strongly driven individuals. These traits are indispensable to success in creating working code, but they are also the very traits that make developers susceptible to burnout. People who can get things done often find themselves overwhelmed by their to-do lists. This talk will provide a framework for reducing burnout and consistently keeping stress levels in a managed state.
 
 outline:
   - "Burnout in Tech"
@@ -63,16 +63,16 @@ testimonials:
   - event: LeadDev New York
     quotes:
       - text: |-
-          Anjuan and Aneika are giving a powerful, relatable, heartfelt talk on "Managing the burnout burndown";Escapism is expensive. We wanted develop a process that would be accessible, that dind't require privilege to access.
+          Anjuan and Aneika are giving a powerful, relatable, heartfelt talk on "Managing the burnout burndown";Escapism is expensive. We wanted to develop a process that would be accessible, that didn't require privilege to access.
       - text: |-
-          At #LeadDevNewYork Anjaun and Aneika did a brilliant talk called "Managing the Burnout Burndown", which is up [online](https://t.co/gsTpIFVg9t). I loved that it had a great framework backed by research, but also plenty of practical & pragmatic advice
+          At #LeadDevNewYork Anjuan and Aneika did a brilliant talk called "Managing the Burnout Burndown", which is up [online](https://t.co/gsTpIFVg9t). I loved that it had a great framework backed by research, but also plenty of practical & pragmatic advice
   - event: DevConf South Africa
     quotes:
       - text: very insightful presentation
       - text: This is a real issue for developers out here in the wild and  this presentation hit vital points in helping identify and resolve issues that could lead to burnout. Great job!
       - text: Anjuan has so much empathy for the developer in the trenches.
       - text: Incredible and relatable. Definitely am more aware and understand certain patterns that occurred during stressful times and how it affected my development quality. Thank you for taking the time to help us understand
-      - text: Great presentation. Made me think about ways we can avoid burnout in the team and assist other team members avoid it aswell.
+      - text: Great presentation. Made me think about ways we can avoid burnout in the team and assist other team members avoid it as well.
       - text: Very valuable points made in the presentation and I enjoyed it.
       - text: Really enjoyed the thorough Q&A session.
       - text: A great Q&A session afterward.
@@ -80,10 +80,10 @@ testimonials:
       - text: Great points on how to avoid burnout.
       - text: Really well done and well rounded with some excellent points and suggestions.
       - text: As someone who feels on the edge of burnout, this was insightful and very useful.
-      - text: Anjuan have touched on many issues relevant to us as developers and i loved seeing his passion and enthusiasm, whist sharing very useful content.
+      - text: Anjuan touched on many issues relevant to us as developers, and I loved seeing his passion and enthusiasm while sharing very useful content.
       - text: Really great talk with practical methods. Loved it!
       - text: |-
-          Cool calm accent. Really enjoyed that the presentation was concise and that he elaborated on the points in detail. It also felt like he easily lead to the next slide when talking about the final points on the previous. Was a nice, natural flow.
+          Cool calm accent. Really enjoyed that the presentation was concise and that he elaborated on the points in detail. It also felt like he easily led to the next slide when talking about the final points on the previous. Was a nice, natural flow.
 
-          Presentation seemed very natural and seemed like he knew it off-by-heart
+          Presentation seemed very natural and seemed like he knew it off by heart
 ---

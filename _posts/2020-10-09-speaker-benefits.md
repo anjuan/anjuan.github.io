@@ -37,7 +37,7 @@ By keeping my talks tightly centered around these themes, I've been able to demo
 
 ## **Develop Life Skills**
 
-Public speaking is an extremely effective ways to develop skills outside of technical expertise. To create a compelling talk, I've had to learn the art and principles of storytelling and teaching. These are skills that I use at work where I lead software engineering teams and also in my personal life.
+Public speaking is an extremely effective way to develop skills outside of technical expertise. To create a compelling talk, I've had to learn the art and principles of storytelling and teaching. These are skills that I use at work where I lead software engineering teams and also in my personal life.
 
 I've also enhanced my ability to manage complexity. There have been many times when I've had several talks accepted by different conferences, and I have to figure out where these conferences are around the world, how I'll travel between them, how to tailor my talks to the themes of the events, and solve dozens of logistical details.
 
@@ -55,7 +55,7 @@ This also includes free access to workshops. While workshops require more time t
 
 ## **Free Travel**
 
-I've visited countries I would probably never get a chance to see if I wasn't a speaker. My first trips to London, Budapest, Bogotá, and dozens of other cities happened because I went to give talks. My travel (airfare, accommodations, ground transportation, etc.) were all paid by the event organizers so I didn't have to pay for anything.
+I've visited countries I would probably never get a chance to see if I wasn't a speaker. My first trips to London, Budapest, Bogotá, and dozens of other cities happened because I went to give talks. My travel (airfare, accommodations, ground transportation, etc.) was all paid by the event organizers so I didn't have to pay for anything.
 
 My travels around the world have given me a greater appreciation for other countries and cultures. I've had experiences that I'll never forget, and I've grown as a human by taking advantage of seeing humanity around the world.
 

@@ -14,13 +14,13 @@ image: "/images/clean-the-oven-anyway.png"
 {% include image.html url="/images/clean-the-oven-anyway.png" alt="Graphic novel illustration of a man in rubber gloves cleaning an oven in an empty apartment." %}
 
 
-About 20 years ago, I had just did a dry run of data conversion code that executed perfectly except for one record. I looked at the record that failed and instantly knew why it was dropped. I was about to share the good news with my client counterpart when I got the news that the project had just been cancelled.
+About 20 years ago, I had just done a dry run of data conversion code that executed perfectly except for one record. I looked at the record that failed and instantly knew why it was dropped. I was about to share the good news with my client counterpart when I got the news that the project had just been cancelled.
 
 It was around 2006, and I was the data conversion lead on a consulting project for a software company moving its sales data out of two legacy systems and into a cloud CRM. I had one junior developer reporting to me, and we were deep in the work when the client announced it was being acquired by a much larger company resulting in the cancellation. 
 
-There was a strong pull, in that moment, to just stop. The client's attention has moved on, and the firm I worked for was already thinking about your next assignment. Nobody was going to grade the outcomes of a project that no longer existed.
+There was a strong pull, in that moment, to just stop. The client's attention had moved on, and the firm I worked for was already thinking about my next assignment. Nobody was going to grade the outcomes of a project that no longer existed.
 
-If you've ever moved out of an apartment, you know may have done the strange ritual of cleaning an oven you'll never cook in again. You do it because the landlord is going to open that door, and what they see decides your deposit and what they say when the next landlord calls to check your references. I've found that a cancelled project is a lot like that oven. The client is going to open the door after you leave.
+If you've ever moved out of an apartment, you may have done the strange ritual of cleaning an oven you'll never cook in again. You do it because the landlord is going to open that door, and what they see decides your deposit and what they say when the next landlord calls to check your references. I've found that a cancelled project is a lot like that oven. The client is going to open the door after you leave.
 
 So, I treated the ending as part of the work. I wrote a handoff document that listed every script we had built, finished and unfinished, along with the guiding principles we'd followed and the full approach for dry runs and testing. I attached all the designs. Then I sat down with the client's IT staff and walked them through it, so it wouldn't become a file in a shared folder that nobody opened. I also kept tracking the remaining effort against the estimate right up to the end, so whoever picked it up would know exactly what was left.
 

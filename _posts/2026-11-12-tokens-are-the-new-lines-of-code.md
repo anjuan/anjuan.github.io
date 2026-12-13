@@ -37,4 +37,4 @@ Look at outcomes, including who cleaned up after them. In LeadDev's annual surve
 
 Keep the leaderboard away from the review. If you want to know who's experimenting, ask in a one-on-one, and ask with curiosity. Leaderboards produce fear-driven adoption. Good one-on-ones and career conversations produce the kind that lasts.
 
-People will optimize for whatever you measure and game those measures into irrevalency. So, before review season gets busy, look at your template and verify that the thing you're measuring is the thing we actually want?
+People will optimize for whatever you measure and game those measures into irrelevancy. So, before review season gets busy, look at your template and verify that the thing you're measuring is the thing we actually want.

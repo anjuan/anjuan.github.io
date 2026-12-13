@@ -25,7 +25,7 @@ Here are the ranks (as I currently understand them) in public speaking: Private 
 
 This speaker is often asked to be on a panel with other speakers to discuss some topic within the range of their expertise. Private Panelists usually don’t have to stand on their own because there are other speakers on stage.
 
-However, Private Panelists are may occasionally get the opportunity to give solo presentations at meet-ups or small gatherings, and this is a good way to expand their network. As they refine their delivery and develop a reputation for being a good speaker, they can start moving towards the next level. 
+However, Private Panelists may occasionally get the opportunity to give solo presentations at meet-ups or small gatherings, and this is a good way to expand their network. As they refine their delivery and develop a reputation for being a good speaker, they can start moving towards the next level. 
 
 Private Panelists rarely receive compensation for their talks and must pay out-of-pocket for any speaking opportunities outside of their local area.
 
@@ -38,9 +38,9 @@ As Private Panelists hone their speaking skills, they can start submitting their
 
 {% include image.html url="/images/getting-promoted-in-public-speaking-sergeant-session.jpeg" alt="sergeant" caption="Sergeant Session (Pexels)" width=800 align="center" %}
 
-As Private Panelists successfully speak at more conferences, they will begin to be sought out by more conference organizers to fill session slots in their schedules. This becomes a self-perpetuating cycle that results in the promotion from Private Panelist to Sergeant Session. Eventually, Sergeant Sessions are receive direct invitations from event organizers to speak at events. A seasoned Sergeant Session will have to decline a number of speaking opportunities each year.
+As Private Panelists successfully speak at more conferences, they will begin to be sought out by more conference organizers to fill session slots in their schedules. This becomes a self-perpetuating cycle that results in the promotion from Private Panelist to Sergeant Session. Eventually, Sergeant Sessions receive direct invitations from event organizers to speak at events. A seasoned Sergeant Session will have to decline a number of speaking opportunities each year.
 
-A Sergeant Session can sometimes earn money through honorariums. However, when speaking outside of their home country, these speakers often have to be careful when crossing international borders. Custom agents can sometimes be harsh when they perceive that a foreigner is coming into the country to earn income. Event organizers are often experienced in navigating the visa process, and it's critical to work with them when traveling out of your home country to give a talk.
+A Sergeant Session can sometimes earn money through honorariums. However, when speaking outside of their home country, these speakers often have to be careful when crossing international borders. Customs agents can sometimes be harsh when they perceive that a foreigner is coming into the country to earn income. Event organizers are often experienced in navigating the visa process, and it's critical to work with them when traveling out of your home country to give a talk.
 
 Another way for a Sergeant Session to monetize speaking is by conducting workshops. Many conferences share workshop revenue with the people who conduct them, and this can become a significant source of revenue.
 
@@ -70,4 +70,4 @@ There is an immense amount of stress being a Colonel Chair because the responsib
 
 ## Conclusion
 
-There are the four ranks of public speaking. No matter your rank, you can help those who are less experienced and also find mentors who have been more successful than you to teach you their ways. In any case, enjoy your journey of being a speaker!
+These are the four ranks of public speaking. No matter your rank, you can help those who are less experienced and also find mentors who have been more successful than you to teach you their ways. In any case, enjoy your journey of being a speaker!

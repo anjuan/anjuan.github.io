@@ -1,5 +1,5 @@
 ---
-title: 'Amplifi HD: The Dark Fiber Saga'
+title: 'AmpliFi HD: The Dark Fiber Saga'
 author: anjuan
 layout: post
 date: "2018-01-17"
@@ -15,7 +15,7 @@ image: "/images/amplifi-the-dark-fiber-saga-header.jpeg"
 
 Like a lot of people who work in tech, my home network is a gateway to the public internet for the various devices used by my family as well as a laboratory where I test out different configurations of the internal network. 
 
-For my family, our home network is a wireless hotspot where my wife can sit on the coach using her work laptop and our kids can roam around the house on their phones and tablets watching YouTube videos, playing online games, and completing school assignments. 
+For my family, our home network is a wireless hotspot where my wife can sit on the couch using her work laptop and our kids can roam around the house on their phones and tablets watching YouTube videos, playing online games, and completing school assignments. 
 
 For me, our home network is a place where I can work remotely from my company's central office and also open ports to allow various services to work through the router. It's also a security system when I travel because I can almost feel like I'm still home by checking the various [network cameras](https://nest.com/cameras/nest-cam-iq-indoor/overview/) around the home and even get an alert when someone pushes the button on the [Ring doorbell](https://amzn.to/2YnXLwo) (*affiliate link*) next to our front door.
 
@@ -23,7 +23,7 @@ I improved my home network in 2014, but it was beginning to show its age despite
 
 {% include image.html url="/images/amplifi-the-dark-fiber-saga-mclaren-second-floor.png" alt="mclaren second floor" caption="Second Floor" width=800 align="center" %}
 
-The wireless signal on this image is just a graphical representation of the coverage of the Linksys router so I'll explain how it actually played out. Bedroom 2 is the upstairs guest bedroom, and whoever stayed in that room, obviously, enjoyed an excellent WiFi signal and speed. Bedroom 3 and Bedroom 4 are my kids' rooms, and they usually enjoyed decent signal and speed. The Learning Center is where my kids do their homework and hang out, and, since there are Gigabit Ethernet ports here (which connect to the Linksys router in the patch closet), their desktop computers have fast wired connections (i.e., WiFi wasn't an issue). The room labeled Retreat is the game room which has an X-Box that connects via WiFi. Both of these areas had pretty good wireless signal and speed.
+The wireless signal on this image is just a graphical representation of the coverage of the Linksys router so I'll explain how it actually played out. Bedroom 2 is the upstairs guest bedroom, and whoever stayed in that room, obviously, enjoyed an excellent WiFi signal and speed. Bedroom 3 and Bedroom 4 are my kids' rooms, and they usually enjoyed decent signal and speed. The Learning Center is where my kids do their homework and hang out, and, since there are Gigabit Ethernet ports here (which connect to the Linksys router in the patch closet), their desktop computers have fast wired connections (i.e., WiFi wasn't an issue). The room labeled Retreat is the game room which has an Xbox that connects via WiFi. Both of these areas had pretty good wireless signal and speed.
 
 So, the second floor, due to the close proximity of the Linksys router, wasn't a bad place to be if you wanted to roam around using the wireless network. However, the first floor was a different story:
 
@@ -64,9 +64,9 @@ I spent a day reading Troy's posts and began researching Ubiquiti's products whe
 
 {% include image.html url="/images/amplifi-the-dark-fiber-saga-as-is-patch-box.jpg" alt="patch box before" caption="The patch box and switch before the AmpliFi HD" width=800 align="center" %}
 
-This is the patch box and switch in the upstairs guest bedroom closet with (going from right to left in the picture) the AT&T fiber modem, the Linksys router I was replacing, and an old Linksys switch. Most of the blue cables run to phone drops around the house, but the ones that go into the AT&T fiber modem connect to rooms with Ethernet ports. I also hung the Linksys router off the AT&T fiber modem so that it had a fast connection to broadcast over WiFi.  By the way, the AT&T fiber modem can broadcast WiFi, but it's not very good at it. So, I disabled the wireless capability of the AT&T fiber modem and just used it for getting the fast connection into my patch box. I used the Linksys router exclusively for WiFi, but I was there to replace it with the AmplFi HD.
+This is the patch box and switch in the upstairs guest bedroom closet with (going from right to left in the picture) the AT&T fiber modem, the Linksys router I was replacing, and an old Linksys switch. Most of the blue cables run to phone drops around the house, but the ones that go into the AT&T fiber modem connect to rooms with Ethernet ports. I also hung the Linksys router off the AT&T fiber modem so that it had a fast connection to broadcast over WiFi.  By the way, the AT&T fiber modem can broadcast WiFi, but it's not very good at it. So, I disabled the wireless capability of the AT&T fiber modem and just used it for getting the fast connection into my patch box. I used the Linksys router exclusively for WiFi, but I was there to replace it with the AmpliFi HD.
 
-{% include image.html url="/images/amplifi-the-dark-fiber-saga-amplifi-hd-in-the-patch-box.jpg" alt="amplifi hd in the patch box" caption="Amplifi HD in the Patch Closet" width=800 align="center" %}
+{% include image.html url="/images/amplifi-the-dark-fiber-saga-amplifi-hd-in-the-patch-box.jpg" alt="amplifi hd in the patch box" caption="AmpliFi HD in the Patch Closet" width=800 align="center" %}
 
 I opened the AmpliFi HD and found that the packaging was very clean and minimal. You can see the square 802.11ac router and the two mesh points that extend the range of the router.
 
@@ -78,7 +78,7 @@ Going from top to bottom on the back of the AT&T fiber modem, you can see the or
 
 {% include image.html url="/images/amplifi-the-dark-fiber-saga-amplifi-plugging-in-the-amplifi-hd.jpg" alt="amplifi hd plugged in" caption="Hooking up the AmpliFi HD" width=800 align="center" %}
 
-Since the AmpliFi HD had a WAN port for the AT&T modem and four Gigabit Ethernet LAN ports, I could now connect to another of the pre-wired Ethernet ports in my house. I chose to send it to the Game Room to use with the X-Box.
+Since the AmpliFi HD had a WAN port for the AT&T modem and four Gigabit Ethernet LAN ports, I could now connect to another of the pre-wired Ethernet ports in my house. I chose to send it to the Game Room to use with the Xbox.
 
 ## Turn On and . . . Turn Down?
 
@@ -88,7 +88,7 @@ I connected the USB C power cable to the AmpliFi HD router and then plugged the 
 
 I immediately noticed a soft glow beneath the router. I've installed my fair share of routers, but this was the first one I've seen with mood lighting!
 
-I downloaded and installed Android version of the [AmpliFi WiFi app](https://play.google.com/store/apps/details?id=com.ubnt.unifihome&hl=en) on my Pixel 2 XL. 
+I downloaded and installed the Android version of the [AmpliFi WiFi app](https://play.google.com/store/apps/details?id=com.ubnt.unifihome&hl=en) on my Pixel 2 XL. 
 
 {% include image.html url="/images/amplifi-the-dark-fiber-saga-amplifi-wifi-app.png" alt="amplifi wifi app" caption="Success!" width=400 align="center" %}
 
@@ -102,7 +102,7 @@ I took one mesh point out of the box and plugged it into an outlet near my back 
 
 {% include image.html url="/images/amplifi-the-dark-fiber-saga-front-door-amplifi-antenna.jpg" alt="front door antenna" caption="The AmpliFi HD front door antenna" width=800 align="center" %}
 
-I took the other mesh point and plugged it into an outlet between my office and the front door. If you look a the upper right hand of the picture above, you'll see the edge of the August Smart Lock on my front door. Beneath the AmpliFi antenna is the square August Connect. Like I said before, I've had a lot of problems with the August Connect, and I hoped that placing a mesh point right above it would finally make it work on a consistent basis.
+I took the other mesh point and plugged it into an outlet between my office and the front door. If you look at the upper right hand of the picture above, you'll see the edge of the August Smart Lock on my front door. Beneath the AmpliFi antenna is the square August Connect. Like I said before, I've had a lot of problems with the August Connect, and I hoped that placing a mesh point right above it would finally make it work on a consistent basis.
 
 My home network now looked like this:
 
@@ -124,15 +124,15 @@ I ran wired speed tests that now consistently showed download and upload speeds 
 
 I spent several minutes doing research while standing in the upstairs closet with the patch box, and a few articles suggested that the AmpliFi router has to be in bridge mode to use fiber. In fact, [this support article by AmpliFi](https://help.amplifi.com/hc/en-us/articles/220771768-Does-AmpliFi-support-fiber-services-such-as-Google-Fiber-or-Fios-) stated:
 
-{% include image.html url="/images/amplifi-the-dark-fiber-saga-amplifi-support-bridge-mode.png" alt="amplifi bridge mode" caption="Statement from AmpliFI about bridge mode" width=600 align="center" %}
+{% include image.html url="/images/amplifi-the-dark-fiber-saga-amplifi-support-bridge-mode.png" alt="amplifi bridge mode" caption="Statement from AmpliFi about bridge mode" width=600 align="center" %}
 
 I read the last sentence to mean that I had to call AT&T to have them turn the fiber modem into bridge mode. So, while still standing in the patch closet, I called AT&T support and, after a short hold period, walked the support representative through my problem. The representative first tried to send a "strong signal" to the router which, in my opinion, wouldn't solve the problem. However, I waited the ten minutes I was told it would take for the signal to finish, went downstairs, and did a speed test. I received the same diminished performance. I communicated this to the representative who put me on hold. I then noticed that the AmpliFi HD now presented the second problem with the equipment.
 
 {% include image.html url="/images/amplifi-the-dark-fiber-saga-amplifi-hd-outage.jpg" alt="amplifi outage" caption="AmpliFi HD outage" width=800 align="center" %}
 
-My connection to the AmpliFi's wireless network disappeared so I switched to my phone's cellular data connection. I was still on hold with the AT&T representative when I saw my phone automatically reconnect to the AmpliFi's wireless network. I opened the AmplFi HD app and decided to use the built-in chat support.
+My connection to the AmpliFi's wireless network disappeared so I switched to my phone's cellular data connection. I was still on hold with the AT&T representative when I saw my phone automatically reconnect to the AmpliFi's wireless network. I opened the AmpliFi HD app and decided to use the built-in chat support.
 
-So, I was on the phone with AT&T support and live chatting with AmpliFi support. The AmpliFi support representative was very cordial and walked me through several troubleshooting steps, but none of them worked. I went downstairs and noticed that, despite the "No Internet connection" error on the AmpliFi HD router's display, my wired laptop still worked (but, still with ~500 Mbps speeds). However, while connected to the AmpliFi's wireless network, I couldn't browse anywhere online. So, the AmpliFI WiFi was dark all over my house. 
+So, I was on the phone with AT&T support and live chatting with AmpliFi support. The AmpliFi support representative was very cordial and walked me through several troubleshooting steps, but none of them worked. I went downstairs and noticed that, despite the "No Internet connection" error on the AmpliFi HD router's display, my wired laptop still worked (but, still with ~500 Mbps speeds). However, while connected to the AmpliFi's wireless network, I couldn't browse anywhere online. So, the AmpliFi WiFi was dark all over my house. 
 
 The AT&T representative let me know he would install an update to the modem that would take about 30 minutes. I hung up the phone and continued to troubleshoot with AmpliFi support, but, after several minutes, I had to leave my house for an appointment. I couldn't get back to the issue until later the next morning, and my family was not pleased that the entire wireless network was down and the only way to get online was the laptop in my office.
 
@@ -146,23 +146,23 @@ I clicked on the "Router / Router Information" link and went to this page:
 
 {% include image.html url="/images/amplifi-the-dark-fiber-saga-att-router-behind-router-2.png" alt="att router error 1" caption="AT&T router behind router" width=600 align="center" %}
 
-I surmised from this message that the AmpliFI router was fighting with the AT&T fiber modem to serve as a NAT router and assign IP addresses on the internal network. I went back to the initial page and typed in the router's password. After a couple of minutes, the AmpliFI HD returned to normal! Devices could connect to the AmpliFI's wireless network again.
+I surmised from this message that the AmpliFi router was fighting with the AT&T fiber modem to serve as a NAT router and assign IP addresses on the internal network. I went back to the initial page and typed in the router's password. After a couple of minutes, the AmpliFi HD returned to normal! Devices could connect to the AmpliFi's wireless network again.
 
-However, I was still seeing reduced performance on my wired connection. I decided to use the AmpliFI WiFI app to put the router into bridge mode. After a brief delay, I found that wired connections to the AmpliFI HD finally returned to the 900 Mbps range.
+However, I was still seeing reduced performance on my wired connection. I decided to use the AmpliFi WiFi app to put the router into bridge mode. After a brief delay, I found that wired connections to the AmpliFi HD finally returned to the 900 Mbps range.
 
 ## Drawbacks and Workarounds
 
-So, after some troubleshooting, I was finally able to use the full capability of the AmpliFi HD's WiFi mesh network to cover my house while also receiving the wired speeds I expected from AT&t's Internet 1000 service. I felt this was a good outcome, but there were some drawbacks.
+So, after some troubleshooting, I was finally able to use the full capability of the AmpliFi HD's WiFi mesh network to cover my house while also receiving the wired speeds I expected from AT&T's Internet 1000 service. I felt this was a good outcome, but there were some drawbacks.
 
-When the AmpliFi HD router operates in bridge mode, you can't use a lot of the cool features of the device. You can't set up a guest network or group devices into user profiles (like putting my son's phone and tablet into one profile and my daugther's phone and laptop into another profile). This is a serious drawback to bridge mode on the AmpliFi HD, but, until they issue a fix, you have to live without these features if you want to use a fiber service.
+When the AmpliFi HD router operates in bridge mode, you can't use a lot of the cool features of the device. You can't set up a guest network or group devices into user profiles (like putting my son's phone and tablet into one profile and my daughter's phone and laptop into another profile). This is a serious drawback to bridge mode on the AmpliFi HD, but, until they issue a fix, you have to live without these features if you want to use a fiber service.
 
 My wife and I like to entertain guests, and the removal of the ability to create a guest network with the AmpliFi router in bridge mode really bugged me. However, I found a workaround. I took my old Linksys router and connected it to a switch which was downstream of the AmpliFi router. 
 
 {% include image.html url="/images/amplifi-the-dark-fiber-saga-linksys-rebirth.jpg" alt="linksys reborn" caption="The Linksys router reborn" width=800 align="center" %}
 
-I placed it on the stair case between the Game Room and Learning center in this configuration. However, I soon saw the same AT&T message indicating that the Linksys router was fighting with the upstream AT&T fiber modem. So, I had to put the Linksys router into bridge mode, too.
+I placed it on the staircase between the Game Room and Learning center in this configuration. However, I soon saw the same AT&T message indicating that the Linksys router was fighting with the upstream AT&T fiber modem. So, I had to put the Linksys router into bridge mode, too.
 
-Bridge mode on the Linksys router also removed a lot of its capabilities. It could not longer create an explicit guest network or be configured to do things like port forwarding or create MAC filers. I also had to turn off DHCP on the Linksys router so that it could get an IP address from the upstream AT&T fiber modem. However, it was important to leave DNS on so that it could assign IP addresses to the users who connected to it as it performed guest network duties. There are good instructions on putting Linksys routers into bridge mode [here](https://www.linksys.com/fi/support-article?articleNum=137888).
+Bridge mode on the Linksys router also removed a lot of its capabilities. It could no longer create an explicit guest network or be configured to do things like port forwarding or create MAC filters. I also had to turn off DHCP on the Linksys router so that it could get an IP address from the upstream AT&T fiber modem. However, it was important to leave DHCP on so that it could assign IP addresses to the users who connected to it as it performed guest network duties. There are good instructions on putting Linksys routers into bridge mode [here](https://www.linksys.com/fi/support-article?articleNum=137888).
 
 I also made the following modifications to have the Linksys router perform as a guest network:
   * I configured the router to obtain an IPv4 address automatically so that it gets an IP address from the AT&T fiber modem.
@@ -181,17 +181,17 @@ Before I share my final thoughts about the AmpliFi HD system, remember that this
 * My Nest cameras for the back yard and garage were more reliable.
 * My Ring doorbell was more reliable.
 * The AmpliFi router has four Gigabit Ethernet LAN ports which allowed me to connect another room in my house that had an Ethernet drop in it. 
-* The AmpliFI WiFI app lets administer the system from anywhere.
-* Using the AmpliFI HD system lays the groundwork for other AmpliFi solutions like the [Teleport](https://www.amplifi.com/teleport/) which provides VPN access (assuming this works while the AmpliFi router is in bridge mode).
+* The AmpliFi WiFi app lets me administer the system from anywhere.
+* Using the AmpliFi HD system lays the groundwork for other AmpliFi solutions like the [Teleport](https://www.amplifi.com/teleport/) which provides VPN access (assuming this works while the AmpliFi router is in bridge mode).
 
 **Cons**
 
-* You must use the AmpliFI router in bridge mode if you have a fiber internet service which takes away a lot of the features of the AmpliFi HD system.
+* You must use the AmpliFi router in bridge mode if you have a fiber internet service which takes away a lot of the features of the AmpliFi HD system.
 * The mesh points have to be plugged into grounded electrical outlets which may limit where you can put them in your house.
 * The mesh points can't be used for ethernet backhaul since they can only communicate wirelessly.
 
 If you have a home the size of mine or smaller and don't use a fiber service, then I think the AmpliFi HD system is a solid solution. It's easy to use and will expand your wireless coverage.
 
-If you're trying to cover a structure with a larger footprint than my house and use a fiber service, then know that you'll have to make some pretty significant tradeoffs to use the AmpliFi HD system. I was able to workaround what was, in my opinion, the main tradeoff (the loss of a guest network hosted by the AmpliFi HD router), and the system works to my satisfaction.
+If you're trying to cover a structure with a larger footprint than my house and use a fiber service, then know that you'll have to make some pretty significant tradeoffs to use the AmpliFi HD system. I was able to work around what was, in my opinion, the main tradeoff (the loss of a guest network hosted by the AmpliFi HD router), and the system works to my satisfaction.
 
 *Note: Some of the links in this post are affiliate links which will send a small commission to me if you use them to make purchases.*

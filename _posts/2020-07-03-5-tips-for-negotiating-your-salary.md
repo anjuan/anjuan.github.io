@@ -15,7 +15,7 @@ image: "/images/5-tips-for-negotiating-your-salary-header.jpg"
 
 I've worked in the technology industry as an engineering manager for over two decades, and I've worked across several companies. So, I've had the opportunity to review several offers of employment.
 
-There's not a lot of transparency about how much companies pay, and that gives a lot of leverage to employers. If you're willing to take a lower salary than someone else with a similar back ground and set of skills, why should they pay more? After all, if you had salary offers from two relatively identical companies, would **you** take the one that paid less? 
+There's not a lot of transparency about how much companies pay, and that gives a lot of leverage to employers. If you're willing to take a lower salary than someone else with a similar background and set of skills, why should they pay more? After all, if you had salary offers from two relatively identical companies, would **you** take the one that paid less? 
 
 I've learned a few techniques for fielding the, "So, how much are you making now?" question as well as the other aspects of negotiating your salary.
 
@@ -92,13 +92,13 @@ tr:nth-child(even) {background: #CCC}
 
 <br>
 
-This is an very simplified example, but let's say Option Ⓐ in the table is the initial offer. It's a salary number that's below your target with 2 weeks of PTO and no training budget.
+This is a very simplified example, but let's say Option Ⓐ in the table is the initial offer. It's a salary number that's below your target with 2 weeks of PTO and no training budget.
 
 You receive that offer and describe Option Ⓑ: "This is a good offer. However, it's a bit lower than I expected based on the value of my background and experience. If the salary can't be adjusted, then there are a couple of things that can be changed to make this work. My family takes two vacations each year in the summer and in the winter. If we can increase the PTO to 6 weeks that would be fantastic. Also, I've had a lot of success in my career because my employers have invested in growing my skillset. So, I usually have an annual training budget of $3,000 for conferences, webinars, books, etc."
 
 However, you're a flexible and reasonable human so you continue to negotiate and describe Option Ⓒ: "If we can raise the salary to something in line with the value I bring to the company, then I think I could accept just 4 weeks of PTO and a $1,000 dollar training budget."
 
-Getting option Ⓐ,Ⓑ, or Ⓒ isn't the objective. The objective is to find out where the organization can move in response to the things you really care about. Their response will let you know how much freedom they have in each component of the total compensation package. You'll be able to see where you can press and get a lot of movement and where there's total rigidity no matter how you frame the offer.
+Getting option Ⓐ, Ⓑ, or Ⓒ isn't the objective. The objective is to find out where the organization can move in response to the things you really care about. Their response will let you know how much freedom they have in each component of the total compensation package. You'll be able to see where you can press and get a lot of movement and where there's total rigidity no matter how you frame the offer.
 
 ## 5 - Consider Asking for a Performance Bonus
 

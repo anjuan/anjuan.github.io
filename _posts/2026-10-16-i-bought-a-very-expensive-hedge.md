@@ -35,7 +35,7 @@ AI is becoming part of how work gets done whether we like it or not. If your onl
 
 So, months ago, I diversified. I bought a Mac Studio and started running open weight models on it.
 
-I want to be honest about the trade-offs, because they are significant. I love technology so I spend a lot of money in any given year on gadgers, but this was not an impulse buy. the Mac Studio was very expensive, and I had to think about the purchase for a while. Also, the open weight models I run are not as capable as the frontier models. For some tasks the gap is immediately obvious.
+I want to be honest about the trade-offs, because they are significant. I love technology so I spend a lot of money in any given year on gadgets, but this was not an impulse buy. The Mac Studio was very expensive, and I had to think about the purchase for a while. Also, the open weight models I run are not as capable as the frontier models. For some tasks the gap is immediately obvious.
 
 But, I found a sweet spot. For a lot of what I actually do (drafting, summarizing, reading unfamiliar code, thinking out loud before I write) the local models are more than good enough. Nobody throttles me at the end of the quarter. Nobody deprecates the one I had gotten used to. There's no renewal date and no seat to lose. The capability ceiling is lower, but I can roam wherever I want to go.
 

@@ -1,4 +1,5 @@
-# Talks shown as tiles on the Talks page (talks.md), in this order.
+# Talks shown as tiles on the Talks page (talks.md), in this order. The
+# `section` of each group shows as a small label on its tiles.
 #
 # Each tile's picture is a still from the talk's recording. For a talk with a
 # `youtube` video ID, script/talk_images.py saves that video's thumbnail as

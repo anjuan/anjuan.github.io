@@ -1,46 +1,44 @@
 {% comment %}
-  Talks as a grid of tiles, one section per group in _data/talks.yml.
-  Each tile links to the talk's page and shows a still from its recording:
-  the committed copy in images/talks/ when it exists, otherwise YouTube's
-  own thumbnail, otherwise a plain colored tile with the title.
+  Talks as one grid of tiles, in the order of _data/talks.yml. Each tile
+  shows its group from that file as a small label, a still from the talk's
+  recording, and the title, which links to the talk's page. The link's
+  ::after covers the whole tile, so anywhere on the tile opens the talk,
+  while a link in the tile's note stays clickable on its own.
+
+  The still is the committed copy in images/talks/ when it exists, otherwise
+  YouTube's own thumbnail, otherwise a plain colored panel with the title.
 {% endcomment %}
-<div class="talk-sections">
+<ul class="talk-grid">
 {% for group in site.data.talks %}
-  <section class="talk-section" aria-labelledby="talks-{{ group.section | slugify }}">
-    <h2 id="talks-{{ group.section | slugify }}">{{ group.section }}</h2>
-    <ul class="talk-grid">
-    {% for talk in group.talks %}
-      {% assign still = nil %}
-      {% if talk.youtube %}
-        {% assign local_path = "/images/talks/" | append: talk.youtube | append: ".jpg" %}
-        {% assign local = site.static_files | where: "path", local_path | first %}
-        {% if local %}
-          {% assign still = local_path | prepend: site.baseurl %}
-        {% else %}
-          {% assign still = "https://i.ytimg.com/vi/" | append: talk.youtube | append: "/hqdefault.jpg" %}
-        {% endif %}
+  {% for talk in group.talks %}
+    {% assign still = nil %}
+    {% if talk.youtube %}
+      {% assign local_path = "/images/talks/" | append: talk.youtube | append: ".jpg" %}
+      {% assign local = site.static_files | where: "path", local_path | first %}
+      {% if local %}
+        {% assign still = local_path | prepend: site.baseurl %}
+      {% else %}
+        {% assign still = "https://i.ytimg.com/vi/" | append: talk.youtube | append: "/hqdefault.jpg" %}
       {% endif %}
-      <li class="talk-tile">
-        <a class="talk-tile-link" href="{{ talk.url | prepend: site.baseurl }}">
-          {% if still %}
-          <span class="talk-tile-media">
-            <img src="{{ still }}" alt="" width="640" height="360" loading="lazy" decoding="async">
-            <span class="talk-tile-play" aria-hidden="true"></span>
-          </span>
-          {% else %}
-          <span class="talk-tile-media talk-tile-media--plain" aria-hidden="true">
-            <span class="talk-tile-plain-title">{{ talk.title }}</span>
-          </span>
-          {% endif %}
-          <span class="talk-tile-body">
-            <span class="talk-tile-title">{{ talk.title }}</span>
-            {% if talk.recording %}<span class="talk-tile-meta">Recorded at {{ talk.recording }}</span>{% endif %}
-          </span>
-        </a>
-        {% if talk.note %}<p class="talk-tile-note">{{ talk.note }}</p>{% endif %}
-      </li>
-    {% endfor %}
-    </ul>
-  </section>
+    {% endif %}
+  <li class="talk-tile">
+    {% if still %}
+    <div class="talk-tile-media">
+      <img src="{{ still }}" alt="" width="640" height="360" loading="lazy" decoding="async">
+      <span class="talk-tile-play" aria-hidden="true"></span>
+    </div>
+    {% else %}
+    <div class="talk-tile-media talk-tile-media--plain" aria-hidden="true">
+      <span class="talk-tile-plain-title">{{ talk.title }}</span>
+    </div>
+    {% endif %}
+    <div class="talk-tile-body">
+      <p class="talk-tile-tag">{{ group.section }}</p>
+      <h2 class="talk-tile-title"><a class="talk-tile-link" href="{{ talk.url | prepend: site.baseurl }}">{{ talk.title }}</a></h2>
+      {% if talk.recording %}<p class="talk-tile-meta">Recorded at {{ talk.recording }}</p>{% endif %}
+      {% if talk.note %}<p class="talk-tile-note">{{ talk.note }}</p>{% endif %}
+    </div>
+  </li>
+  {% endfor %}
 {% endfor %}
-</div>
+</ul>

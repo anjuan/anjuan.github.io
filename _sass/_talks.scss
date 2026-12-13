@@ -1,23 +1,12 @@
 /*------ talks page: one tile per talk, with a still from its recording ------ */
 
-// The sections start below the floated photo at the top of the page.
-.talk-sections {
-  clear: both;
-}
-
-.talk-section {
-  margin-bottom: $spacing-unit;
-
-  h2 {
-    margin-bottom: $spacing-unit / 2;
-  }
-}
-
 article ul.talk-grid {
+  // Start below the floated photo at the top of the page.
+  clear: both;
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
   gap: $spacing-unit * 0.8;
-  margin: 0;
+  margin: $spacing-unit 0;
   padding: 0;
   list-style: none;
 
@@ -27,58 +16,43 @@ article ul.talk-grid {
 }
 
 .talk-tile {
+  position: relative;
   display: flex;
   flex-direction: column;
   min-width: 0;
   margin: 0;
-}
-
-.talk-tile-link {
-  display: flex;
-  flex: 1 1 auto;
-  flex-direction: column;
   overflow: hidden;
   border: 1px solid $grey-color-light;
   border-radius: 8px;
   background: #fff;
-  color: $text-color;
-  text-decoration: none;
   box-shadow: 0 1px 2px rgba(0, 0, 0, .06);
   transition: box-shadow .2s ease, transform .2s ease, border-color .2s ease;
 
-  &:visited {
-    color: $text-color;
-  }
-
   &:hover,
-  &:focus-visible {
-    color: $text-color;
-    text-decoration: none;
+  &:focus-within {
     border-color: $clemson-purple;
     box-shadow: 0 6px 18px rgba(82, 45, 128, .18);
     transform: translateY(-2px);
   }
 
-  &:focus-visible {
+  &:focus-within {
     outline: 3px solid $brand-color;
     outline-offset: 3px;
   }
 
-  &:hover .talk-tile-title,
-  &:focus-visible .talk-tile-title {
+  &:hover .talk-tile-link {
     color: $clemson-purple;
     text-decoration: underline;
   }
 
   &:hover .talk-tile-play,
-  &:focus-visible .talk-tile-play {
+  &:focus-within .talk-tile-play {
     background-color: $clemson-purple;
   }
 }
 
 .talk-tile-media {
   position: relative;
-  display: block;
   aspect-ratio: 16 / 9;
   overflow: hidden;
   background: $clemson-purple;
@@ -87,7 +61,7 @@ article ul.talk-grid {
     display: block;
     width: 100%;
     height: 100%;
-    // YouTube's hqdefault thumbnail is 4:3 with black bars; cover crops them.
+    // YouTube's smaller thumbnails are 4:3 with black bars; cover crops them.
     object-fit: cover;
   }
 }
@@ -134,40 +108,83 @@ article ul.talk-grid {
 }
 
 .talk-tile-body {
-  display: block;
   padding: .75em 1em 1em;
+
+  p {
+    margin: 0;
+  }
 }
 
-.talk-tile-title {
-  display: block;
+.talk-tile-tag {
+  font-family: 'Titillium Web', sans-serif;
+  font-size: $fs-sm;
+  font-weight: 600;
+  color: $clemson-purple;
+}
+
+.post-content h2.talk-tile-title {
+  margin: .15em 0 0;
   font-family: 'Titillium Web', sans-serif;
   font-size: $fs-lg;
   font-weight: 600;
   line-height: $lh-tight;
-  color: $text-color;
+  letter-spacing: 0;
 }
 
-.talk-tile-meta {
-  display: block;
+.talk-tile-link {
+  color: $text-color;
+  text-decoration: none;
+
+  &:visited {
+    color: $text-color;
+  }
+
+  &:hover,
+  &:focus {
+    color: $clemson-purple;
+    text-decoration: underline;
+  }
+
+  // The tile's focus ring (on .talk-tile) replaces the link's own outline.
+  &:focus {
+    outline: none;
+  }
+
+  // Stretch the link over the whole tile.
+  &:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+  }
+}
+
+.talk-tile-meta,
+.talk-tile-note {
   margin-top: .35em;
   font-size: $fs-sm;
   color: $grey-color-dark;
 }
 
-.talk-tile-note {
-  margin: .5em 0 0;
-  font-size: $fs-sm;
-  color: $grey-color-dark;
+.talk-tile-body p.talk-tile-meta,
+.talk-tile-body p.talk-tile-note {
+  margin-top: .35em;
+}
+
+// Links in the note sit above the stretched title link.
+.talk-tile-note a {
+  position: relative;
+  z-index: 2;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .talk-tile-link,
+  .talk-tile,
   .talk-tile-play {
     transition: none;
   }
 
-  .talk-tile-link:hover,
-  .talk-tile-link:focus-visible {
+  .talk-tile:hover,
+  .talk-tile:focus-within {
     transform: none;
   }
 }

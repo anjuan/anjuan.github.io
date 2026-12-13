@@ -1,25 +1,85 @@
 ---
 layout: default
 ---
-
-<head>
-	<title>Anjuan Simmons - Technology Translator</title>
-</head>
-
+{% comment %}
+  The home page. It uses the same pieces as the talk, workshop and Book Me
+  pages (orange label, purple headings, purple buttons, white cards with a
+  purple top edge) so the site reads as one design. Styles: _sass/_home.scss.
+{% endcomment %}
 <div class="home">
-	
-<h1>Welcome</h1>
-	
-{% include image.html url="/images/Anjuan-May-2020-FINAL.jpg" alt="anjuan" width=400 align="right" %}
-	
-<p>Hello, my name is Anjuan, and I like to build things and help others understand how to build things. I'm a consultant, technologist, speaker, and author.</p>
-	
-<p>Most of the people who visit my site work in the technology field or are involved in public speaking either as speakers or event organizers. I have content available for both groups.</p>
 
-<p>If you work in the technology field, you'll probably want to read my <a href="http://anjuansimmons.com/blog/">blog</a> posts in the Software Development, Career, or Business <a href="https://anjuansimmons.com/categories/">categories</a>. These posts are written from the perspective of my decades-long career in the technology industry.</p>
-	
-<p>If you're involved in public speaking as a speaker, you can read about what I've learned as a public speaker in the Speaking <a href="https://anjuansimmons.com/categories/">category</a>. Event organizers looking for speakers can take a look at my <a href="https://anjuansimmons.com/talks/">talks</a> or learn more about how to <a href="https://anjuansimmons.com/booking/">book me</a>.</p>
+  <section class="home-hero">
+    <div class="home-hero-text">
+      <p class="talk-eyebrow">{{ site.jobtitle }}</p>
+      <h1 class="post-title home-title">Hello, my name is Anjuan.</h1>
+      <div class="talk-lede">
+        <p>I like to build things and help others understand how to build things. I’m a consultant, technologist, speaker, and author.</p>
+      </div>
+      <p class="talk-actions">
+        <a class="talk-button talk-button--primary" href="{{ '/blog/' | prepend: site.baseurl }}">Read the blog</a>
+        <a class="talk-button" href="{{ '/talks/' | prepend: site.baseurl }}">See my talks</a>
+        <a class="talk-button" href="{{ '/booking/' | prepend: site.baseurl }}">Book me</a>
+      </p>
+    </div>
+    <img class="home-portrait" src="{{ '/images/thumbs/Anjuan-May-2020-FINAL.jpg' | prepend: site.baseurl }}"
+         alt="Anjuan Simmons" width="640" height="674" decoding="async">
+  </section>
 
-<p>If you're not a technologist or involved in speaking, then feel free to get to know more <a href="https://anjuansimmons.com/about/">about me</a> or <a href="https://anjuansimmons.com/contact/">contact me</a>. I would love to get to know you better!</p>
-	
+  <section class="talk-section home-section" aria-labelledby="start-heading">
+    <h2 id="start-heading">Where to start</h2>
+    <p class="talk-section-intro">Most of the people who visit my site work in the technology field or are involved in public speaking either as speakers or event organizers. I have content available for both groups.</p>
+
+    <ul class="home-cards">
+      <li class="home-card">
+        <h3>If you work in technology</h3>
+        <p>Read my blog posts in the <a href="{{ '/categories/#Tech' | prepend: site.baseurl }}">Tech</a>, <a href="{{ '/categories/#Leadership' | prepend: site.baseurl }}">Leadership</a>, and <a href="{{ '/categories/#Career' | prepend: site.baseurl }}">Career</a> categories. These posts are written from the perspective of my decades-long career in the technology industry.</p>
+      </li>
+      <li class="home-card">
+        <h3>If you’re a speaker</h3>
+        <p>Read about what I’ve learned as a public speaker in the <a href="{{ '/categories/#Speaking' | prepend: site.baseurl }}">Speaking</a> category.</p>
+      </li>
+      <li class="home-card">
+        <h3>If you organize events</h3>
+        <p>Take a look at my <a href="{{ '/talks/' | prepend: site.baseurl }}">talks</a> and <a href="{{ '/workshops/' | prepend: site.baseurl }}">workshops</a>, or learn more about how to <a href="{{ '/booking/' | prepend: site.baseurl }}">book me</a>.</p>
+      </li>
+      <li class="home-card">
+        <h3>Everyone else</h3>
+        <p>Feel free to get to know more <a href="{{ '/about/' | prepend: site.baseurl }}">about me</a> or <a href="{{ '/contact/' | prepend: site.baseurl }}">contact me</a>. I would love to get to know you better!</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="talk-section home-section" aria-labelledby="posts-heading">
+    <div class="home-section-head">
+      <h2 id="posts-heading">Latest from the blog</h2>
+      <a class="home-more" href="{{ '/blog/' | prepend: site.baseurl }}">All posts</a>
+    </div>
+    <ul class="home-posts">
+      {% for post in site.posts limit:3 %}
+      {% assign post_image = post.image | default: site.default_post_image %}
+      {% assign image_file = post_image | split: "/" | last %}
+      {% assign ext_length = image_file | split: "." | last | size | plus: 1 %}
+      {% assign stem_length = image_file | size | minus: ext_length %}
+      {% assign thumb_path = image_file | slice: 0, stem_length | prepend: "/images/thumbs/" | append: ".jpg" %}
+      {% assign thumb_file = site.static_files | where: "path", thumb_path | first %}
+      {% if thumb_file %}{% assign list_image = thumb_path %}{% else %}{% assign list_image = post_image %}{% endif %}
+      <li class="home-post">
+        <div class="home-post-media"><img src="{{ list_image | prepend: site.baseurl }}" alt="" loading="lazy" decoding="async"></div>
+        <div class="home-post-body">
+          <p class="home-post-date">{{ post.date | date: '%B %-d, %Y' }}</p>
+          <h3><a class="home-post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a></h3>
+        </div>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="talk-section home-section" aria-labelledby="talks-heading">
+    <div class="home-section-head">
+      <h2 id="talks-heading">Featured talks</h2>
+      <a class="home-more" href="{{ '/talks/' | prepend: site.baseurl }}">All talks</a>
+    </div>
+    {% include talk-tiles.html limit=3 heading_level=3 %}
+  </section>
+
 </div>

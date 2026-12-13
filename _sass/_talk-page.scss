@@ -66,6 +66,10 @@ h1.talk-title {
   line-height: 1.55;
   color: #333;
 
+  @include media-query($on-palm) {
+    font-size: $fs-base;
+  }
+
   p {
     margin: 0 0 .75em;
   }
@@ -186,6 +190,11 @@ h1.talk-title {
 .talk-body {
   // Body text stays in the site's reading font; headings and labels in sans.
   font-size: $fs-base;
+
+  // The site italicizes h3 in posts; talk pages keep their labels upright.
+  h3 {
+    font-style: normal;
+  }
 }
 
 .talk-section {
@@ -382,6 +391,10 @@ article ul.talk-podcasts {
 .post-content h3.talk-podcast-title {
   margin: 0 0 .6em;
   font-size: $fs-base;
+
+  a {
+    color: $clemson-purple;
+  }
 }
 
 .talk-podcast-player {
@@ -406,16 +419,18 @@ article ul.talk-podcasts {
   margin-top: 0;
 }
 
+// Cards flow in columns like a masonry wall, so a short quote takes a short
+// card instead of stretching to match the longest one in its row.
 article ul.talk-quotes {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: $spacing-unit * .5;
+  columns: 3 260px;
+  column-gap: $spacing-unit * .5;
   margin: 0;
   padding: 0;
   list-style: none;
 
   > li {
-    margin: 0;
+    margin: 0 0 ($spacing-unit * .5);
+    break-inside: avoid;
   }
 
   > li:before {
@@ -424,9 +439,7 @@ article ul.talk-quotes {
 }
 
 .talk-quote {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+  display: block;
   padding: 1em 1.1em;
   border: 1px solid $grey-color-light;
   border-left: 4px solid $clemson-purple;
@@ -460,10 +473,14 @@ article ul.talk-quotes {
   font-size: $fs-sm;
   font-weight: $fw-semibold;
   color: $grey-color-dark;
+
+  a {
+    color: $clemson-purple;
+  }
 }
 
 .talk-quotes-more {
-  margin-top: $spacing-unit * .5;
+  margin-bottom: $spacing-unit * .5;
 
   summary {
     display: inline-block;

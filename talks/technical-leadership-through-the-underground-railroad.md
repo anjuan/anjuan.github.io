@@ -14,12 +14,6 @@ description: |-
 
   The Underground Railroad provides insights that technical leaders can use to improve their teams, products, and customer relationships. This talk will share timeless lessons of courage and leadership from the men and women who risked everything for the success of their teams.
 
-photo:
-  src: /images/talks/photos/technical-leadership-through-the-underground-railroad.jpg
-  width: 1200
-  height: 801
-  caption: Giving my Technical Leadership Through the Underground Railroad keynote at QCon London.
-
 outline:
   - "A Technical Leader in Trouble"
   - "The Underground Railroad"

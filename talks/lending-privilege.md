@@ -20,12 +20,6 @@ pitch: |-
 slides_note: |-
   The photos I used in my slides for Bea, Elle, and Em came from the [Women of Color in Tech Chat stock image repository](https://www.flickr.com/photos/wocintechchat/albums). It's a great source of inclusive stock photography for your presentations!
 
-photo:
-  src: /images/talks/photos/lending-privilege.jpg
-  width: 1200
-  height: 800
-  caption: Giving my Lending Privilege talk in Budapest at the Stretch leadership conference.
-
 recordings:
   - title: The Lead Developer New York
     youtube: 1K8Gz7fMevo

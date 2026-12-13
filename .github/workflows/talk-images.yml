@@ -10,7 +10,7 @@ name: Talk images
 
 on:
   push:
-    branches: [master, talks-video-tiles]
+    branches: [master]
     paths:
       - "_data/talks.yml"
       - "script/talk_images.py"

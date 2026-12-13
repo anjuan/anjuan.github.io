@@ -1,0 +1,30 @@
+name: Podcast link check (temporary)
+on:
+  push:
+    branches: [talk-pages-design-preview]
+    paths: [".github/workflows/podcast-check.yml"]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for id in nNdUYYmczAU ZZmfwIOiVx8 YUEvsk9TzmM; do
+            echo "== youtube $id"; curl -s "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=$id&format=json" | head -c 400; echo
+          done
+          for u in \
+            "https://player.acast.com/betterfasterhappier/episodes/5d45e5ce833846051f8618c2" \
+            "https://anchor.fm/cohere/embed/episodes/Burnout-with-Aneika-and-Anjuan-Simmons-eddv1l/a-a22i5n0" \
+            "https://player.simplecast.com/2d123c36-a90d-4372-9caa-bd35cb4a1f08?dark=true" \
+            "https://api.simplecast.com/episodes/2d123c36-a90d-4372-9caa-bd35cb4a1f08" \
+            "https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/847154221" \
+            "https://art19.com/shows/inside-intercom/episodes/8100eaed-8d23-444a-a558-39ddd28ac68f/embed?theme=dark-custom" \
+            "https://www.stitcher.com/podcast/under-the-hood-of-developer-marketing/e/67318353" \
+            "https://www.ustream.tv/recorded/102838989" \
+            "http://confreaks.tv/videos/rockymountainruby2017-leadership-lessons-from-the-agile-manifesto" \
+            "https://confreaks.tv/videos/rubyconf2017-lending-privilege" \
+            "http://confreaks.tv/videos/devopsdayschicago2017-ignites-lending-privilege" \
+            "https://www.infoq.com/presentations/agile-manifesto-principles-leader" \
+            "https://www.infoq.com/presentations/diversity-inclusion-technology" \
+            "https://drive.google.com/file/d/1o7lkruTV8P9DaCW9Q8p6VSEZpMxgLpAq/view" ; do
+            echo "== $u"; curl -s -o /tmp/b -L -w "%{http_code} %{url_effective}\n" -A "Mozilla/5.0" "$u"; grep -o '<title>[^<]*' /tmp/b | head -1; grep -o '"title":"[^"]*' /tmp/b | head -2
+          done

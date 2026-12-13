@@ -1,0 +1,198 @@
+/*------ talks page: one tile per talk, with a still from its recording ------ */
+
+article ul.talk-grid {
+  // Start below the floated photo at the top of the page.
+  clear: both;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: $spacing-unit * 0.8;
+  margin: $spacing-unit 0;
+  padding: 0;
+  list-style: none;
+
+  > li:before {
+    content: none;
+  }
+}
+
+.talk-tile {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid $grey-color-light;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .06);
+  transition: box-shadow .2s ease, transform .2s ease, border-color .2s ease;
+
+  &:hover,
+  &:focus-within {
+    border-color: $clemson-purple;
+    box-shadow: 0 6px 18px rgba(82, 45, 128, .18);
+    transform: translateY(-2px);
+  }
+
+  &:focus-within {
+    outline: 3px solid $brand-color;
+    outline-offset: 3px;
+  }
+
+  &:hover .talk-tile-link {
+    color: $clemson-purple;
+    text-decoration: underline;
+  }
+
+  &:hover .talk-tile-play,
+  &:focus-within .talk-tile-play {
+    background-color: $clemson-purple;
+  }
+}
+
+.talk-tile-media {
+  position: relative;
+  box-sizing: border-box;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: $clemson-purple;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    // YouTube's smaller thumbnails are 4:3 with black bars; cover crops them.
+    object-fit: cover;
+  }
+}
+
+// A round play badge in the corner, so a tile reads as "there's a video".
+.talk-tile-play {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, .7);
+  transition: background-color .2s ease;
+
+  &:after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 55%;
+    transform: translate(-50%, -50%);
+    border-style: solid;
+    border-width: 8px 0 8px 13px;
+    border-color: transparent transparent transparent #fff;
+  }
+}
+
+// Fallback for a talk with no recording: the title on a colored panel.
+.talk-tile-media--plain {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1em;
+  background: linear-gradient(135deg, $clemson-purple, $rich-black);
+}
+
+.talk-tile-plain-title {
+  color: #fff;
+  font-family: 'Titillium Web', sans-serif;
+  font-size: $fs-xl;
+  font-weight: 600;
+  line-height: $lh-tight;
+  text-align: center;
+}
+
+.talk-tile-body {
+  padding: .75em 1em 1em;
+
+  p {
+    margin: 0;
+  }
+}
+
+.talk-tile-tag {
+  font-family: 'Titillium Web', sans-serif;
+  font-size: $fs-sm;
+  font-weight: 600;
+  color: $clemson-purple;
+}
+
+.post-content h2.talk-tile-title {
+  margin: .15em 0 0;
+  font-family: 'Titillium Web', sans-serif;
+  font-size: $fs-lg;
+  font-weight: 600;
+  line-height: $lh-tight;
+  letter-spacing: 0;
+}
+
+.talk-tile-link {
+  color: $text-color;
+  text-decoration: none;
+
+  &:visited {
+    color: $text-color;
+  }
+
+  &:hover,
+  &:focus {
+    color: $clemson-purple;
+    text-decoration: underline;
+  }
+
+  // The tile's focus ring (on .talk-tile) replaces the link's own outline.
+  &:focus {
+    outline: none;
+  }
+
+  // Stretch the link over the whole tile.
+  &:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+  }
+}
+
+.talk-tile-meta,
+.talk-tile-note {
+  margin-top: .35em;
+  font-size: $fs-sm;
+  color: $grey-color-dark;
+}
+
+.talk-tile-body p.talk-tile-meta,
+.talk-tile-body p.talk-tile-note {
+  margin-top: .35em;
+}
+
+// Links in the note sit above the stretched title link.
+.talk-tile-note a {
+  position: relative;
+  z-index: 2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .talk-tile,
+  .talk-tile-play {
+    transition: none;
+  }
+
+  .talk-tile:hover,
+  .talk-tile:focus-within {
+    transform: none;
+  }
+}
+
+// Phones: one tile per row.
+@include media-query($on-palm) {
+  article ul.talk-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

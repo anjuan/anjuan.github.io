@@ -53,6 +53,7 @@ article ul.talk-grid {
 
 .talk-tile-media {
   position: relative;
+  box-sizing: border-box;
   aspect-ratio: 16 / 9;
   overflow: hidden;
   background: $clemson-purple;

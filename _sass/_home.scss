@@ -1,0 +1,212 @@
+/*------ home page (index.html) ------ */
+//
+// Built from the same pieces as the talk, workshop and Book Me pages.
+
+.home-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 260px;
+  gap: $spacing-unit * 1.2;
+  align-items: center;
+  padding-bottom: $spacing-unit;
+  margin-bottom: $spacing-unit;
+  border-bottom: 1px solid $grey-color-light;
+
+  @include media-query($on-palm) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: $spacing-unit * 0.8;
+  }
+
+  .talk-actions {
+    margin-bottom: 0;
+  }
+}
+
+h1.home-title {
+  margin: 0 0 .4em;
+  font-size: $fs-3xl * 1.15;
+  line-height: 1.1;
+  letter-spacing: -0.5px;
+
+  @include media-query($on-palm) {
+    font-size: $fs-3xl * .9;
+  }
+}
+
+.home-portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, .12);
+
+  @include media-query($on-palm) {
+    order: -1;
+    width: 160px;
+  }
+}
+
+.home-section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1em;
+
+  h2 {
+    margin: 0 0 .6em;
+    font-family: 'Titillium Web', sans-serif;
+    font-size: $fs-2xl;
+    font-weight: 600;
+    color: $clemson-purple;
+  }
+}
+
+.home-more {
+  font-family: $font-sans;
+  font-size: $fs-sm;
+  font-weight: $fw-semibold;
+  color: $clemson-purple;
+  white-space: nowrap;
+}
+
+// "Where to start": the same cards as the Book Me page.
+.home ul.home-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: $spacing-unit * 0.8;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  @include media-query($on-palm) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  > li:before {
+    content: none;
+  }
+}
+
+.home-card {
+  min-width: 0;
+  margin: 0;
+  padding: $spacing-unit * 0.8;
+  border: 1px solid $grey-color-light;
+  border-top: 4px solid $clemson-purple;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .06);
+
+  h3 {
+    margin: 0 0 .5em;
+    font-family: 'Titillium Web', sans-serif;
+    font-size: $fs-lg;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.25;
+    color: $clemson-purple;
+  }
+
+  p {
+    margin: 0;
+    font-size: $fs-base * .95;
+    line-height: 1.55;
+  }
+}
+
+// "Latest from the blog": tiles shaped like the talk tiles.
+.home ul.home-posts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: $spacing-unit * 0.8;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  @include media-query($on-palm) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  > li:before {
+    content: none;
+  }
+}
+
+.home-post {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid $grey-color-light;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .06);
+  transition: box-shadow .2s ease, transform .2s ease, border-color .2s ease;
+
+  &:hover,
+  &:focus-within {
+    border-color: $clemson-purple;
+    box-shadow: 0 6px 18px rgba(82, 45, 128, .18);
+    transform: translateY(-2px);
+  }
+
+  &:focus-within {
+    outline: 3px solid $brand-color;
+    outline-offset: 3px;
+  }
+}
+
+.home-post-media {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: $clemson-purple;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.home-post-body {
+  padding: .75em 1em 1em;
+
+  h3 {
+    margin: 0;
+    font-family: 'Titillium Web', sans-serif;
+    font-size: $fs-lg;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.25;
+  }
+}
+
+.home-post-date {
+  margin: 0 0 .3em;
+  font-family: $font-sans;
+  font-size: $fs-sm;
+  color: $grey-color-dark;
+}
+
+.home-post-link {
+  color: $text-color;
+  text-decoration: none;
+
+  // The whole tile is the link.
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+  }
+
+  &:focus {
+    outline: none;
+  }
+}
+
+.home-post:hover .home-post-link {
+  color: $clemson-purple;
+  text-decoration: underline;
+}

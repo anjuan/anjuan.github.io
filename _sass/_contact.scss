@@ -1,0 +1,98 @@
+/*------ Contact page (contact.md) ------ */
+//
+// Same pieces as the Book Me and About pages: the lead paragraph, white
+// cards with a purple top edge, and purple Titillium headings. The Google
+// Form sits inside its own card, at full width and tall enough that the
+// page scrolls instead of the form.
+
+.contact-intro {
+  padding-bottom: $spacing-unit * 0.8;
+  margin-bottom: $spacing-unit;
+  border-bottom: 1px solid $grey-color-light;
+}
+
+article ul.contact-tips {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: $spacing-unit * 0.6;
+  margin: 0 0 $spacing-unit * 1.2;
+  padding: 0;
+  list-style: none;
+
+  @include media-query($on-palm) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  > li:before {
+    content: none;
+  }
+}
+
+.contact-tip {
+  min-width: 0;
+  margin: 0;
+  padding: $spacing-unit * 0.6 $spacing-unit * 0.7;
+  border-left: 4px solid $clemson-purple;
+  border-radius: 6px;
+  background: #f1edf6;   // the same pale purple as the closing panels
+
+  h2 {
+    margin: 0 0 .3em;
+    font-family: 'Titillium Web', sans-serif;
+    font-size: $fs-lg;
+    font-weight: 600;
+    line-height: 1.25;
+    color: $clemson-purple;
+  }
+
+  p {
+    margin: 0;
+    font-size: $fs-base * .95;
+    line-height: 1.55;
+  }
+}
+
+.contact-form-card {
+  margin: 0 0 $spacing-unit;
+  border: 1px solid $grey-color-light;
+  border-top: 4px solid $clemson-purple;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .06);
+  overflow: hidden;
+}
+
+.contact-form-head {
+  padding: $spacing-unit * 0.8 $spacing-unit $spacing-unit * 0.4;
+
+  @include media-query($on-palm) {
+    padding: $spacing-unit * 0.7 $spacing-unit * 0.6 $spacing-unit * 0.3;
+  }
+
+  h2 {
+    margin: 0 0 .3em;
+    font-family: 'Titillium Web', sans-serif;
+    font-size: $fs-2xl;
+    font-weight: 600;
+    color: $clemson-purple;
+  }
+
+  p {
+    margin: 0;
+    max-width: 42rem;
+  }
+}
+
+// Google Forms lays itself out up to about 640px wide, so the frame fills
+// the card and centers the form inside it.
+.contact-form-frame {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 1250px;
+  border: 0;
+
+  @include media-query($on-palm) {
+    height: 1400px;
+  }
+}

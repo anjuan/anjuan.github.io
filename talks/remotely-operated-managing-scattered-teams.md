@@ -31,6 +31,11 @@ outline:
 
 slides: https://speakerdeck.com/anjuan/remotely-operated-managing-scattered-teams
 
+recordings:
+  - title: QCon Plus 2021
+    url: https://www.infoq.com/presentations/managing-remote-operate-teams/
+    site: InfoQ
+
 testimonials:
   - event: QCon Plus 2021
     quotes:

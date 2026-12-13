@@ -10,44 +10,26 @@
   YouTube's own thumbnail, otherwise a plain colored panel with the title.
 
   Optional parameters: `exclude` leaves out the talk whose url matches (a
-  talk page uses it to list the other talks), and `heading_level` sets the
-  tag of each tile's title (2 by default).
+  talk page uses it to list the other talks), `heading_level` sets the tag of
+  each tile's title (2 by default), and `limit` caps the number of tiles.
+  With `prefer`, the talks in that group come first, then the rest.
 {% endcomment %}
-{% assign tile_heading = include.heading_level | default: 2 %}
+{% assign tile_limit = include.limit | default: 1000 %}
+{% assign tile_count = 0 %}
 <ul class="talk-grid">
-{% for group in site.data.talks %}
-  {% for talk in group.talks %}
-    {% if include.exclude and talk.url == include.exclude %}{% continue %}{% endif %}
-    {% assign still = nil %}
-    {% if talk.image %}
-      {% assign still = talk.image | prepend: site.baseurl %}
-    {% elsif talk.youtube %}
-      {% assign local_path = "/images/talks/" | append: talk.youtube | append: ".jpg" %}
-      {% assign local = site.static_files | where: "path", local_path | first %}
-      {% if local %}
-        {% assign still = local_path | prepend: site.baseurl %}
-      {% else %}
-        {% assign still = "https://i.ytimg.com/vi/" | append: talk.youtube | append: "/hqdefault.jpg" %}
-      {% endif %}
+{% for pass in (1..2) %}
+  {% if pass == 2 and include.prefer == nil %}{% break %}{% endif %}
+  {% for group in site.data.talks %}
+    {% if include.prefer %}
+      {% if pass == 1 and group.section != include.prefer %}{% continue %}{% endif %}
+      {% if pass == 2 and group.section == include.prefer %}{% continue %}{% endif %}
     {% endif %}
-  <li class="talk-tile">
-    {% if still %}
-    <div class="talk-tile-media">
-      <img src="{{ still }}" alt="" width="640" height="360" loading="lazy" decoding="async">
-      <span class="talk-tile-play" aria-hidden="true"></span>
-    </div>
-    {% else %}
-    <div class="talk-tile-media talk-tile-media--plain" aria-hidden="true">
-      <span class="talk-tile-plain-title">{{ talk.title }}</span>
-    </div>
-    {% endif %}
-    <div class="talk-tile-body">
-      <p class="talk-tile-tag">{{ group.section }}</p>
-      <h{{ tile_heading }} class="talk-tile-title"><a class="talk-tile-link" href="{{ talk.url | prepend: site.baseurl }}">{{ talk.title }}</a></h{{ tile_heading }}>
-      {% if talk.recording %}<p class="talk-tile-meta">Recorded at {{ talk.recording }}</p>{% endif %}
-      {% if talk.note %}<p class="talk-tile-note">{{ talk.note }}</p>{% endif %}
-    </div>
-  </li>
+    {% for talk in group.talks %}
+      {% if include.exclude and talk.url == include.exclude %}{% continue %}{% endif %}
+      {% if tile_count >= tile_limit %}{% break %}{% endif %}
+      {% assign tile_count = tile_count | plus: 1 %}
+      {% include talk-tile.html talk=talk section=group.section heading_level=include.heading_level %}
+    {% endfor %}
   {% endfor %}
 {% endfor %}
 </ul>

@@ -41,25 +41,31 @@ recordings:
     youtube: oUWw6h-mi0o
   - title: GitHub CodeConf Los Angeles
     youtube: FVEY8p7vk0s
-  - title: DevOps Days Chicago (Ignite Talk)
-    url: http://confreaks.tv/videos/devopsdayschicago2017-ignites-lending-privilege
-    site: Confreaks
-  - title: CraftConf Budapest
-    url: https://www.ustream.tv/recorded/102838989
-    site: Ustream
   - title: QCon London
     url: https://www.infoq.com/presentations/diversity-inclusion-technology
     site: InfoQ
-  - title: RubyConf New Orleans
-    url: https://confreaks.tv/videos/rubyconf2017-lending-privilege
-    site: Confreaks
+  - title: NDC Oslo 2021
+    youtube: mg70_BesZ1Y
+  - title: RubyConf New Orleans 2017
+    youtube: zd4PsSk_0iQ
+  - title: Craft Conference Budapest 2017
+    youtube: vS617j6rD5o
+  - title: DevOpsDays Chicago 2017 (Ignite Talk)
+    youtube: WzE4_miPZR4
+  - title: OSCON Austin 2016 (Ignite Talk)
+    youtube: 97eZSB-Le2Y
+  - title: DevRelCon
+    youtube: k5n0cwAbX8w
+  - title: Workforce Diversity Management with Scott Davis
+    youtube: f9oppjeFN3Q
+  - title: "Rotman School of Management: Defining Privilege (short clip)"
+    youtube: 6uppUNSpRVg
+  - title: "Rotman School of Management: Being an Ally (short clip)"
+    youtube: qgSMH-bF8VA
 
 podcasts:
-  - title: "INSPIRE 20, EP04: Anjuan Simmons, Engineering Coach"
-    url: https://soundcloud.com/user-699370465/inspire20-anjuan-simmons
-    player: https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/847154221&color=%231b5da0&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true
-    height: 166
-  - player: https://art19.com/shows/inside-intercom/episodes/8100eaed-8d23-444a-a558-39ddd28ac68f/embed?theme=dark-custom
+  - title: Inside Intercom
+    player: https://art19.com/shows/inside-intercom/episodes/8100eaed-8d23-444a-a558-39ddd28ac68f/embed?theme=dark-custom
     height: 200
 
 testimonials:

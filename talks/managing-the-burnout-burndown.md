@@ -26,22 +26,44 @@ outline:
 slides: https://speakerdeck.com/anjuan/managing-the-burnout-burndown
 
 recordings:
-  - title: DevRelCon London
-    drive: 1o7lkruTV8P9DaCW9Q8p6VSEZpMxgLpAq
   - title: NDC Sydney (virtual)
     youtube: YUEvsk9TzmM
+  - title: NDC Sydney 2024
+    youtube: b14Q8Rzz5Yg
+  - title: NDC Oslo 2022 (keynote)
+    youtube: p0oTrCZ5acE
+  - title: NDC Conferences (keynote)
+    youtube: yl41A7UVrPE
+  - title: Craft Conference 2021, with Dr. Aneika Simmons
+    youtube: NZxuFZNo3YM
+  - title: Heartifacts 2020, with Dr. Aneika Simmons
+    youtube: RjYOEYVAv64
+  - title: Alt::BrightonRuby 2020
+    youtube: f6_G_exwwsg
+  - title: DevConf Live 2020
+    youtube: C0NOI0G1Uxw
+  - title: DevRelCon London 2019
+    youtube: Lji6ApUdE3I
+  - title: LeadDev New York, with Dr. Aneika Simmons
+    youtube: e2dgOfedI3A
 
 podcasts:
-  - youtube: nNdUYYmczAU
-  - youtube: ZZmfwIOiVx8
+  - title: Mays MasterCast
+    youtube: nNdUYYmczAU
+  - title: Jimmie Johnson's leadership podcast
+    youtube: ZZmfwIOiVx8
   - player: https://player.acast.com/betterfasterhappier/episodes/5d45e5ce833846051f8618c2
     height: 110
-  - player: https://anchor.fm/cohere/embed/episodes/Burnout-with-Aneika-and-Anjuan-Simmons-eddv1l/a-a22i5n0
+  - title: Cohere
+    player: https://anchor.fm/cohere/embed/episodes/Burnout-with-Aneika-and-Anjuan-Simmons-eddv1l/a-a22i5n0
     height: 102
-  - player: https://player.simplecast.com/2d123c36-a90d-4372-9caa-bd35cb4a1f08?dark=true
+  - title: Hanselminutes with Scott Hanselman
+    player: https://player.simplecast.com/2d123c36-a90d-4372-9caa-bd35cb4a1f08?dark=true
     height: 200
-  - title: Under the Hood of Developer Marketing
-    url: https://www.stitcher.com/podcast/under-the-hood-of-developer-marketing/e/67318353
+  - title: "SlashData: Save yourself from burnouts in DevRel"
+    youtube: AgHleiO0sbI
+  - title: "Texas A&M Mays Full-Time MBA: Building Burnout Resistant Teams"
+    youtube: 1Icg0R13-HI
 
 testimonials:
   - event: LeadDev New York

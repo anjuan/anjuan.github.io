@@ -1,0 +1,35 @@
+{% comment %}
+One talk tile, used by talk-tiles.html. Parameters: `talk` (an entry from
+_data/talks.yml), `section` (its group label) and `heading_level`.
+{% endcomment %}
+{% assign tile_heading = include.heading_level | default: 2 %}
+{% assign still = nil %}
+{% if include.talk.image %}
+  {% assign still = include.talk.image | prepend: site.baseurl %}
+{% elsif include.talk.youtube %}
+  {% assign local_path = "/images/talks/" | append: include.talk.youtube | append: ".jpg" %}
+  {% assign local = site.static_files | where: "path", local_path | first %}
+  {% if local %}
+      {% assign still = local_path | prepend: site.baseurl %}
+  {% else %}
+      {% assign still = "https://i.ytimg.com/vi/" | append: include.talk.youtube | append: "/hqdefault.jpg" %}
+  {% endif %}
+{% endif %}
+<li class="talk-tile">
+{% if still %}
+  <div class="talk-tile-media">
+    <img src="{{ still }}" alt="" width="640" height="360" loading="lazy" decoding="async">
+    <span class="talk-tile-play" aria-hidden="true"></span>
+  </div>
+{% else %}
+  <div class="talk-tile-media talk-tile-media--plain" aria-hidden="true">
+    <span class="talk-tile-plain-title">{{ include.talk.title }}</span>
+  </div>
+{% endif %}
+  <div class="talk-tile-body">
+    <p class="talk-tile-tag">{{ include.section }}</p>
+    <h{{ tile_heading }} class="talk-tile-title"><a class="talk-tile-link" href="{{ include.talk.url | prepend: site.baseurl }}">{{ include.talk.title }}</a></h{{ tile_heading }}>
+  {% if include.talk.recording %}<p class="talk-tile-meta">Recorded at {{ include.talk.recording }}</p>{% endif %}
+  {% if include.talk.note %}<p class="talk-tile-note">{{ include.talk.note }}</p>{% endif %}
+  </div>
+</li>

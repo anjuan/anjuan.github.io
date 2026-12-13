@@ -16,6 +16,17 @@
 #   recording  Where that recording was made (optional, shown under the title)
 #   note       Extra line under the tile, HTML allowed (optional)
 
+- section: AI and Engineering Leadership
+  talks:
+    - title: "FORTRAN's AI Playbook: Leadership Lessons from History"
+      url: /talks/fortrans-ai-playbook/
+      youtube: EYpLABn_uDg
+      recording: LDX3 London 2025
+    - title: "From MVP to GitHub.com: An AI Story of Engineering and Product Collaboration"
+      url: /talks/from-mvp-to-github-com/
+      youtube: CKqW8xdlLuE
+      recording: NDC Conferences
+
 - section: Burnout
   talks:
     - title: Managing the Burnout Burndown
@@ -39,7 +50,15 @@
     - title: "Remotely Operated: Managing Scattered Teams"
       url: /talks/remotely-operated-managing-scattered-teams/
       youtube: n2FeCZ26pQk
-      recording: Craft Conference (virtual)
+      recording: Craft Conference 2022, with Dr. Aneika Simmons
+    - title: "Capability, Vulnerability, Fallibility, and Flexibility: A Permission System for Trust"
+      url: /talks/a-permission-system-for-trust/
+      youtube: -6iRgh9FCOs
+      recording: NDC Minnesota 2022 (keynote)
+    - title: "Backwards Compatible: Lessons from a Quarter Century in Software"
+      url: /talks/backwards-compatible/
+      youtube: eQ9Tbm4q3UA
+      recording: LeadDev Berlin 2024
 
 - section: Inclusion and Diversity
   talks:
@@ -47,3 +66,7 @@
       url: /talks/lending-privilege/
       youtube: hyiMathkUrQ
       recording: Stretch Conference Budapest
+    - title: Debugging Diversity
+      url: /talks/debugging-diversity/
+      youtube: 4KhXwl0L61g
+      recording: Strange Loop 2016

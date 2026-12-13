@@ -38,6 +38,10 @@ recordings:
   - title: QCon San Francisco
     url: https://www.infoq.com/presentations/agile-manifesto-principles-leader
     site: InfoQ
+  - title: NDC Porto 2022
+    youtube: xgSmPu_rB3w
+  - title: Rocky Mountain Ruby 2017
+    youtube: ng8JrBvkqm0
 
 testimonials:
   - event: LeadDev London

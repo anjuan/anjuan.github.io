@@ -8,10 +8,16 @@
   The picture is the talk's `image` when it has one, then the committed copy
   of its recording's still in images/talks/ when it exists, otherwise
   YouTube's own thumbnail, otherwise a plain colored panel with the title.
+
+  Optional parameters: `exclude` leaves out the talk whose url matches (a
+  talk page uses it to list the other talks), and `heading_level` sets the
+  tag of each tile's title (2 by default).
 {% endcomment %}
+{% assign tile_heading = include.heading_level | default: 2 %}
 <ul class="talk-grid">
 {% for group in site.data.talks %}
   {% for talk in group.talks %}
+    {% if include.exclude and talk.url == include.exclude %}{% continue %}{% endif %}
     {% assign still = nil %}
     {% if talk.image %}
       {% assign still = talk.image | prepend: site.baseurl %}
@@ -37,7 +43,7 @@
     {% endif %}
     <div class="talk-tile-body">
       <p class="talk-tile-tag">{{ group.section }}</p>
-      <h2 class="talk-tile-title"><a class="talk-tile-link" href="{{ talk.url | prepend: site.baseurl }}">{{ talk.title }}</a></h2>
+      <h{{ tile_heading }} class="talk-tile-title"><a class="talk-tile-link" href="{{ talk.url | prepend: site.baseurl }}">{{ talk.title }}</a></h{{ tile_heading }}>
       {% if talk.recording %}<p class="talk-tile-meta">Recorded at {{ talk.recording }}</p>{% endif %}
       {% if talk.note %}<p class="talk-tile-note">{{ talk.note }}</p>{% endif %}
     </div>

@@ -1,0 +1,5 @@
+{% comment %}One attendee quote on a talk page (see _layouts/talk.html).{% endcomment %}
+<li class="talk-quote">
+  <blockquote>{{ include.quote.text | markdownify }}</blockquote>
+  {% if include.quote.name %}<p class="talk-quote-by">{% if include.quote.url %}<a href="{{ include.quote.url }}">{{ include.quote.name }}</a>{% else %}{{ include.quote.name }}{% endif %}</p>{% endif %}
+</li>

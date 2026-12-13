@@ -1,0 +1,514 @@
+/*------ a talk's own page (_layouts/talk.html) ------ */
+//
+// Every talk page shares this design: a header with the talk's label, title,
+// summary and two buttons, then the recording, then the details. Recording
+// tiles reuse the Talks page tiles (_talks.scss) so both pages feel like one.
+
+$talk-measure: 42rem;   // comfortable line length for reading text
+$talk-radius: 8px;
+
+.talk-page {
+  .post-content {
+    // Sections carry their own spacing.
+    margin-bottom: 0;
+  }
+}
+
+// Breadcrumb: "Talks / This talk"
+.talk-crumbs {
+  margin-bottom: $spacing-unit * 0.5;
+  font-size: $fs-sm;
+  color: $grey-color-dark;
+
+  a {
+    color: $clemson-purple;
+  }
+}
+
+.talk-crumbs-sep {
+  margin: 0 .35em;
+  color: $grey-color;
+}
+
+// ---- Header ----
+
+.talk-hero {
+  padding-bottom: $spacing-unit;
+  margin-bottom: $spacing-unit;
+  border-bottom: 1px solid $grey-color-light;
+}
+
+.talk-eyebrow {
+  margin: 0 0 .35em;
+  font-family: 'Titillium Web', sans-serif;
+  font-size: $fs-sm;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  // Orange on white is too light for small text; darken it for contrast.
+  color: darken($clemson-orange, 22%);
+}
+
+h1.talk-title {
+  margin: 0 0 .4em;
+  font-size: $fs-3xl * 1.15;
+  line-height: 1.1;
+  letter-spacing: -0.5px;
+
+  @include media-query($on-palm) {
+    font-size: $fs-3xl * .9;
+  }
+}
+
+.talk-lede {
+  max-width: $talk-measure;
+  font-size: $fs-lg;
+  line-height: 1.55;
+  color: #333;
+
+  p {
+    margin: 0 0 .75em;
+  }
+}
+
+.talk-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4em .6em;
+  margin: .75em 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: $fs-sm;
+  color: $grey-color-dark;
+
+  li {
+    margin: 0;
+    padding: .2em .75em;
+    border-radius: 999px;
+    background: #f1edf6;   // a pale tint of the purple
+  }
+
+  li:before {
+    content: none;
+  }
+
+  a {
+    color: $clemson-purple;
+  }
+}
+
+.talk-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75em;
+  margin: 1.25em 0 0;
+}
+
+.talk-button {
+  display: inline-block;
+  padding: .6em 1.2em;
+  border: 2px solid $clemson-purple;
+  border-radius: 6px;
+  font-family: $font-sans;
+  font-size: $fs-base * .9;
+  font-weight: $fw-semibold;
+  line-height: 1.2;
+  color: $clemson-purple;
+  text-decoration: none;
+  transition: background-color .2s ease, color .2s ease;
+
+  &:visited {
+    color: $clemson-purple;
+  }
+
+  &:hover,
+  &:focus {
+    background: #f1edf6;
+    color: $clemson-purple;
+    text-decoration: none;
+  }
+
+  &:focus-visible {
+    outline: 3px solid $brand-color;
+    outline-offset: 2px;
+  }
+}
+
+.talk-button--primary,
+.talk-button--primary:visited {
+  background: $clemson-purple;
+  color: #fff;
+
+  &:hover,
+  &:focus {
+    background: darken($clemson-purple, 8%);
+    color: #fff;
+  }
+}
+
+// "On this page" jump links
+.talk-toc {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .25em .75em;
+  margin-top: 1.25em;
+  font-size: $fs-sm;
+
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .25em 1em;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    margin: 0;
+  }
+
+  li:before {
+    content: none;
+  }
+
+  a {
+    color: $clemson-purple;
+  }
+}
+
+.talk-toc-label {
+  color: $grey-color-dark;
+}
+
+// ---- Sections ----
+
+.talk-body {
+  // Body text stays in the site's reading font; headings and labels in sans.
+  font-size: $fs-base;
+}
+
+.talk-section {
+  margin-bottom: $spacing-unit * 1.6;
+  // Leave room under the site header when a jump link scrolls here.
+  scroll-margin-top: $spacing-unit;
+
+  > h2 {
+    margin: 0 0 .6em;
+    font-family: 'Titillium Web', sans-serif;
+    font-size: $fs-2xl;
+    font-weight: 600;
+    color: $clemson-purple;
+  }
+
+  h3 {
+    font-family: 'Titillium Web', sans-serif;
+    font-size: $fs-lg;
+    font-weight: 600;
+  }
+}
+
+.talk-section-intro {
+  max-width: $talk-measure;
+  color: $grey-color-dark;
+}
+
+.post-content p.talk-section-intro {
+  margin-bottom: 1em;
+}
+
+// A 16:9 video that scales with the page.
+.talk-video {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: $talk-radius;
+  background: $rich-black;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, .12);
+
+  iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+}
+
+.talk-caption,
+.post-content p.talk-caption {
+  margin: .6em 0 0;
+  font-size: $fs-sm;
+  color: $grey-color-dark;
+}
+
+// About: text beside the stage photo on wide screens, stacked on phones.
+.talk-about {
+  max-width: $talk-measure;
+}
+
+.talk-about--with-photo {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: $spacing-unit;
+  align-items: start;
+  max-width: none;
+
+  @include media-query($on-laptop) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.talk-about-text {
+  max-width: $talk-measure;
+
+  h3 {
+    margin-top: 1.25em;
+  }
+}
+
+.talk-photo {
+  margin: 0;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: $talk-radius;
+  }
+
+  figcaption {
+    margin-top: .5em;
+    font-family: $font-sans;
+    font-size: $fs-sm;
+    line-height: 1.45;
+    color: $grey-color-dark;
+  }
+}
+
+// Outline: numbered steps.
+article ol.talk-outline {
+  max-width: $talk-measure;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: talk-outline;
+
+  > li {
+    position: relative;
+    margin: 0;
+    padding: .7em 0 .7em 3em;
+    border-bottom: 1px solid $grey-color-light;
+    font-family: $font-sans;
+    font-size: $fs-base;
+    line-height: 1.4;
+    counter-increment: talk-outline;
+
+    &:last-child {
+      border-bottom: 0;
+    }
+
+    &:before {
+      content: counter(talk-outline);
+      position: absolute;
+      top: .6em;
+      left: 0;
+      width: 2em;
+      height: 2em;
+      border-radius: 50%;
+      background: #f1edf6;
+      color: $clemson-purple;
+      font-size: $fs-sm;
+      font-weight: $fw-bold;
+      line-height: 2em;
+      text-align: center;
+    }
+  }
+
+  ul {
+    margin: .4em 0 0;
+    padding-left: 1.1em;
+    list-style: disc;
+
+    li {
+      margin: .15em 0;
+      color: #333;
+    }
+
+    li:before {
+      content: none;
+    }
+  }
+}
+
+.talk-outline-label {
+  font-weight: $fw-semibold;
+}
+
+// Recordings reuse the Talks page tiles, a little smaller.
+article ul.talk-grid--compact {
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  margin-top: 0;
+}
+
+.talk-grid--compact .talk-tile-plain-title {
+  font-size: $fs-lg;
+}
+
+// Podcasts: each player in its own card.
+article ul.talk-podcasts {
+  display: grid;
+  gap: $spacing-unit * .6;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  > li {
+    margin: 0;
+  }
+
+  > li:before {
+    content: none;
+  }
+}
+
+.talk-podcast {
+  padding: 1em;
+  border: 1px solid $grey-color-light;
+  border-radius: $talk-radius;
+  background: #fff;
+}
+
+.post-content h3.talk-podcast-title {
+  margin: 0 0 .6em;
+  font-size: $fs-base;
+}
+
+.talk-podcast-player {
+  display: block;
+  width: 100%;
+  border: 0;
+  border-radius: 6px;
+}
+
+// What attendees said: quote cards grouped by event.
+.post-content h3.talk-quote-event {
+  margin: 1.2em 0 .6em;
+  font-family: $font-sans;
+  font-size: $fs-sm;
+  font-weight: $fw-bold;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: $grey-color-dark;
+}
+
+.talk-section > h3.talk-quote-event:first-of-type {
+  margin-top: 0;
+}
+
+article ul.talk-quotes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: $spacing-unit * .5;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  > li {
+    margin: 0;
+  }
+
+  > li:before {
+    content: none;
+  }
+}
+
+.talk-quote {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 1em 1.1em;
+  border: 1px solid $grey-color-light;
+  border-left: 4px solid $clemson-purple;
+  border-radius: $talk-radius;
+  background: #fff;
+
+  blockquote {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-family: $font-serif;
+    font-size: $fs-base;
+    font-style: normal;
+    letter-spacing: 0;
+    line-height: 1.5;
+    color: #222;
+
+    p {
+      margin: 0 0 .6em;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
+.post-content p.talk-quote-by {
+  margin: .75em 0 0;
+  font-family: $font-sans;
+  font-size: $fs-sm;
+  font-weight: $fw-semibold;
+  color: $grey-color-dark;
+}
+
+.talk-quotes-more {
+  margin-top: $spacing-unit * .5;
+
+  summary {
+    display: inline-block;
+    padding: .4em .9em;
+    border: 1px solid $grey-color-light;
+    border-radius: 6px;
+    font-family: $font-sans;
+    font-size: $fs-sm;
+    font-weight: $fw-semibold;
+    color: $clemson-purple;
+    cursor: pointer;
+  }
+
+  &[open] summary {
+    margin-bottom: $spacing-unit * .5;
+  }
+}
+
+// More talks, at the end.
+.talk-more {
+  padding-top: $spacing-unit;
+  border-top: 1px solid $grey-color-light;
+
+  .talk-grid {
+    margin-top: 0;
+  }
+}
+
+.post-content p.talk-back {
+  margin: 0;
+  font-family: $font-sans;
+  font-size: $fs-base;
+
+  a {
+    color: $clemson-purple;
+    font-weight: $fw-semibold;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .talk-button {
+    transition: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}

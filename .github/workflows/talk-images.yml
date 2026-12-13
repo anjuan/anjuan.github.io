@@ -1,8 +1,8 @@
 name: Talk images
 
-# Runs script/talk_images.py whenever the list of talks changes on master, so
-# each talk's tile on the Talks page gets a still from its recording saved in
-# images/talks/. If the script adds anything, this commits it and asks GitHub
+# Runs script/talk_images.py whenever the list of talks or a talk page changes
+# on master, so each tile on the Talks page and under "More recordings" on a
+# talk page gets a still from its recording saved in images/talks/. If the script adds anything, this commits it and asks GitHub
 # Pages to rebuild, because commits pushed with the workflow's GITHUB_TOKEN
 # don't trigger a Pages build on their own.
 #
@@ -13,6 +13,7 @@ on:
     branches: [master]
     paths:
       - "_data/talks.yml"
+      - "talks/*.md"
       - "script/talk_images.py"
   workflow_dispatch:
 

@@ -25,4 +25,18 @@ Until it runs, a new post still appears in the list using the default image from
 
 The Talks page at `/talks/` shows each talk as a tile with a still from its recording. The list lives in `_data/talks.yml`: add the talk's title, its page, and the YouTube ID of the recording to use for the still. The **Talk images** GitHub Action (`.github/workflows/talk-images.yml`) then runs `script/talk_images.py`, which saves that video's thumbnail to `images/talks/` and commits it. Until it does, the tile loads the thumbnail straight from YouTube. A talk with no `youtube:` ID gets a plain tile with its title on a colored background.
 
+A talk's own page lives in `talks/` and uses the `talk` layout (`_layouts/talk.html`), so every talk page has the same design. The page holds only front matter; the layout decides the order and look. Its main recording and its group label come from the talk's entry in `_data/talks.yml`. The fields, all optional except `layout`, `title` and `permalink`:
+
+- `abstract`: a short summary shown under the title (Markdown).
+- `description`: the longer description under "About this talk" (Markdown).
+- `pitch`: why you give the talk, shown under "Why I give this talk" (Markdown).
+- `slides_note`: a note about the slides, shown under "About the slides" (Markdown).
+- `photo`: a stage photo beside the description, with `src`, `width`, `height` and `caption`. Use a copy about 1200 pixels wide in `images/talks/photos/`.
+- `slides`: the link for the "View the slides" button.
+- `outline`: the talk's sections, in order. An entry can be a group with `group` and `items`.
+- `recordings`: other recordings of the talk, each with a `title` (the event) and one of `youtube` (a video ID), `drive` (a Google Drive file ID) or `url` plus `site` (the site's name, like InfoQ). YouTube recordings get a still from the same Talk images Action.
+- `podcasts`: each with any of `title`, `url`, `youtube` (a video ID) or `player` (an audio player's embed address) plus `height`.
+- `testimonials`: groups with an `event` and `quotes`, each quote with `text` and optionally `name` and `url`. A group with more than six quotes shows the rest behind a "Show more" button.
+
+
 I'm not sure this will help with search engine optimization, but, here goes: Anjuan operates at the intersection of business and technology by relentlessly focusing on delivering delight to customers while effectively using engineering resources. He’s currently a Technical Program Manager at Questback. When leading projects, he prefers Agile practices but will choose the right approach for the conditions on the ground. Anjuan works primarily in web application development and contributes to open source projects as often as possible.

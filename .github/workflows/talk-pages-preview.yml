@@ -42,7 +42,7 @@ jobs:
           mkdir -p preview
           cat > shot.js <<'JS'
           const { chromium } = require('playwright');
-          const pages = ['/workshops/'];
+          const pages = ['/booking/'];
           (async () => {
             const b = await chromium.launch();
             const shots = [
@@ -56,7 +56,7 @@ jobs:
                 for (const el of await p.$$('img, iframe')) { await el.scrollIntoViewIfNeeded(); await p.waitForTimeout(300); }
                 await p.waitForTimeout(4000);
                 await p.evaluate(() => window.scrollTo(0, 0));
-                await p.screenshot({ path: `preview/workshops-${name}.png`, fullPage: true });
+                await p.screenshot({ path: `preview/booking-${name}.png`, fullPage: true });
                 await p.close();
               }
             }

@@ -372,14 +372,6 @@
   height: 1536
   srcset: "/images/web/lead-dev-live-800.webp 800w, /images/web/lead-dev-live-1600.webp 1600w"
   social: "/images/social/lead-dev-live.jpg"
-"/images/leadership-lessons-from-the-agile-manifesto.jpg":
-  width: 2048
-  height: 1130
-  srcset: "/images/web/leadership-lessons-from-the-agile-manifesto-800.webp 800w, /images/web/leadership-lessons-from-the-agile-manifesto-1600.webp 1600w"
-"/images/lending-privilege2.jpg":
-  width: 3119
-  height: 1768
-  srcset: "/images/web/lending-privilege2-800.webp 800w, /images/web/lending-privilege2-1600.webp 1600w"
 "/images/light-therapy-lamps.jpg":
   width: 3645
   height: 2738
@@ -681,10 +673,6 @@
   width: 1186
   height: 790
   srcset: "/images/web/speaking-retro-5-800.webp 800w"
-"/images/speaking.jpg":
-  width: 2635
-  height: 1230
-  srcset: "/images/web/speaking-800.webp 800w, /images/web/speaking-1600.webp 1600w"
 "/images/stage-routines-for-public-speakers-header.JPG":
   width: 6016
   height: 4016

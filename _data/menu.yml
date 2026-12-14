@@ -4,17 +4,17 @@
 - title: "Talks"
   href: "/talks/"
 
-- title: "Workshops"
-  href: "/workshops/"
-
 - title: "Book Me"
   href: "/booking/"
 
-- title: "About"
-  href: "/about/"
-
 - title: "Contact Me"
   href: "/contact/"
+
+- title: "Workshops"
+  href: "/workshops/"
+
+- title: "About"
+  href: "/about/"
 
 # Unplublish the resume page.
 #

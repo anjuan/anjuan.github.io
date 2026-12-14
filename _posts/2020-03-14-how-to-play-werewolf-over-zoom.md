@@ -73,7 +73,7 @@ During the day you seem to be a regular Townsperson. However, you've been kissed
 * 15-17 Players: 4 Werewolves
 * 18-20 Players: 5 Werewolves
 
-Once you get over 20 players, I recommend splitting into different groups or adding additional roles described in [Ultimate Werewolf Deluxe Edition](https://amzn.to/2z3yIUQ) (*affiliate link*). Also, if you have more than 3 Werewolves, it will get tedious using Zoom's built-in chat feature because that only allows 1:1 communication. It would be best to move the Werewolves into a separate messaging tool like [Slack](slack.com).
+Once you get over 20 players, I recommend splitting into different groups or adding additional roles described in [Ultimate Werewolf Deluxe Edition](https://amzn.to/2z3yIUQ) (*affiliate link*). Also, if you have more than 3 Werewolves, it will get tedious using Zoom's built-in chat feature because that only allows 1:1 communication. It would be best to move the Werewolves into a separate messaging tool like [Slack](https://slack.com/).
 
 #### Seer
 

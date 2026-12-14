@@ -5,7 +5,7 @@ layout: post
 date: "2025-08-12"
 permalink: /blog/how-after-school-cartoons-predicted-ai-agents/
 categories:
-  - Software
+  - Tech
 excerpt: "After school cartoons provide entertainment to kids after a day full of learning, but they can also teach lessons about artificial intelligence coding agents."
 comments: true
 image: "/images/doc-terrific.png"

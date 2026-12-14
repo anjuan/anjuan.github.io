@@ -8,23 +8,10 @@ title: Blog
   page must not set a permalink, or every page would be written to /blog/.
 {% endcomment %}
 
-<!---
-Create the search box and search button. Search covers every post, not just this page.
--->
+{% comment %} Search box: covers every blog post, not just this page. {% endcomment %}
+{% include search.html %}
+<p class="blog-categories-link"><a href="{{ '/categories/' | relative_url }}">Browse posts by category</a></p>
 
-<form action="get" id="site_search">
-<left>
-  <input style="font-size:20px;" type="text" id="search_box" aria-label="Search the blog">
-  <input style="font-size:20px;" type="submit" value="Search">
-</left>
-</form>
-<p><a href="https://anjuansimmons.com/categories/">Categories</a></p>
-
-<ul id="search_results"></ul>
-
-<script src="/js/lunr.min.js"></script>
-<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js"></script>
-<script src="/js/search.js"></script>
 
 <!---
 List this page's blog posts grouped by year, each with its header image on the left.
@@ -48,18 +35,18 @@ of the full-size file. Run `python3 script/post_images.py` after adding a post.
   {% assign thumb_file = site.static_files | where: "path", thumb_path | first %}
   {% if thumb_file %}{% assign list_image = thumb_path %}{% else %}{% assign list_image = post_image %}{% endif %}
 <li class="archiveposturl">
-<a class="archive-thumb{% unless post.image %} archive-thumb--default{% endunless %}" href="{{ site.url }}{{ post.url }}" tabindex="-1" aria-hidden="true"><img src="{{ list_image | prepend: site.baseurl }}" alt="" loading="lazy" decoding="async"></a>
+<a class="archive-thumb{% unless post.image %} archive-thumb--default{% endunless %}" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ list_image | prepend: site.baseurl }}" alt="" loading="lazy" decoding="async"></a>
 <div class="archive-body">
-<span><a href="{{ site.url }}{{ post.url }}" title="{{ post.title }}">{{ post.title }}</a></span><br/> {{ post.excerpt }} <br/>
+<span><a href="{{ post.url | relative_url }}">{{ post.title }}</a></span><br/> {{ post.excerpt }} <br/>
 <span class = "postlower">
 <strong>Category:</strong>  {% if post.categories %}
 
   {% for cat in post.categories %}
-  <a href="/categories/#{{ cat }}" title="{{ cat }}">{{ cat }}</a>&nbsp;
+  <a href="{{ '/categories/' | relative_url }}#{{ cat | slugify }}">{{ cat }}</a>&nbsp;
   {% endfor %}
 
 {% endif %}
-<strong style="font-size:100%; font-family: 'Titillium Web', sans-serif; float:right">{{ post.date | date: '%d %b %Y' }}</strong>
+<time class="archive-date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%d %b %Y' }}</time>
 </span>
 </div>
 </li>

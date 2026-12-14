@@ -13,7 +13,7 @@ image: "/images/the-saruman-api.png"
 
 {% include image.html url="/images/the-saruman-api.png" alt="A wizard in white robes at the top of a tower" caption="Saruman the White atop the tower of Orthanc" %}
 
-# The Saruman API: When Charismatic Interfaces Hide Malicious Implementation
+## The Saruman API: When Charismatic Interfaces Hide Malicious Implementation
 
 In software development, an API (Application Programming Interface) is essentially a contract—a clean, well-documented way for different pieces of software to communicate with each other. When you use an API, you're trusting that what it promises to do matches what it actually does behind the scenes. You send it a request, and you expect to get back exactly what was advertised.
 
@@ -27,7 +27,7 @@ Tolkien describes Saruman's voice as "low and melodious" with a "power" that few
 
 This is the terrifying power of charismatic leadership: a beautiful interface that promises wisdom and guidance, but whose underlying implementation serves entirely different purposes.
 
-## The Interface vs. Implementation Problem
+### The Interface vs. Implementation Problem
 
 In programming, we distinguish between an interface (what a system promises to do) and its implementation (what it actually does). A well-designed API might promise to "process user data securely" while secretly collecting and selling that information. The interface looks clean and trustworthy, but the implementation tells a different story.
 
@@ -37,7 +37,7 @@ But his implementation (his actual goals and methods) serves a completely differ
 
 What makes this particularly insidious is that Saruman's interface isn't completely fake. Like any good deceptive API, it contains enough genuine functionality to build trust. His arguments often contain real insights, his concerns about Middle-earth's problems are often valid, and his solutions sometimes address actual issues. The interface works just well enough to keep people using it, even as the underlying implementation gradually shifts toward serving different goals.
 
-## When Good APIs Go Bad: The Corruption of Intentions
+### When Good APIs Go Bad: The Corruption of Intentions
 
 What makes Saruman particularly fascinating as a case study is that he didn't start as malicious software. He was originally designed with a clear, noble purpose: Saruman the White, head of the order of wizards, sent to Middle-earth specifically to oppose the growing power of Sauron. His original API documentation was crystal clear—protect the free peoples and stand against darkness.
 
@@ -49,7 +49,7 @@ Each change seems logical from the inside. Each modification feels like a reason
 
 The scary part is that to external users, the API still looks the same. Saruman still sounds wise, still appears to care about Middle-earth's wellbeing, still offers solutions to real problems. The interface hasn't changed. Only the implementation underneath has shifted toward serving different goals.
 
-## The Dangerous Elegance of Persuasive APIs
+### The Dangerous Elegance of Persuasive APIs
 
 What makes Saruman's corrupted interface so dangerous isn't that it obviously malfunctions—it's that it works exactly as advertised, just with hidden side effects. When he speaks to Gandalf and the others at Orthanc, his words deliver exactly what they promise: compelling arguments, reasonable solutions, apparent wisdom. The trouble is that accepting those responses also triggers background processes that the users never agreed to.
 
@@ -61,7 +61,7 @@ Saruman's voice represents the ultimate expression of this kind of feature creep
 
 But like any API that's accumulated too many hidden features, the system has become something entirely different from what users originally signed up for. The elegant interface now conceals implementation details that would alarm users if they understood what was really happening behind the scenes.
 
-## Debug Mode: Recognizing When APIs Lie
+### Debug Mode: Recognizing When APIs Lie
 
 Gandalf's resistance to Saruman's voice provides the key lesson for both leaders and followers: the importance of running in debug mode when dealing with charismatic interfaces, especially when they come from sources you've learned to trust.
 
@@ -75,7 +75,7 @@ The ability to recognize corrupted leadership APIs becomes increasingly importan
 
 The same principle applies in any technical or organizational context. A team member who uses subtle manipulation to push through minor decisions might seem like a relatively small issue. But as that person gains more administrative privileges and access to more critical systems, the pattern of manipulation can lead to increasingly serious security breaches in team trust and organizational integrity.
 
-## When Trusted Dependencies Become Compromised
+### When Trusted Dependencies Become Compromised
 
 What makes Saruman's story particularly relevant for technical leaders is how the consequences of his API corruption compound over time. His early compromises (studying forbidden knowledge, making pragmatic alliances, prioritizing efficiency over ethics) create technical debt that becomes increasingly difficult to address.
 
@@ -85,7 +85,7 @@ This escalation is what makes recognizing and auditing trusted APIs so critical,
 
 Teams that learn to recognize corrupted leadership APIs early (when the decisions are smaller and the consequences more limited) develop the skills and processes needed to detect and isolate them when the stakes become mission-critical. They learn to distinguish between legitimate system updates that serve user needs and malicious changes that serve the system's own interests, even when both are packaged with similar documentation.
 
-## The Antidote: Open Source Leadership
+### The Antidote: Open Source Leadership
 
 Tolkien provides the antidote to Saruman's corrupted API in the form of authentic, transparent leadership. Gandalf wields enormous power (arguably more than Saruman ever possessed), but he implements it differently. He doesn't try to hide his implementation behind an elegant interface or maintain a monopoly on decision-making processes.
 
@@ -95,7 +95,7 @@ Most importantly, Gandalf's power doesn't corrupt his API because he doesn't try
 
 This is the fundamental difference between leadership APIs that build healthy systems and those that corrupt them. Authentic leaders design their interfaces to increase other users' capabilities and autonomy. Manipulative leaders design their interfaces to decrease user agency, even when they frame that reduction as "improved user experience" or "enhanced system efficiency."
 
-## Code Review for Leadership APIs
+### Code Review for Leadership APIs
 
 The voice of Saruman isn't just a literary device: it's a pattern that shows up wherever influence and access control intersect. It appears in technical decisions that get implemented without proper code review, in system architectures that get adopted without considering their impact on users, in cultural changes that get deployed rather than collaboratively developed.
 

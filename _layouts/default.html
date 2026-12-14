@@ -1,30 +1,40 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
   {% include head.html %}
 
   <body>
 
+    <a class="skip-link" href="#main">Skip to content</a>
+
     {% include header.html %}
 
-    <div class="page-content">
+    <main id="main" class="page-content" tabindex="-1">
       <div class="wrapper">
         {{ content }}
       </div>
-    </div>
+    </main>
 
     {% include footer.html %}
-		<script type="text/javascript">
-	var _gaq = _gaq || [];
-	_gaq.push(['_setAccount', 'UA-37298398-1']);
-	_gaq.push(['_trackPageview']);
-	(function() {
-	var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
-	ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
-	var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
-	})();
-	</script>
+
+    <script>
+      // Mobile menu: the button opens and closes the list of pages.
+      (function () {
+        var button = document.querySelector('.menu-icon');
+        var nav = document.querySelector('.site-nav');
+        if (!button || !nav) return;
+        button.addEventListener('click', function () {
+          var open = nav.classList.toggle('is-open');
+          button.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        document.addEventListener('keydown', function (event) {
+          if (event.key === 'Escape' && nav.classList.contains('is-open')) {
+            nav.classList.remove('is-open');
+            button.setAttribute('aria-expanded', 'false');
+            button.focus();
+          }
+        });
+      })();
+    </script>
   </body>
 </html>
-<!-- d.050600.062508.030515.080516 | "Baby, I'm Yours" -->
-

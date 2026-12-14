@@ -1,0 +1,269 @@
+/**
+ * Dark mode
+ *
+ * Follows the reader's system setting (prefers-color-scheme). Nothing to
+ * toggle. The maroon header and the purple accents stay, lightened where
+ * they sit on a dark background so text keeps enough contrast.
+ */
+$dark-bg:          #15141a;
+$dark-surface:     #1f1d26;
+$dark-surface-alt: #262330;
+$dark-border:      #3a3645;
+$dark-text:        #e8e6ed;
+$dark-muted:       #b3afbd;
+$dark-link:        #6cb6ff;
+$dark-purple:      #c3a8ea;
+$dark-purple-tint: #2e2640;
+
+@media (prefers-color-scheme: dark) {
+
+  html body {
+    color: $dark-text;
+    background-color: $dark-bg;
+  }
+
+  html body {
+    h1, h2, h3, h4, h5, h6,
+    .post-title, .page-heading {
+      color: $dark-text;
+    }
+
+    a,
+    a:visited {
+      color: $dark-link;
+    }
+
+    a:hover {
+      color: lighten($dark-link, 10%);
+    }
+
+    :focus-visible {
+      outline-color: $dark-link;
+    }
+
+    .skip-link {
+      background: $dark-surface;
+      color: $dark-link;
+    }
+
+    // Muted text: dates, meta, captions, footer
+    .post-meta,
+    .footer-col,
+    .site-footer,
+    .home-post-date,
+    .related-date,
+    .archive-date,
+    .site-search-date,
+    .site-search-status,
+    .talk-crumbs,
+    .talk-caption,
+    .talk-tile-meta,
+    .talk-tile-note,
+    .footnotes ol,
+    blockquote {
+      color: $dark-muted;
+    }
+
+    .site-footer,
+    .page-content hr,
+    blockquote,
+    .home-section-head,
+    .talk-hero,
+    .booking-intro,
+    .contact-intro {
+      border-color: $dark-border;
+    }
+
+    // Text that was set to a near-black
+    .talk-lede,
+    .booking-intro p,
+    .talk-outline li,
+    .talk-outline ul li,
+    .talk-quote blockquote,
+    .archiveposturl,
+    ul.listing li.listing-item time,
+    .talk-tile-link,
+    .home-post-link {
+      color: $dark-text;
+    }
+
+    // Purple text and accents
+    .home-card a,
+    .home-more,
+    .talk-eyebrow,
+    .talk-tile-tag,
+    .talk-tile-link:hover,
+    .talk-facts a,
+    .talk-outline-label,
+    .talk-quote-event,
+    .workshop-label,
+    .workshop-title,
+    .author-box-name,
+    .author-box-links a,
+    .related-posts a,
+    .contact-tip h3,
+    .booking-card h3,
+    .post-content h3.talk-podcast-title,
+    .post-content h3.talk-quote-event {
+      color: $dark-purple;
+    }
+
+    // Cards and panels that were white
+    .home-card,
+    .home-post,
+    .talk-tile,
+    .talk-podcast,
+    .talk-quote,
+    .workshop-card,
+    .booking-card,
+    .contact-form-card,
+    .author-box,
+    .speaker-kit-card,
+    .site-search-results li,
+    .not-found-posts li,
+    ul#archive li {
+      background: $dark-surface;
+      border-color: $dark-border;
+    }
+
+    .home-card,
+    .workshop-card,
+    .booking-card,
+    .contact-form-card,
+    .author-box,
+    .speaker-kit-card {
+      border-top-color: $dark-purple;
+    }
+
+    .talk-quote,
+    .contact-tip {
+      border-left-color: $dark-purple;
+    }
+
+    ul#archive li.alt {
+      background: $dark-surface-alt;
+    }
+
+    ul#archive li span a,
+    ul#archive li span a:visited {
+      color: $dark-purple;
+    }
+
+    ul#archive li span.postlower a,
+    ul#archive li span.postlower a:visited {
+      color: $dark-link;
+    }
+
+    ul#archive li .archive-date {
+      color: $dark-muted;
+    }
+
+    // Pale purple panels and pills
+    .talk-facts li,
+    .talk-outline > li:before,
+    .workshop-cta,
+    .contact-tip,
+    .talk-toc,
+    .post-toc {
+      background: $dark-purple-tint;
+      color: $dark-text;
+    }
+
+    .talk-outline li:before {
+      color: $dark-purple;
+    }
+
+    // Buttons
+    .talk-button,
+    .talk-button:visited {
+      border-color: $dark-purple;
+      color: $dark-purple;
+    }
+
+    .talk-button:hover,
+    .talk-button:focus {
+      background: $dark-purple-tint;
+      color: $dark-purple;
+    }
+
+    .talk-button--primary,
+    .talk-button--primary:visited {
+      background: $dark-purple;
+      border-color: $dark-purple;
+      color: $dark-bg;
+    }
+
+    .talk-button--primary:hover,
+    .talk-button--primary:focus {
+      background: lighten($dark-purple, 6%);
+      color: $dark-bg;
+    }
+
+    // Images with captions
+    .wp-caption {
+      background-color: $dark-surface;
+      border-color: $dark-purple;
+    }
+
+    .wp-caption figcaption {
+      background-color: $dark-surface;
+      color: $dark-muted;
+    }
+
+    // Code
+    pre,
+    code {
+      background-color: $dark-surface-alt;
+      border-color: $dark-border;
+      color: $dark-text;
+    }
+
+    // Tables
+    table th,
+    table td {
+      border-color: $dark-border;
+    }
+
+    // Forms
+    input,
+    textarea,
+    select,
+    .site-search-row input[type="search"] {
+      background: $dark-surface-alt;
+      border-color: $dark-border;
+      color: $dark-text;
+    }
+
+    input::placeholder,
+    textarea::placeholder {
+      color: $dark-muted;
+    }
+
+    // Phone menu
+    .site-nav {
+      @include media-query($on-palm) {
+        background-color: $dark-surface;
+        border-color: $dark-border;
+      }
+    }
+
+    .site-nav ul.menu,
+    .site-nav ul.menu a,
+    .site-nav .sub-menu {
+      background: $dark-surface;
+      color: $dark-text;
+    }
+  }
+
+  // The header keeps its maroon, so its links stay white
+  html body .site-header,
+  html body .site-header a,
+  html body .site-header a:visited {
+    color: #fff;
+  }
+
+  html body .site-header .site-nav ul.menu a,
+  html body .site-header .site-nav .sub-menu a {
+    color: $dark-text;
+  }
+}

@@ -1,0 +1,243 @@
+// Pieces of a blog post page (_layouts/post.html): a comfortable line length,
+// the "On this page" list, the author box and related posts.
+
+// Keep lines of post text to about 70 characters (Practical Typography
+// recommends 45 to 90).
+.post-body {
+    max-width: 70ch;
+}
+
+.post-toc {
+    margin-top: .75em;
+}
+
+.author-box {
+    display: flex;
+    gap: 1.25em;
+    align-items: flex-start;
+    max-width: 70ch;
+    margin: $spacing-unit * 1.5 0 $spacing-unit;
+    padding: 1.25em;
+    border: 1px solid $grey-color-light;
+    border-top: 4px solid $clemson-purple;
+    border-radius: 6px;
+    background: #fff;
+
+    p {
+        margin-bottom: .6em;
+    }
+
+    p:last-child {
+        margin-bottom: 0;
+    }
+}
+
+.author-box-photo {
+    flex: 0 0 96px;
+    width: 96px;
+    height: 96px;
+    object-fit: cover;
+    object-position: 50% 0;
+    border-radius: 50%;
+}
+
+.author-box-name {
+    font-size: $fs-lg;
+    margin-bottom: .4em;
+    color: $clemson-purple;
+}
+
+.author-box-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5em 1.25em;
+    font-family: 'Titillium Web', sans-serif;
+    font-weight: $fw-semibold;
+}
+
+.related-posts {
+    max-width: 70ch;
+    margin-bottom: $spacing-unit;
+
+    h2 {
+        font-size: $fs-xl;
+        color: $clemson-purple;
+    }
+
+    ul {
+        margin-left: 0;
+        list-style: none;
+    }
+
+    li {
+        margin-bottom: .5em;
+    }
+}
+
+.related-date {
+    display: block;
+    font-size: $fs-sm;
+    color: $grey-color;
+}
+
+@include media-query($on-palm) {
+    .author-box {
+        flex-direction: column;
+    }
+}
+
+/*------ Blog list date ------*/
+ul#archive li .archive-date {
+  float: right;
+  font-family: 'Titillium Web', sans-serif;
+  font-weight: $fw-semibold;
+  font-size: 100%;
+  color: $grey-color-dark;
+}
+
+.blog-categories-link {
+  margin: 0 0 1.5em;
+  font-size: $fs-sm;
+}
+
+/*------ Blog search ------*/
+.site-search {
+  margin: 0 0 .75em;
+}
+
+.site-search-label {
+  display: block;
+  margin-bottom: .35em;
+  font-family: $font-sans;
+  font-weight: $fw-semibold;
+}
+
+.site-search-row {
+  display: flex;
+  gap: .5em;
+
+  input[type="search"] {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: .55em .75em;
+    border: 1px solid $grey-color;
+    border-radius: 6px;
+    font: inherit;
+    font-size: $fs-base;
+    background: #fff;
+    color: $text-color;
+  }
+
+  .talk-button {
+    flex: 0 0 auto;
+    cursor: pointer;
+  }
+}
+
+.site-search-status {
+  margin: .5em 0 0;
+  font-size: $fs-sm;
+  color: $grey-color;
+
+  &:empty {
+    display: none;
+  }
+}
+
+article ol.site-search-results,
+ol.site-search-results {
+  margin: .75em 0 1.5em;
+  padding: 0;
+  list-style: none;
+
+  &:empty {
+    display: none;
+  }
+
+  li {
+    margin: 0 0 .75em;
+    padding: .75em 1em;
+    border: 1px solid $grey-color-light;
+    border-radius: 6px;
+    background: #fff;
+  }
+
+  li:before {
+    content: none;
+  }
+
+  a {
+    font-weight: $fw-semibold;
+  }
+}
+
+.site-search-date {
+  display: block;
+  font-size: $fs-sm;
+  color: $grey-color;
+}
+
+.post-content p.site-search-excerpt,
+.site-search-excerpt {
+  margin: .25em 0 0;
+  font-size: $fs-sm;
+}
+
+/*------ 404 page ------*/
+article ul.not-found-posts {
+  margin: .5em 0 0;
+  padding: 0;
+
+  li {
+    margin: 0 0 .5em;
+  }
+
+  li:before {
+    content: none;
+  }
+}
+
+/*------ Speaker kit (booking page) ------*/
+.speaker-kit-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 220px;
+  gap: 1.5em;
+  align-items: start;
+}
+
+.speaker-kit-photo {
+  margin: 0;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  figcaption {
+    margin-top: .5em;
+    font-size: $fs-sm;
+    color: $grey-color-dark;
+  }
+}
+
+article ul.speaker-kit-topics,
+article ul.speaker-kit-recordings {
+  margin: .5em 0 1.25em;
+  padding-left: 1.1em;
+
+  li {
+    margin: 0 0 .4em;
+  }
+}
+
+@include media-query($on-palm) {
+  .speaker-kit-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .speaker-kit-photo {
+    max-width: 220px;
+  }
+}

@@ -13,7 +13,7 @@ comments: true
 *I'm reprinting an interview that I did with AnythingUЯBAN about being Black in the technology field. You can find the original [here](https://anythingurban.typepad.com/the_manchild_swagga/2009/06/get-to-know-anjuan-simmons-black-male-and-in-it.html).*
 
 
-# Get To Know: Anjuan Simmons (Black, Male, and in IT)
+## Get To Know: Anjuan Simmons (Black, Male, and in IT)
 
 Hello ya'll and all. My "Get to Know" feature has me really excited.  After all, having an opportunity to talk about everyday difference makers is a lot more satisfying than getting to know what (insert celebrity's name) is doing or who (insert musician's name) is beefing about.  And as most bloggers share pieces of themselves, I really enjoy imparting knowledge about those that are making a difference around me.
 
@@ -25,7 +25,7 @@ Anjuan lives in Houston, Texas, with his wife and their three children. When not
 
 (Anjuan shares the following message with us)
 
-## Black, Male, and in IT, by Anjuan Simmons
+### Black, Male, and in IT, by Anjuan Simmons
 
 I have spent the past few hours thinking about what it means to be an African American man working in the information technology industry. This was caused by hearing an offhand racially insensitive remark said by someone who was a guest on one of my favorite podcasts, Buzz Out Loud. I posted my thoughts to the Buzz Out Loud Forum, and I have to admit to not being surprised that many of the people who replied had no idea what I was talking about. Now, I absolutely do not think that the person who made the comment is a racist. In fact, I have a tremendous amount of respect for her. However, I also realize that she has no idea how what she said could be seen as racially insensitive. This leads me to the conclusion that it is very difficult for Non-Blacks to understand what it is like to be a Black person.
 

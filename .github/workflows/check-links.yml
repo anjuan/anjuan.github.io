@@ -1,0 +1,62 @@
+name: Check links
+
+# Builds the site and checks its links with html-proofer, so a broken link or
+# missing image shows up on the pull request instead of on the live site.
+#
+# - On pull requests and pushes to master it checks links inside the site
+#   (pages, images, anchors). These must pass.
+# - Once a week (and from the Actions tab) it also checks links to other
+#   sites. Other sites go down and come back, so that run reports problems
+#   without failing anything.
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+  schedule:
+    - cron: "17 13 * * 1" # Mondays, 7:17am Central
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+
+      - name: Build the site
+        env:
+          JEKYLL_ENV: production
+        run: bundle exec jekyll build
+
+      - name: Install html-proofer
+        run: gem install html-proofer --no-document
+
+      - name: Check links inside the site
+        if: github.event_name == 'pull_request' || github.event_name == 'push'
+        run: |
+          htmlproofer ./_site \
+            --disable-external \
+            --allow-missing-href \
+            --ignore-empty-alt \
+            --no-enforce-https \
+            --swap-urls '^https\://anjuansimmons\.com:'
+
+      - name: Check links to other sites
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        run: |
+          htmlproofer ./_site \
+            --allow-missing-href \
+            --ignore-empty-alt \
+            --no-enforce-https \
+            --swap-urls '^https\://anjuansimmons\.com:' \
+            --ignore-status-codes "0,403,429,999" \
+            --ignore-urls "/linkedin\.com/,/twitter\.com/,/x\.com/"

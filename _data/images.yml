@@ -1,0 +1,795 @@
+# Made by script/post_images.py. Don't edit by hand: run the script.
+# Size of each picture placed with _includes/image.html, its smaller
+# WebP copies (srcset) and its sharing preview image (social).
+"/images/5-tips-for-negotiating-your-salary-header.jpg":
+  width: 1920
+  height: 1187
+  srcset: "/images/web/5-tips-for-negotiating-your-salary-header-800.webp 800w, /images/web/5-tips-for-negotiating-your-salary-header-1600.webp 1600w"
+  social: "/images/social/5-tips-for-negotiating-your-salary-header.jpg"
+"/images/Anjuan-May-2020-FINAL.jpg":
+  width: 2098
+  height: 2208
+  srcset: "/images/web/Anjuan-May-2020-FINAL-800.webp 800w, /images/web/Anjuan-May-2020-FINAL-1600.webp 1600w"
+  social: "/images/social/Anjuan-May-2020-FINAL.jpg"
+"/images/End-Game.png":
+  width: 3104
+  height: 1748
+  srcset: "/images/web/End-Game-800.webp 800w, /images/web/End-Game-1600.webp 1600w"
+"/images/Quarter-Game.png":
+  width: 3104
+  height: 1748
+  srcset: "/images/web/Quarter-Game-800.webp 800w, /images/web/Quarter-Game-1600.webp 1600w"
+"/images/RMS_Carpathia.jpg":
+  width: 1024
+  height: 559
+  srcset: "/images/web/RMS_Carpathia-800.webp 800w"
+"/images/RTD.jpg":
+  width: 2829
+  height: 2724
+  srcset: "/images/web/RTD-800.webp 800w, /images/web/RTD-1600.webp 1600w"
+"/images/Start-Game.png":
+  width: 3104
+  height: 1748
+  srcset: "/images/web/Start-Game-800.webp 800w, /images/web/Start-Game-1600.webp 1600w"
+"/images/acting-art-color-189449.jpg":
+  width: 6000
+  height: 3376
+  srcset: "/images/web/acting-art-color-189449-800.webp 800w, /images/web/acting-art-color-189449-1600.webp 1600w"
+  social: "/images/social/acting-art-color-189449.jpg"
+"/images/ai-amplifies-whatever-road-youre-on.png":
+  width: 2048
+  height: 1152
+  srcset: "/images/web/ai-amplifies-whatever-road-youre-on-800.webp 800w, /images/web/ai-amplifies-whatever-road-youre-on-1600.webp 1600w"
+  social: "/images/social/ai-amplifies-whatever-road-youre-on.jpg"
+"/images/amplifi-the-dark-fiber-saga-amplifi-hd-in-the-patch-box.jpg":
+  width: 4032
+  height: 3024
+  srcset: "/images/web/amplifi-the-dark-fiber-saga-amplifi-hd-in-the-patch-box-800.webp 800w, /images/web/amplifi-the-dark-fiber-saga-amplifi-hd-in-the-patch-box-1600.webp 1600w"
+"/images/amplifi-the-dark-fiber-saga-amplifi-hd-outage.jpg":
+  width: 3953
+  height: 2617
+  srcset: "/images/web/amplifi-the-dark-fiber-saga-amplifi-hd-outage-800.webp 800w, /images/web/amplifi-the-dark-fiber-saga-amplifi-hd-outage-1600.webp 1600w"
+"/images/amplifi-the-dark-fiber-saga-amplifi-hd-plugged-in.jpg":
+  width: 4032
+  height: 3024
+  srcset: "/images/web/amplifi-the-dark-fiber-saga-amplifi-hd-plugged-in-800.webp 800w, /images/web/amplifi-the-dark-fiber-saga-amplifi-hd-plugged-in-1600.webp 1600w"
+"/images/amplifi-the-dark-fiber-saga-amplifi-plugging-in-the-amplifi-hd.jpg":
+  width: 4032
+  height: 3024
+  srcset: "/images/web/amplifi-the-dark-fiber-saga-amplifi-plugging-in-the-amplifi-hd-800.webp 800w, /images/web/amplifi-the-dark-fiber-saga-amplifi-plugging-in-the-amplifi-hd-1600.webp 1600w"
+"/images/amplifi-the-dark-fiber-saga-amplifi-support-bridge-mode.png":
+  width: 719
+  height: 440
+"/images/amplifi-the-dark-fiber-saga-amplifi-wifi-app.png":
+  width: 1433
+  height: 2577
+  srcset: "/images/web/amplifi-the-dark-fiber-saga-amplifi-wifi-app-800.webp 800w"
+"/images/amplifi-the-dark-fiber-saga-as-is-patch-box.jpg":
+  width: 3024
+  height: 2444
+  srcset: "/images/web/amplifi-the-dark-fiber-saga-as-is-patch-box-800.webp 800w, /images/web/amplifi-the-dark-fiber-saga-as-is-patch-box-1600.webp 1600w"
+"/images/amplifi-the-dark-fiber-saga-att-router-behind-router-1.png":
+  width: 1411
+  height: 1146
+  srcset: "/images/web/amplifi-the-dark-fiber-saga-att-router-behind-router-1-800.webp 800w"
+"/images/amplifi-the-dark-fiber-saga-att-router-behind-router-2.png":
+  width: 1402
+  height: 1040
+  srcset: "/images/web/amplifi-the-dark-fiber-saga-att-router-behind-router-2-800.webp 800w"
+"/images/amplifi-the-dark-fiber-saga-back-door-amplifi-antenna.jpg":
+  width: 3432
+  height: 2225
+  srcset: "/images/web/amplifi-the-dark-fiber-saga-back-door-amplifi-antenna-800.webp 800w, /images/web/amplifi-the-dark-fiber-saga-back-door-amplifi-antenna-1600.webp 1600w"
+"/images/amplifi-the-dark-fiber-saga-freeing-an-ethernet-port.jpg":
+  width: 3024
+  height: 2413
+  srcset: "/images/web/amplifi-the-dark-fiber-saga-freeing-an-ethernet-port-800.webp 800w, /images/web/amplifi-the-dark-fiber-saga-freeing-an-ethernet-port-1600.webp 1600w"
+"/images/amplifi-the-dark-fiber-saga-front-door-amplifi-antenna.jpg":
+  width: 4032
+  height: 2197
+  srcset: "/images/web/amplifi-the-dark-fiber-saga-front-door-amplifi-antenna-800.webp 800w, /images/web/amplifi-the-dark-fiber-saga-front-door-amplifi-antenna-1600.webp 1600w"
+"/images/amplifi-the-dark-fiber-saga-header.jpeg":
+  width: 6000
+  height: 4000
+  srcset: "/images/web/amplifi-the-dark-fiber-saga-header-800.webp 800w, /images/web/amplifi-the-dark-fiber-saga-header-1600.webp 1600w"
+  social: "/images/social/amplifi-the-dark-fiber-saga-header.jpg"
+"/images/amplifi-the-dark-fiber-saga-linksys-rebirth.jpg":
+  width: 3052
+  height: 2266
+  srcset: "/images/web/amplifi-the-dark-fiber-saga-linksys-rebirth-800.webp 800w, /images/web/amplifi-the-dark-fiber-saga-linksys-rebirth-1600.webp 1600w"
+"/images/amplifi-the-dark-fiber-saga-mclaren-first-floor-amplifi.png":
+  width: 1079
+  height: 799
+  srcset: "/images/web/amplifi-the-dark-fiber-saga-mclaren-first-floor-amplifi-800.webp 800w, /images/web/amplifi-the-dark-fiber-saga-mclaren-first-floor-amplifi-1079.webp 1079w"
+"/images/amplifi-the-dark-fiber-saga-mclaren-first-floor.png":
+  width: 710
+  height: 731
+"/images/amplifi-the-dark-fiber-saga-mclaren-second-floor-amplifi.png":
+  width: 677
+  height: 686
+"/images/amplifi-the-dark-fiber-saga-mclaren-second-floor.png":
+  width: 677
+  height: 686
+"/images/amplifi-the-dark-fiber-saga-speedtest-1.png":
+  width: 344
+  height: 411
+"/images/amplifi-the-dark-fiber-saga-speedtest-2.png":
+  width: 345
+  height: 415
+"/images/anti-racist-does-not-mean-anti-white-header.jpg":
+  width: 4104
+  height: 2726
+  srcset: "/images/web/anti-racist-does-not-mean-anti-white-header-800.webp 800w, /images/web/anti-racist-does-not-mean-anti-white-header-1600.webp 1600w"
+  social: "/images/social/anti-racist-does-not-mean-anti-white-header.jpg"
+"/images/astrology-993127_1920.jpg":
+  width: 1920
+  height: 1280
+  srcset: "/images/web/astrology-993127_1920-800.webp 800w, /images/web/astrology-993127_1920-1600.webp 1600w"
+  social: "/images/social/astrology-993127_1920.jpg"
+"/images/audit-the-trusted-path.png":
+  width: 2048
+  height: 1152
+  srcset: "/images/web/audit-the-trusted-path-800.webp 800w, /images/web/audit-the-trusted-path-1600.webp 1600w"
+  social: "/images/social/audit-the-trusted-path.jpg"
+"/images/benefit-of-the-doubt-header.jpg":
+  width: 6000
+  height: 4000
+  srcset: "/images/web/benefit-of-the-doubt-header-800.webp 800w, /images/web/benefit-of-the-doubt-header-1600.webp 1600w"
+  social: "/images/social/benefit-of-the-doubt-header.jpg"
+"/images/black-slack.png":
+  width: 512
+  height: 512
+  social: "/images/social/black-slack.jpg"
+"/images/cairo-dominoes.jpg":
+  width: 3136
+  height: 2239
+  srcset: "/images/web/cairo-dominoes-800.webp 800w, /images/web/cairo-dominoes-1600.webp 1600w"
+"/images/choosing-electives-in-the-liberal-arts-as-an-engineering-student.jpg":
+  width: 1500
+  height: 547
+  srcset: "/images/web/choosing-electives-in-the-liberal-arts-as-an-engineering-student-800.webp 800w"
+  social: "/images/social/choosing-electives-in-the-liberal-arts-as-an-engineering-student.jpg"
+"/images/clean-the-oven-anyway.png":
+  width: 2048
+  height: 1152
+  srcset: "/images/web/clean-the-oven-anyway-800.webp 800w, /images/web/clean-the-oven-anyway-1600.webp 1600w"
+  social: "/images/social/clean-the-oven-anyway.jpg"
+"/images/cloaked-bird-of-prey.jpg":
+  width: 800
+  height: 404
+  social: "/images/social/cloaked-bird-of-prey.jpg"
+"/images/clock-tower.jpg":
+  width: 4032
+  height: 3024
+  srcset: "/images/web/clock-tower-800.webp 800w, /images/web/clock-tower-1600.webp 1600w"
+"/images/dance-dad.jpg":
+  width: 2880
+  height: 2880
+  srcset: "/images/web/dance-dad-800.webp 800w, /images/web/dance-dad-1600.webp 1600w"
+  social: "/images/social/dance-dad.jpg"
+"/images/doc-terrific.png":
+  width: 1024
+  height: 576
+  srcset: "/images/web/doc-terrific-800.webp 800w, /images/web/doc-terrific-1024.webp 1024w"
+  social: "/images/social/doc-terrific.jpg"
+"/images/dominoes-header.jpg":
+  width: 5472
+  height: 3648
+  srcset: "/images/web/dominoes-header-800.webp 800w, /images/web/dominoes-header-1600.webp 1600w"
+  social: "/images/social/dominoes-header.jpg"
+"/images/dont-turn-the-car-off.png":
+  width: 2048
+  height: 1152
+  srcset: "/images/web/dont-turn-the-car-off-800.webp 800w, /images/web/dont-turn-the-car-off-1600.webp 1600w"
+  social: "/images/social/dont-turn-the-car-off.jpg"
+"/images/dsw-ambassadors.jpg":
+  width: 3917
+  height: 3021
+  srcset: "/images/web/dsw-ambassadors-800.webp 800w, /images/web/dsw-ambassadors-1600.webp 1600w"
+"/images/dsw-catalyst-president-mike.jpg":
+  width: 2965
+  height: 2007
+  srcset: "/images/web/dsw-catalyst-president-mike-800.webp 800w, /images/web/dsw-catalyst-president-mike-1600.webp 1600w"
+"/images/dsw-catalyst.jpg":
+  width: 4032
+  height: 3024
+  srcset: "/images/web/dsw-catalyst-800.webp 800w, /images/web/dsw-catalyst-1600.webp 1600w"
+"/images/dsw-connor.jpg":
+  width: 4032
+  height: 3024
+  srcset: "/images/web/dsw-connor-800.webp 800w, /images/web/dsw-connor-1600.webp 1600w"
+"/images/dsw-dinner.jpg":
+  width: 4032
+  height: 3024
+  srcset: "/images/web/dsw-dinner-800.webp 800w, /images/web/dsw-dinner-1600.webp 1600w"
+"/images/dsw-evolve-ceo.jpg":
+  width: 4032
+  height: 3024
+  srcset: "/images/web/dsw-evolve-ceo-800.webp 800w, /images/web/dsw-evolve-ceo-1600.webp 1600w"
+"/images/dsw-evolve-speaking.jpg":
+  width: 4032
+  height: 3024
+  srcset: "/images/web/dsw-evolve-speaking-800.webp 800w, /images/web/dsw-evolve-speaking-1600.webp 1600w"
+"/images/dsw-evolve-view.jpg":
+  width: 4032
+  height: 3024
+  srcset: "/images/web/dsw-evolve-view-800.webp 800w, /images/web/dsw-evolve-view-1600.webp 1600w"
+"/images/dsw-guild-panel.jpg":
+  width: 3264
+  height: 2448
+  srcset: "/images/web/dsw-guild-panel-800.webp 800w, /images/web/dsw-guild-panel-1600.webp 1600w"
+"/images/dsw-guild-view.jpg":
+  width: 4032
+  height: 3024
+  srcset: "/images/web/dsw-guild-view-800.webp 800w, /images/web/dsw-guild-view-1600.webp 1600w"
+"/images/dsw-guild-welcome.jpg":
+  width: 3911
+  height: 2687
+  srcset: "/images/web/dsw-guild-welcome-800.webp 800w, /images/web/dsw-guild-welcome-1600.webp 1600w"
+"/images/dsw-ibotta-panel.png":
+  width: 1053
+  height: 788
+  srcset: "/images/web/dsw-ibotta-panel-800.webp 800w, /images/web/dsw-ibotta-panel-1053.webp 1053w"
+"/images/dsw-logo.jpg":
+  width: 2108
+  height: 2058
+  srcset: "/images/web/dsw-logo-800.webp 800w, /images/web/dsw-logo-1600.webp 1600w"
+  social: "/images/social/dsw-logo.jpg"
+"/images/dsw-signage.jpg":
+  width: 4032
+  height: 3024
+  srcset: "/images/web/dsw-signage-800.webp 800w, /images/web/dsw-signage-1600.webp 1600w"
+"/images/dsw-swag-bag.jpg":
+  width: 4032
+  height: 3024
+  srcset: "/images/web/dsw-swag-bag-800.webp 800w, /images/web/dsw-swag-bag-1600.webp 1600w"
+"/images/dws-guild-bijal.jpg":
+  width: 3264
+  height: 2448
+  srcset: "/images/web/dws-guild-bijal-800.webp 800w, /images/web/dws-guild-bijal-1600.webp 1600w"
+"/images/ekaterina-shevchenko-ZLTlHeKbh04-unsplash.jpg":
+  width: 3373
+  height: 2331
+  srcset: "/images/web/ekaterina-shevchenko-ZLTlHeKbh04-unsplash-800.webp 800w, /images/web/ekaterina-shevchenko-ZLTlHeKbh04-unsplash-1600.webp 1600w"
+  social: "/images/social/ekaterina-shevchenko-ZLTlHeKbh04-unsplash.jpg"
+"/images/emma-matthews-digital-content-production-8K62atzbulQ-unsplash.jpg":
+  width: 2048
+  height: 1536
+  srcset: "/images/web/emma-matthews-digital-content-production-8K62atzbulQ-unsplash-800.webp 800w, /images/web/emma-matthews-digital-content-production-8K62atzbulQ-unsplash-1600.webp 1600w"
+"/images/every-rescue-is-a-bug-report.png":
+  width: 2048
+  height: 1152
+  srcset: "/images/web/every-rescue-is-a-bug-report-800.webp 800w, /images/web/every-rescue-is-a-bug-report-1600.webp 1600w"
+  social: "/images/social/every-rescue-is-a-bug-report.jpg"
+"/images/favorite-paper-journal.jpg":
+  width: 4032
+  height: 3024
+  srcset: "/images/web/favorite-paper-journal-800.webp 800w, /images/web/favorite-paper-journal-1600.webp 1600w"
+"/images/food-and-beverages.jpg":
+  width: 4032
+  height: 3024
+  srcset: "/images/web/food-and-beverages-800.webp 800w, /images/web/food-and-beverages-1600.webp 1600w"
+"/images/ftl-image.png":
+  width: 1536
+  height: 1024
+  srcset: "/images/web/ftl-image-800.webp 800w, /images/web/ftl-image-1536.webp 1536w"
+  social: "/images/social/ftl-image.jpg"
+"/images/getting-promoted-in-public-speaking-captain-keynote.jpeg":
+  width: 5184
+  height: 3456
+  srcset: "/images/web/getting-promoted-in-public-speaking-captain-keynote-800.webp 800w, /images/web/getting-promoted-in-public-speaking-captain-keynote-1600.webp 1600w"
+"/images/getting-promoted-in-public-speaking-colonel-chair.jpg":
+  width: 436
+  height: 378
+"/images/getting-promoted-in-public-speaking-private-panelist.jpeg":
+  width: 4032
+  height: 3024
+  srcset: "/images/web/getting-promoted-in-public-speaking-private-panelist-800.webp 800w, /images/web/getting-promoted-in-public-speaking-private-panelist-1600.webp 1600w"
+  social: "/images/social/getting-promoted-in-public-speaking-private-panelist.jpg"
+"/images/getting-promoted-in-public-speaking-sergeant-session.jpeg":
+  width: 1920
+  height: 1281
+  srcset: "/images/web/getting-promoted-in-public-speaking-sergeant-session-800.webp 800w, /images/web/getting-promoted-in-public-speaking-sergeant-session-1600.webp 1600w"
+"/images/google-wifi-app.png":
+  width: 1221
+  height: 2048
+  srcset: "/images/web/google-wifi-app-800.webp 800w, /images/web/google-wifi-app-1221.webp 1221w"
+"/images/google-wifi-xfinity.png":
+  width: 960
+  height: 540
+  srcset: "/images/web/google-wifi-xfinity-800.webp 800w"
+  social: "/images/social/google-wifi-xfinity.jpg"
+"/images/gray-castle-under-cloudy-sky-831082.jpg":
+  width: 6000
+  height: 4000
+  srcset: "/images/web/gray-castle-under-cloudy-sky-831082-800.webp 800w, /images/web/gray-castle-under-cloudy-sky-831082-1600.webp 1600w"
+"/images/hands-on-agile-workshop.jpg":
+  width: 3588
+  height: 2844
+  srcset: "/images/web/hands-on-agile-workshop-800.webp 800w, /images/web/hands-on-agile-workshop-1600.webp 1600w"
+"/images/how-to-digitize-your-old-tapes-closet.jpg":
+  width: 1920
+  height: 1280
+  srcset: "/images/web/how-to-digitize-your-old-tapes-closet-800.webp 800w, /images/web/how-to-digitize-your-old-tapes-closet-1600.webp 1600w"
+"/images/how-to-digitize-your-old-tapes-equipment.jpg":
+  width: 1920
+  height: 1080
+  srcset: "/images/web/how-to-digitize-your-old-tapes-equipment-800.webp 800w, /images/web/how-to-digitize-your-old-tapes-equipment-1600.webp 1600w"
+"/images/how-to-digitize-your-old-tapes-formats.jpg":
+  width: 1920
+  height: 1080
+  srcset: "/images/web/how-to-digitize-your-old-tapes-formats-800.webp 800w, /images/web/how-to-digitize-your-old-tapes-formats-1600.webp 1600w"
+"/images/how-to-digitize-your-old-tapes-header.jpg":
+  width: 6000
+  height: 4000
+  srcset: "/images/web/how-to-digitize-your-old-tapes-header-800.webp 800w, /images/web/how-to-digitize-your-old-tapes-header-1600.webp 1600w"
+  social: "/images/social/how-to-digitize-your-old-tapes-header.jpg"
+"/images/how-to-spot-workplace-toxicity.jpeg":
+  width: 4000
+  height: 2250
+  srcset: "/images/web/how-to-spot-workplace-toxicity-800.webp 800w, /images/web/how-to-spot-workplace-toxicity-1600.webp 1600w"
+  social: "/images/social/how-to-spot-workplace-toxicity.jpg"
+"/images/how-to-tell-when-someone-is-about-to-quit.jpg":
+  width: 1920
+  height: 1280
+  srcset: "/images/web/how-to-tell-when-someone-is-about-to-quit-800.webp 800w, /images/web/how-to-tell-when-someone-is-about-to-quit-1600.webp 1600w"
+  social: "/images/social/how-to-tell-when-someone-is-about-to-quit.jpg"
+"/images/i-bought-a-very-expensive-hedge.png":
+  width: 2048
+  height: 1152
+  srcset: "/images/web/i-bought-a-very-expensive-hedge-800.webp 800w, /images/web/i-bought-a-very-expensive-hedge-1600.webp 1600w"
+  social: "/images/social/i-bought-a-very-expensive-hedge.jpg"
+"/images/inclusive-cloud-header.jpg":
+  width: 4147
+  height: 2765
+  srcset: "/images/web/inclusive-cloud-header-800.webp 800w, /images/web/inclusive-cloud-header-1600.webp 1600w"
+  social: "/images/social/inclusive-cloud-header.jpg"
+"/images/ipad-and-apple-pencil.jpg":
+  width: 4032
+  height: 3024
+  srcset: "/images/web/ipad-and-apple-pencil-800.webp 800w, /images/web/ipad-and-apple-pencil-1600.webp 1600w"
+  social: "/images/social/ipad-and-apple-pencil.jpg"
+"/images/ive-seen-this-ai-movie-before.png":
+  width: 2048
+  height: 1152
+  srcset: "/images/web/ive-seen-this-ai-movie-before-800.webp 800w, /images/web/ive-seen-this-ai-movie-before-1600.webp 1600w"
+  social: "/images/social/ive-seen-this-ai-movie-before.jpg"
+"/images/jake-weirick-_NWp0h-zwZc-unsplash.jpg":
+  width: 2304
+  height: 1536
+  srcset: "/images/web/jake-weirick-_NWp0h-zwZc-unsplash-800.webp 800w, /images/web/jake-weirick-_NWp0h-zwZc-unsplash-1600.webp 1600w"
+  social: "/images/social/jake-weirick-_NWp0h-zwZc-unsplash.jpg"
+"/images/jp-valery-dGMWw5k2vW4-unsplash.jpg":
+  width: 5472
+  height: 3648
+  srcset: "/images/web/jp-valery-dGMWw5k2vW4-unsplash-800.webp 800w, /images/web/jp-valery-dGMWw5k2vW4-unsplash-1600.webp 1600w"
+"/images/jr-korpa-KZTpv43fve8-unsplash.jpg":
+  width: 4800
+  height: 3200
+  srcset: "/images/web/jr-korpa-KZTpv43fve8-unsplash-800.webp 800w, /images/web/jr-korpa-KZTpv43fve8-unsplash-1600.webp 1600w"
+"/images/lead-dev-live.jpg":
+  width: 2048
+  height: 1536
+  srcset: "/images/web/lead-dev-live-800.webp 800w, /images/web/lead-dev-live-1600.webp 1600w"
+  social: "/images/social/lead-dev-live.jpg"
+"/images/leadership-lessons-from-the-agile-manifesto.jpg":
+  width: 2048
+  height: 1130
+  srcset: "/images/web/leadership-lessons-from-the-agile-manifesto-800.webp 800w, /images/web/leadership-lessons-from-the-agile-manifesto-1600.webp 1600w"
+"/images/lending-privilege2.jpg":
+  width: 3119
+  height: 1768
+  srcset: "/images/web/lending-privilege2-800.webp 800w, /images/web/lending-privilege2-1600.webp 1600w"
+"/images/light-therapy-lamps.jpg":
+  width: 3645
+  height: 2738
+  srcset: "/images/web/light-therapy-lamps-800.webp 800w, /images/web/light-therapy-lamps-1600.webp 1600w"
+"/images/lightweight-meetings-closing.jpg":
+  width: 6000
+  height: 4000
+  srcset: "/images/web/lightweight-meetings-closing-800.webp 800w, /images/web/lightweight-meetings-closing-1600.webp 1600w"
+"/images/lightweight-meetings-conducting.jpg":
+  width: 5000
+  height: 3333
+  srcset: "/images/web/lightweight-meetings-conducting-800.webp 800w, /images/web/lightweight-meetings-conducting-1600.webp 1600w"
+"/images/lightweight-meetings-driver.jpg":
+  width: 2048
+  height: 1367
+  srcset: "/images/web/lightweight-meetings-driver-800.webp 800w, /images/web/lightweight-meetings-driver-1600.webp 1600w"
+"/images/lightweight-meetings-facilitator.jpg":
+  width: 2048
+  height: 1367
+  srcset: "/images/web/lightweight-meetings-facilitator-800.webp 800w, /images/web/lightweight-meetings-facilitator-1600.webp 1600w"
+"/images/lightweight-meetings-header.jpg":
+  width: 5184
+  height: 3456
+  srcset: "/images/web/lightweight-meetings-header-800.webp 800w, /images/web/lightweight-meetings-header-1600.webp 1600w"
+  social: "/images/social/lightweight-meetings-header.jpg"
+"/images/lightweight-meetings-participant.jpg":
+  width: 2048
+  height: 1367
+  srcset: "/images/web/lightweight-meetings-participant-800.webp 800w, /images/web/lightweight-meetings-participant-1600.webp 1600w"
+"/images/lightweight-meetings-scribe.jpg":
+  width: 2048
+  height: 1367
+  srcset: "/images/web/lightweight-meetings-scribe-800.webp 800w, /images/web/lightweight-meetings-scribe-1600.webp 1600w"
+"/images/make-it-factual-friendly-funny-header.jpg":
+  width: 5184
+  height: 3456
+  srcset: "/images/web/make-it-factual-friendly-funny-header-800.webp 800w, /images/web/make-it-factual-friendly-funny-header-1600.webp 1600w"
+  social: "/images/social/make-it-factual-friendly-funny-header.jpg"
+"/images/making-the-leap-to-management-through-fading-feedback-loops-header.jpg":
+  width: 4608
+  height: 3072
+  srcset: "/images/web/making-the-leap-to-management-through-fading-feedback-loops-header-800.webp 800w, /images/web/making-the-leap-to-management-through-fading-feedback-loops-header-1600.webp 1600w"
+  social: "/images/social/making-the-leap-to-management-through-fading-feedback-loops-header.jpg"
+"/images/manager-readme-header.jpg":
+  width: 1920
+  height: 1357
+  srcset: "/images/web/manager-readme-header-800.webp 800w, /images/web/manager-readme-header-1600.webp 1600w"
+  social: "/images/social/manager-readme-header.jpg"
+"/images/managing-for-neurodiversity.jpg":
+  width: 3520
+  height: 2164
+  srcset: "/images/web/managing-for-neurodiversity-800.webp 800w, /images/web/managing-for-neurodiversity-1600.webp 1600w"
+  social: "/images/social/managing-for-neurodiversity.jpg"
+"/images/markus-spiske-C0koz3G1I4I-unsplash.jpg":
+  width: 5760
+  height: 3840
+  srcset: "/images/web/markus-spiske-C0koz3G1I4I-unsplash-800.webp 800w, /images/web/markus-spiske-C0koz3G1I4I-unsplash-1600.webp 1600w"
+  social: "/images/social/markus-spiske-C0koz3G1I4I-unsplash.jpg"
+"/images/master-your-inbox-with-the-draft-method.jpg":
+  width: 4864
+  height: 3648
+  srcset: "/images/web/master-your-inbox-with-the-draft-method-800.webp 800w, /images/web/master-your-inbox-with-the-draft-method-1600.webp 1600w"
+  social: "/images/social/master-your-inbox-with-the-draft-method.jpg"
+"/images/mclaran-first-floor.gif":
+  width: 710
+  height: 730
+"/images/moving-boxes.jpg":
+  width: 1280
+  height: 960
+  srcset: "/images/web/moving-boxes-800.webp 800w"
+  social: "/images/social/moving-boxes.jpg"
+"/images/my-favorite-1on1-questions-banner.jpg":
+  width: 5727
+  height: 3823
+  srcset: "/images/web/my-favorite-1on1-questions-banner-800.webp 800w, /images/web/my-favorite-1on1-questions-banner-1600.webp 1600w"
+  social: "/images/social/my-favorite-1on1-questions-banner.jpg"
+"/images/myths-about-public-speakers-header.jpg":
+  width: 4692
+  height: 3016
+  srcset: "/images/web/myths-about-public-speakers-header-800.webp 800w, /images/web/myths-about-public-speakers-header-1600.webp 1600w"
+  social: "/images/social/myths-about-public-speakers-header.jpg"
+"/images/nobody-lives-in-a-floor-plan.png":
+  width: 4000
+  height: 2250
+  srcset: "/images/web/nobody-lives-in-a-floor-plan-800.webp 800w, /images/web/nobody-lives-in-a-floor-plan-1600.webp 1600w"
+  social: "/images/social/nobody-lives-in-a-floor-plan.jpg"
+"/images/nobody-ordered-this.png":
+  width: 2048
+  height: 1152
+  srcset: "/images/web/nobody-ordered-this-800.webp 800w, /images/web/nobody-ordered-this-1600.webp 1600w"
+  social: "/images/social/nobody-ordered-this.jpg"
+"/images/not-everyone-wants-your-career.png":
+  width: 1672
+  height: 941
+  srcset: "/images/web/not-everyone-wants-your-career-800.webp 800w, /images/web/not-everyone-wants-your-career-1600.webp 1600w"
+  social: "/images/social/not-everyone-wants-your-career.jpg"
+"/images/notability-categories.jpg":
+  width: 2048
+  height: 1496
+  srcset: "/images/web/notability-categories-800.webp 800w, /images/web/notability-categories-1600.webp 1600w"
+"/images/notablity-journal-entry.png":
+  width: 2048
+  height: 1536
+  srcset: "/images/web/notablity-journal-entry-800.webp 800w, /images/web/notablity-journal-entry-1600.webp 1600w"
+"/images/nutrition-facts.jpg":
+  width: 6240
+  height: 4160
+  srcset: "/images/web/nutrition-facts-800.webp 800w, /images/web/nutrition-facts-1600.webp 1600w"
+"/images/office-door.jpg":
+  width: 2178
+  height: 3024
+  srcset: "/images/web/office-door-800.webp 800w, /images/web/office-door-1600.webp 1600w"
+"/images/office-from-the-outside.jpg":
+  width: 4032
+  height: 3024
+  srcset: "/images/web/office-from-the-outside-800.webp 800w, /images/web/office-from-the-outside-1600.webp 1600w"
+"/images/one-clear-message-is-kind.png":
+  width: 2048
+  height: 1152
+  srcset: "/images/web/one-clear-message-is-kind-800.webp 800w, /images/web/one-clear-message-is-kind-1600.webp 1600w"
+  social: "/images/social/one-clear-message-is-kind.jpg"
+"/images/paper-journals.jpg":
+  width: 4032
+  height: 3024
+  srcset: "/images/web/paper-journals-800.webp 800w, /images/web/paper-journals-1600.webp 1600w"
+"/images/patch-closet.jpg":
+  width: 3168
+  height: 2268
+  srcset: "/images/web/patch-closet-800.webp 800w, /images/web/patch-closet-1600.webp 1600w"
+"/images/pawel-czerwinski-_9dSF0Hwitw-unsplash.jpg":
+  width: 6000
+  height: 4000
+  srcset: "/images/web/pawel-czerwinski-_9dSF0Hwitw-unsplash-800.webp 800w, /images/web/pawel-czerwinski-_9dSF0Hwitw-unsplash-1600.webp 1600w"
+  social: "/images/social/pawel-czerwinski-_9dSF0Hwitw-unsplash.jpg"
+"/images/pexels-fauxels-3183164.jpg":
+  width: 6000
+  height: 4000
+  srcset: "/images/web/pexels-fauxels-3183164-800.webp 800w, /images/web/pexels-fauxels-3183164-1600.webp 1600w"
+  social: "/images/social/pexels-fauxels-3183164.jpg"
+"/images/post-evaluating-using-stars.jpeg":
+  width: 5184
+  height: 3456
+  srcset: "/images/web/post-evaluating-using-stars-800.webp 800w, /images/web/post-evaluating-using-stars-1600.webp 1600w"
+  social: "/images/social/post-evaluating-using-stars.jpg"
+"/images/post-small-key-big-agile.jpeg":
+  width: 3886
+  height: 2186
+  srcset: "/images/web/post-small-key-big-agile-800.webp 800w, /images/web/post-small-key-big-agile-1600.webp 1600w"
+  social: "/images/social/post-small-key-big-agile.jpg"
+"/images/post-sxsw-evalutaor.jpeg":
+  width: 3600
+  height: 2000
+  srcset: "/images/web/post-sxsw-evalutaor-800.webp 800w, /images/web/post-sxsw-evalutaor-1600.webp 1600w"
+  social: "/images/social/post-sxsw-evalutaor.jpg"
+"/images/post-workforce-reduction.jpeg":
+  width: 5184
+  height: 3096
+  srcset: "/images/web/post-workforce-reduction-800.webp 800w, /images/web/post-workforce-reduction-1600.webp 1600w"
+  social: "/images/social/post-workforce-reduction.jpg"
+"/images/prepare-your-kids-to-learn-online-header.jpg":
+  width: 3918
+  height: 2537
+  srcset: "/images/web/prepare-your-kids-to-learn-online-header-800.webp 800w, /images/web/prepare-your-kids-to-learn-online-header-1600.webp 1600w"
+  social: "/images/social/prepare-your-kids-to-learn-online-header.jpg"
+"/images/public-speaking-retro-2017-in-the-family.jpg":
+  width: 1935
+  height: 1186
+  srcset: "/images/web/public-speaking-retro-2017-in-the-family-800.webp 800w, /images/web/public-speaking-retro-2017-in-the-family-1600.webp 1600w"
+"/images/public-speaking-retro-2017-international-boundaries.jpg":
+  width: 4024
+  height: 1926
+  srcset: "/images/web/public-speaking-retro-2017-international-boundaries-800.webp 800w, /images/web/public-speaking-retro-2017-international-boundaries-1600.webp 1600w"
+"/images/public-speaking-retro-2017-making-connections.jpg":
+  width: 3264
+  height: 1885
+  srcset: "/images/web/public-speaking-retro-2017-making-connections-800.webp 800w, /images/web/public-speaking-retro-2017-making-connections-1600.webp 1600w"
+"/images/public-speaking-retro-2017-signature-talks.jpg":
+  width: 2033
+  height: 1100
+  srcset: "/images/web/public-speaking-retro-2017-signature-talks-800.webp 800w, /images/web/public-speaking-retro-2017-signature-talks-1600.webp 1600w"
+  social: "/images/social/public-speaking-retro-2017-signature-talks.jpg"
+"/images/public-speaking-retro-2017-spousal-support.jpg":
+  width: 2048
+  height: 1277
+  srcset: "/images/web/public-speaking-retro-2017-spousal-support-800.webp 800w, /images/web/public-speaking-retro-2017-spousal-support-1600.webp 1600w"
+"/images/remote-office-behind-desk.jpg":
+  width: 1512
+  height: 1867
+  srcset: "/images/web/remote-office-behind-desk-800.webp 800w, /images/web/remote-office-behind-desk-1512.webp 1512w"
+"/images/remote-office-break-area.jpg":
+  width: 1512
+  height: 1845
+  srcset: "/images/web/remote-office-break-area-800.webp 800w, /images/web/remote-office-break-area-1512.webp 1512w"
+"/images/remote-office-east-wall-area.jpg":
+  width: 1512
+  height: 2016
+  srcset: "/images/web/remote-office-east-wall-area-800.webp 800w, /images/web/remote-office-east-wall-area-1512.webp 1512w"
+"/images/remote-office-header.jpg":
+  width: 3398
+  height: 3024
+  srcset: "/images/web/remote-office-header-800.webp 800w, /images/web/remote-office-header-1600.webp 1600w"
+  social: "/images/social/remote-office-header.jpg"
+"/images/remote-office-library.jpg":
+  width: 1965
+  height: 1512
+  srcset: "/images/web/remote-office-library-800.webp 800w, /images/web/remote-office-library-1600.webp 1600w"
+"/images/remote-office-lower-desk.jpg":
+  width: 1943
+  height: 1512
+  srcset: "/images/web/remote-office-lower-desk-800.webp 800w, /images/web/remote-office-lower-desk-1600.webp 1600w"
+"/images/remote-office-nook.jpg":
+  width: 1512
+  height: 2016
+  srcset: "/images/web/remote-office-nook-800.webp 800w, /images/web/remote-office-nook-1512.webp 1512w"
+"/images/remote-office-zoom.png":
+  width: 2228
+  height: 1389
+  srcset: "/images/web/remote-office-zoom-800.webp 800w, /images/web/remote-office-zoom-1600.webp 1600w"
+"/images/remote-work-upper-desk.jpg":
+  width: 2016
+  height: 1512
+  srcset: "/images/web/remote-work-upper-desk-800.webp 800w, /images/web/remote-work-upper-desk-1600.webp 1600w"
+"/images/samuele-giglio-wL4knvbQphI-unsplash.jpg":
+  width: 6000
+  height: 4000
+  srcset: "/images/web/samuele-giglio-wL4knvbQphI-unsplash-800.webp 800w, /images/web/samuele-giglio-wL4knvbQphI-unsplash-1600.webp 1600w"
+  social: "/images/social/samuele-giglio-wL4knvbQphI-unsplash.jpg"
+"/images/sheets-and-giggles.jpg":
+  width: 4032
+  height: 3024
+  srcset: "/images/web/sheets-and-giggles-800.webp 800w, /images/web/sheets-and-giggles-1600.webp 1600w"
+"/images/shock-absorbers-wear-out.png":
+  width: 2048
+  height: 1152
+  srcset: "/images/web/shock-absorbers-wear-out-800.webp 800w, /images/web/shock-absorbers-wear-out-1600.webp 1600w"
+  social: "/images/social/shock-absorbers-wear-out.jpg"
+"/images/sleep-hacks-header.jpg":
+  width: 4896
+  height: 3264
+  srcset: "/images/web/sleep-hacks-header-800.webp 800w, /images/web/sleep-hacks-header-1600.webp 1600w"
+  social: "/images/social/sleep-hacks-header.jpg"
+"/images/snes-exercise.jpg":
+  width: 4288
+  height: 2848
+  srcset: "/images/web/snes-exercise-800.webp 800w, /images/web/snes-exercise-1600.webp 1600w"
+"/images/snes-header.jpg":
+  width: 6000
+  height: 4000
+  srcset: "/images/web/snes-header-800.webp 800w, /images/web/snes-header-1600.webp 1600w"
+  social: "/images/social/snes-header.jpg"
+"/images/snes-nutrition.jpg":
+  width: 5503
+  height: 3745
+  srcset: "/images/web/snes-nutrition-800.webp 800w, /images/web/snes-nutrition-1600.webp 1600w"
+"/images/snes-sleep.jpg":
+  width: 1920
+  height: 1280
+  srcset: "/images/web/snes-sleep-800.webp 800w, /images/web/snes-sleep-1600.webp 1600w"
+"/images/snes-stress.jpg":
+  width: 5139
+  height: 3426
+  srcset: "/images/web/snes-stress-800.webp 800w, /images/web/snes-stress-1600.webp 1600w"
+"/images/snes-summary.jpg":
+  width: 1920
+  height: 1280
+  srcset: "/images/web/snes-summary-800.webp 800w, /images/web/snes-summary-1600.webp 1600w"
+"/images/somebody-has-to-start-the-joke.png":
+  width: 2048
+  height: 1152
+  srcset: "/images/web/somebody-has-to-start-the-joke-800.webp 800w, /images/web/somebody-has-to-start-the-joke-1600.webp 1600w"
+  social: "/images/social/somebody-has-to-start-the-joke.jpg"
+"/images/somebody-still-has-to-do-the-managing.png":
+  width: 2048
+  height: 1152
+  srcset: "/images/web/somebody-still-has-to-do-the-managing-800.webp 800w, /images/web/somebody-still-has-to-do-the-managing-1600.webp 1600w"
+  social: "/images/social/somebody-still-has-to-do-the-managing.jpg"
+"/images/speaker-benefits-header.jpg":
+  width: 1920
+  height: 1152
+  srcset: "/images/web/speaker-benefits-header-800.webp 800w, /images/web/speaker-benefits-header-1600.webp 1600w"
+  social: "/images/social/speaker-benefits-header.jpg"
+"/images/speaking-retro-1.jpg":
+  width: 936
+  height: 499
+  srcset: "/images/web/speaking-retro-1-800.webp 800w"
+  social: "/images/social/speaking-retro-1.jpg"
+"/images/speaking-retro-2.jpg":
+  width: 591
+  height: 333
+"/images/speaking-retro-3.jpg":
+  width: 1147
+  height: 627
+  srcset: "/images/web/speaking-retro-3-800.webp 800w"
+"/images/speaking-retro-4.jpg":
+  width: 1184
+  height: 609
+  srcset: "/images/web/speaking-retro-4-800.webp 800w"
+"/images/speaking-retro-5.jpg":
+  width: 1186
+  height: 790
+  srcset: "/images/web/speaking-retro-5-800.webp 800w"
+"/images/speaking.jpg":
+  width: 2635
+  height: 1230
+  srcset: "/images/web/speaking-800.webp 800w, /images/web/speaking-1600.webp 1600w"
+"/images/stage-routines-for-public-speakers-header.JPG":
+  width: 6016
+  height: 4016
+  social: "/images/social/stage-routines-for-public-speakers-header.jpg"
+"/images/tech-debt-portfolio.png":
+  width: 5760
+  height: 3200
+  srcset: "/images/web/tech-debt-portfolio-800.webp 800w, /images/web/tech-debt-portfolio-1600.webp 1600w"
+  social: "/images/social/tech-debt-portfolio.jpg"
+"/images/the-ai-bill-comes-due.png":
+  width: 2048
+  height: 1152
+  srcset: "/images/web/the-ai-bill-comes-due-800.webp 800w, /images/web/the-ai-bill-comes-due-1600.webp 1600w"
+  social: "/images/social/the-ai-bill-comes-due.jpg"
+"/images/the-althea-test-for-measuring-inclusion-maturity-header.jpg":
+  width: 6016
+  height: 4016
+  srcset: "/images/web/the-althea-test-for-measuring-inclusion-maturity-header-800.webp 800w, /images/web/the-althea-test-for-measuring-inclusion-maturity-header-1600.webp 1600w"
+  social: "/images/social/the-althea-test-for-measuring-inclusion-maturity-header.jpg"
+"/images/the-bottleneck-moved-to-review.png":
+  width: 1728
+  height: 960
+  srcset: "/images/web/the-bottleneck-moved-to-review-800.webp 800w, /images/web/the-bottleneck-moved-to-review-1600.webp 1600w"
+  social: "/images/social/the-bottleneck-moved-to-review.jpg"
+"/images/the-interview-never-ends-header.jpg":
+  width: 5184
+  height: 3456
+  srcset: "/images/web/the-interview-never-ends-header-800.webp 800w, /images/web/the-interview-never-ends-header-1600.webp 1600w"
+  social: "/images/social/the-interview-never-ends-header.jpg"
+"/images/the-saruman-api.png":
+  width: 1024
+  height: 576
+  srcset: "/images/web/the-saruman-api-800.webp 800w, /images/web/the-saruman-api-1024.webp 1024w"
+  social: "/images/social/the-saruman-api.jpg"
+"/images/the-ten-planning-poker-commandments-header.jpg":
+  width: 3872
+  height: 2581
+  srcset: "/images/web/the-ten-planning-poker-commandments-header-800.webp 800w, /images/web/the-ten-planning-poker-commandments-header-1600.webp 1600w"
+  social: "/images/social/the-ten-planning-poker-commandments-header.jpg"
+"/images/the-threat-in-the-mirror.png":
+  width: 2048
+  height: 1152
+  srcset: "/images/web/the-threat-in-the-mirror-800.webp 800w, /images/web/the-threat-in-the-mirror-1600.webp 1600w"
+  social: "/images/social/the-threat-in-the-mirror.jpg"
+"/images/things-speakers-should-confirm-with-event-organizes.jpg":
+  width: 1920
+  height: 1280
+  srcset: "/images/web/things-speakers-should-confirm-with-event-organizes-800.webp 800w, /images/web/things-speakers-should-confirm-with-event-organizes-1600.webp 1600w"
+  social: "/images/social/things-speakers-should-confirm-with-event-organizes.jpg"
+"/images/tim-umphreys-npgIpv-1yZQ-unsplash.jpg":
+  width: 4142
+  height: 2331
+  srcset: "/images/web/tim-umphreys-npgIpv-1yZQ-unsplash-800.webp 800w, /images/web/tim-umphreys-npgIpv-1yZQ-unsplash-1600.webp 1600w"
+"/images/time-lapse-north-star.jpg":
+  width: 5184
+  height: 3456
+  srcset: "/images/web/time-lapse-north-star-800.webp 800w, /images/web/time-lapse-north-star-1600.webp 1600w"
+  social: "/images/social/time-lapse-north-star.jpg"
+"/images/todd-kent-onnJOfF-okU-unsplash.jpg":
+  width: 6654
+  height: 4436
+  srcset: "/images/web/todd-kent-onnJOfF-okU-unsplash-800.webp 800w, /images/web/todd-kent-onnJOfF-okU-unsplash-1600.webp 1600w"
+  social: "/images/social/todd-kent-onnJOfF-okU-unsplash.jpg"
+"/images/tokens-are-the-new-lines-of-code.png":
+  width: 2048
+  height: 1152
+  srcset: "/images/web/tokens-are-the-new-lines-of-code-800.webp 800w, /images/web/tokens-are-the-new-lines-of-code-1600.webp 1600w"
+  social: "/images/social/tokens-are-the-new-lines-of-code.jpg"
+"/images/unboxing-the-default-settings-of-racism-protest-2.jpg":
+  width: 4449
+  height: 3559
+  srcset: "/images/web/unboxing-the-default-settings-of-racism-protest-2-800.webp 800w, /images/web/unboxing-the-default-settings-of-racism-protest-2-1600.webp 1600w"
+"/images/unboxing-the-default-settings-of-racism-protest.jpg":
+  width: 5472
+  height: 3648
+  srcset: "/images/web/unboxing-the-default-settings-of-racism-protest-800.webp 800w, /images/web/unboxing-the-default-settings-of-racism-protest-1600.webp 1600w"
+"/images/unboxing-the-default-settings-of-racism-slave-ship.jpg":
+  width: 1200
+  height: 800
+  srcset: "/images/web/unboxing-the-default-settings-of-racism-slave-ship-800.webp 800w, /images/web/unboxing-the-default-settings-of-racism-slave-ship-1200.webp 1200w"
+"/images/unboxing-the-default-settings-of-racism.jpg":
+  width: 5760
+  height: 3840
+  srcset: "/images/web/unboxing-the-default-settings-of-racism-800.webp 800w, /images/web/unboxing-the-default-settings-of-racism-1600.webp 1600w"
+  social: "/images/social/unboxing-the-default-settings-of-racism.jpg"
+"/images/when-the-lead-picks-up-a-wrench.png":
+  width: 2048
+  height: 1152
+  srcset: "/images/web/when-the-lead-picks-up-a-wrench-800.webp 800w, /images/web/when-the-lead-picks-up-a-wrench-1600.webp 1600w"
+  social: "/images/social/when-the-lead-picks-up-a-wrench.jpg"
+"/images/which-open-weight-model-should-you-run-locally.png":
+  width: 2048
+  height: 1152
+  srcset: "/images/web/which-open-weight-model-should-you-run-locally-800.webp 800w, /images/web/which-open-weight-model-should-you-run-locally-1600.webp 1600w"
+  social: "/images/social/which-open-weight-model-should-you-run-locally.jpg"
+"/images/why-i-blog-header.jpg":
+  width: 2968
+  height: 1971
+  srcset: "/images/web/why-i-blog-header-800.webp 800w, /images/web/why-i-blog-header-1600.webp 1600w"
+  social: "/images/social/why-i-blog-header.jpg"
+"/images/wolf-3022813_1920.jpg":
+  width: 1920
+  height: 1280
+  srcset: "/images/web/wolf-3022813_1920-800.webp 800w, /images/web/wolf-3022813_1920-1600.webp 1600w"
+"/images/xFi-admin-panel.png":
+  width: 960
+  height: 585
+  srcset: "/images/web/xFi-admin-panel-800.webp 800w"

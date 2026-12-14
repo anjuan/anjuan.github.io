@@ -1,0 +1,17 @@
+{% comment %}
+  Shown at the end of every post (_layouts/post.html): who wrote it and where
+  a reader can go next. Change the two sentences here to update every post.
+{% endcomment %}
+<aside class="author-box" aria-labelledby="author-box-heading">
+  <img class="author-box-photo" src="{{ '/images/thumbs/Anjuan-May-2020-FINAL.jpg' | relative_url }}"
+       alt="" width="96" height="101" loading="lazy" decoding="async">
+  <div class="author-box-body">
+    <h2 id="author-box-heading" class="author-box-name">Written by {{ site.author.name }}</h2>
+    <p>I'm an engineering leader, speaker, and writer with more than 20 years in the technology industry. I write about leadership, technology, and building inclusive teams.</p>
+    <p class="author-box-links">
+      <a href="{{ '/booking/' | relative_url }}">Invite me to speak</a>
+      <a href="{{ '/talks/' | relative_url }}">Watch my talks</a>
+      <a href="{{ '/feed.xml' | relative_url }}">Subscribe by RSS</a>
+    </p>
+  </div>
+</aside>

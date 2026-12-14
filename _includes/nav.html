@@ -4,7 +4,7 @@
     {% if anjuan.subcategories != null %}
     <li><a href="{{ anjuan.href }}" class="page-link">{{ anjuan.title }}</a>
     <ul class="sub-menu">
-    {% for subcategory in steve.subcategories %}
+    {% for subcategory in anjuan.subcategories %}
     <li><a href="{{ subcategory.subhref }}">{{ subcategory.subtitle }}</a></li>
     {% endfor %}
     </ul>

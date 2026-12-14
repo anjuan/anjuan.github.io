@@ -1,4 +1,7 @@
+// A picture in a post (_includes/image.html): a figure with an optional
+// figcaption under the picture.
 .wp-caption {
+margin: 0 0 $spacing-unit / 2;
 background-color: #f3f3f3;
 text-align: center;
 border: 1px dotted $clemson-purple;
@@ -8,7 +11,7 @@ border: 1px dotted $clemson-purple;
 
 }
 
-.wp-caption dd {
+.wp-caption figcaption {
         color: #000000;
 	background-color: #f3f3f3;
 	font-size: .9em;
@@ -16,12 +19,9 @@ border: 1px dotted $clemson-purple;
 	margin: 1px 0 0 0;
 }
 
-.wp-caption dt {
-	margin: 0;
-}
-
 .wp-caption img {
 	display: block;
+	height: auto;
 	margin: 0;
 	padding: 0;
 	border: 0;

@@ -1,6 +1,32 @@
-<dl id="" class="wp-caption align{{include.align}}" style="max-width: {{include.width}}px">
+{% comment %}
+  A picture in a post, with an optional caption.
 
-<dt><a href="{{ include.href }}"><img class="" src="{{ include.url }}" alt="{{ include.caption }}" /></a></dt>
+    {% include image.html url="/images/photo.jpg" alt="What the picture shows"
+       caption="Shown under the picture" width="400" align="right" href="/link/" %}
 
-<dd>{{ include.caption }}</dd>
-</dl>
+  url      The picture (required).
+  alt      What the picture shows, read by screen readers. Falls back to the
+           caption. Leave both out only for a purely decorative picture.
+  caption  Text shown under the picture (optional).
+  width    Largest width in pixels to show the picture at (optional).
+  align    left, right or center (optional).
+  href     Makes the picture a link (optional).
+
+  script/post_images.py records each picture's size in _data/images.yml and
+  makes smaller WebP copies in /images/web/. With those, the browser reserves
+  the right space before the picture loads and downloads a copy sized for the
+  screen instead of the original file. The first picture in a post loads
+  right away; the rest load as the reader scrolls to them.
+{% endcomment %}
+{%- assign image_index = image_index | plus: 1 -%}
+{%- assign image_data = site.data.images[include.url] -%}
+{%- assign image_alt = include.alt | default: include.caption | default: "" | strip_html -%}
+{%- if include.width -%}
+  {%- capture image_sizes -%}(max-width: {{ include.width }}px) 100vw, {{ include.width }}px{%- endcapture -%}
+{%- else -%}
+  {%- assign image_sizes = "(max-width: 760px) 100vw, 730px" -%}
+{%- endif -%}
+<figure class="wp-caption{% if include.align %} align{{ include.align }}{% endif %}"{% if include.width %} style="max-width: {{ include.width }}px"{% endif %}>
+{% if include.href %}<a href="{{ include.href }}">{% endif %}<img src="{{ include.url }}"{% if image_data.srcset %} srcset="{{ image_data.srcset }}" sizes="{{ image_sizes }}"{% endif %} alt="{{ image_alt | escape }}"{% if image_data.width %} width="{{ image_data.width }}" height="{{ image_data.height }}"{% endif %}{% if image_index == 1 %} fetchpriority="high"{% else %} loading="lazy"{% endif %} decoding="async">{% if include.href %}</a>{% endif %}
+{% if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}
+</figure>

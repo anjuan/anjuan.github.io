@@ -1,0 +1,26 @@
+{% comment %}
+  Up to three other posts that share a category with this one, newest first
+  (_layouts/post.html). Left out when there are none.
+{% endcomment %}
+{%- assign related = "" | split: "" -%}
+{%- for other in site.posts -%}
+  {%- if other.url != page.url -%}
+    {%- for cat in other.categories -%}
+      {%- if page.categories contains cat -%}
+        {%- assign related = related | push: other -%}
+        {%- break -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endif -%}
+  {%- if related.size >= 3 -%}{%- break -%}{%- endif -%}
+{%- endfor -%}
+{% if related.size > 0 %}
+<section class="related-posts" aria-labelledby="related-heading">
+  <h2 id="related-heading">More posts like this</h2>
+  <ul>
+    {% for post in related %}
+    <li><a href="{{ post.url | relative_url }}">{{ post.title }}</a> <span class="related-date">{{ post.date | date: "%B %-d, %Y" }}</span></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}

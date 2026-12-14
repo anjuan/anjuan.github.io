@@ -29,7 +29,7 @@ There are three parties in the selection process, and each one has a percentage 
 
 ## The Panel Picker
 
-Every year, SXSW announces that the [Panel Picker](panelpicker.sxsw.com) is open for proposals. The Panel Picker is an online tool that anyone can use to describe their idea for what should be a session at SXSW. It allows you to describe the session organizer (who may or may not be one of the speakers), the title of your idea and intended audience, track, format (solo presentation, dual presentation, panel, etc.) a description of your session, the three questions it will answer, resources to support your idea (videos, slides, etc.), and the people who will participate in your session.
+Every year, SXSW announces that the [Panel Picker](https://panelpicker.sxsw.com/) is open for proposals. The Panel Picker is an online tool that anyone can use to describe their idea for what should be a session at SXSW. It allows you to describe the session organizer (who may or may not be one of the speakers), the title of your idea and intended audience, track, format (solo presentation, dual presentation, panel, etc.) a description of your session, the three questions it will answer, resources to support your idea (videos, slides, etc.), and the people who will participate in your session.
 
 The Panel Picker is also the voting interface. Voters can see the title, description, questions, proposed speakers, organizer, and resources provided to support the idea. Voters can also leave comments.
 

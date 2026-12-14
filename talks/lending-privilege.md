@@ -5,6 +5,8 @@
 layout: talk
 title: Lending Privilege
 permalink: /talks/lending-privilege/
+redirect_from:
+  - /my-talks/lending-privilege/
 
 abstract: |-
   Diversity and inclusion have become hot topics, but you may not know how you can make a difference. This talk will help you understand that, no matter your background, you have some form of privilege and can lend it to create a more fair and equitable world for everyone.

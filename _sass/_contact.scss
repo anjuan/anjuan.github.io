@@ -28,6 +28,16 @@ article ul.contact-tips {
   }
 }
 
+// The form comes first, so people who came to write don't have to scroll
+// past the tips, most of all on a phone.
+.contact-tips-section {
+  margin-top: $spacing-unit * 1.2;
+
+  > h2 {
+    margin-bottom: .6em;
+  }
+}
+
 .contact-tip {
   min-width: 0;
   margin: 0;
@@ -36,7 +46,7 @@ article ul.contact-tips {
   border-radius: 6px;
   background: #f1edf6;   // the same pale purple as the closing panels
 
-  h2 {
+  h3 {
     margin: 0 0 .3em;
     font-family: 'Titillium Web', sans-serif;
     font-size: $fs-lg;

@@ -22,7 +22,7 @@ Out of hundreds of applicants, I was one of 50 people selected to travel to Denv
 {% include image.html url="/images/dsw-ambassadors.jpg" alt="Ambassadors" caption="The Ambassadors for Denver Startup Week 2019" width=800 align="center" %}
 
 
-# Monday - Southwest Airlines, Sheets and Giggles, Catalyst, Pie Insurance
+## Monday - Southwest Airlines, Sheets and Giggles, Catalyst, Pie Insurance
 
 My journey started early in the morning on Monday, September 16th. I normally fly out of George Bush International Airport (IAH), but, [Southwest Airlines](https://www.southwest.com/) sponsors the DSW Ambassador program by providing a free flight for all 50 participants. Since Southwest only flies out of Houston's Hobby Airport (HOU), I had to drive from my home in north Houston at about 4:30 AM to make it to Hobby in time for my flight. Fortunately, it was so early that I didn't run into any traffic and made it to the airport in almost the same amount of time it takes me to get to IAH. I parked my car in the garage and boarded my flight with plenty of time to spare.
 
@@ -78,7 +78,7 @@ I walked back to the Hilton Garden Inn and got a chance to open my Ambassador sw
 
 I had initially planned to attend the Designer Track After Party later that evening, but I had a lot of Slack messages and emails from work that I knew would take several hours of my attention. So, I worked from the hotel and then called it a night.
 
-# Tuesday - Evolve, Guild, VIP Dinner at Polsinelli
+## Tuesday - Evolve, Guild, VIP Dinner at Polsinelli
 
 I woke up Tuesday morning and went down to the lobby to assemble with the other Ambassadors. We went to [Evolve](https://evolvevacationrental.com/) at 717 17th Street to learn about their business. Evolve connects people who own vacation properties with guests who want to rent them. They have a fascinating business model that utilizes technology to make the experience satisfying for everyone.
 
@@ -116,7 +116,7 @@ We left Guild, and I went back to the Hilton Garden Inn to change for the VIP Di
 
 I walked back to the hotel that night thinking about the intriguing ideas I had been exposed to during the day and happy that I got the chance to spend time with this amazing group of people!
 
-# Wednesday - Ibotta, Back to Houston
+## Wednesday - Ibotta, Back to Houston
 
 I woke up Wednesday to a few issues going on at work so I had to catch up later with the group at our last company visit, [Ibotta](https://home.ibotta.com/) on 1801 California Street. Ibotta makes a shopping app that makes it easy for consumers to earn cash back on purchases. Thankfully, I got a chance to hear the panel discussion at the end of the session.
 
@@ -127,34 +127,34 @@ I really enjoyed hearing the panel discuss their culture, growth, and the challe
 I returned to my hotel room to continue working, and, before I knew it, it was time to take the train back to the Denver airport to catch my Southwest Airlines flight to Houston!
 
 
-# Key Takeaways
+## Key Takeaways
 
-## Best Moments
+### Best Moments
 
-### The Denver Startup Environment
+#### The Denver Startup Environment
 
 It became very clear that Denver is a true hub for startups. There's great talent in the city, and the cost of living is much lower than the San Francisco Bay Area or New York City. While a lot of VC funding still comes from the coasts, the strong business proposition that Denver offers is clear.
 
-### A Great Group
+#### A Great Group
 
 I really enjoyed every Ambassador I met. The program team assembled a wonderful group of people and every interaction was positive. I learned so much in a very short period of time.
 
-### Energetic Host Companies
+#### Energetic Host Companies
 
 I also really liked the energy that the host companies brought to the experience. It was clear that they loved their companies and were proud to be based in Denver.
 
-## Ideas for Next Year
+### Ideas for Next Year
 
 The DSW Ambassador program is mature and very well run. Here are a few ideas that I think will make it even better next year.
 
-### Cover All Expenses
+#### Cover All Expenses
 
 The program covers the flight, hotel, and ground transportation to and from the Denver airport. However, I had to pay for parking my car at the Houston airport. It would be great if the program reimbursed the Ambassadors for this expense.
 
-### More Interactivity
+#### More Interactivity
 
 I really liked the experience of providing consulting services as an Ambassador. I'd love for more of the host companies to provide that opportunity and continue to make the experience more interactive.
 
-### Ambassador Central
+#### Ambassador Central
 
 We spent quite a bit of time moving from company to company which was great since it provided a way to see more of Denver. However, transportation time took up quite a bit of our schedule. The three days in the program flew by, and it would be great if we could add a few hours to the schedule by cutting down on travel time. If a host company could provide a home base for the Ambassadors for the duration of the program and have the other startup company representatives travel to that location, then I think this would improve the experience. 

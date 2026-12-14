@@ -2,6 +2,8 @@
 layout: page
 title: About
 permalink: /about/
+redirect_from:
+  - /resume/
 ---
 
 <section class="about-hero">
@@ -18,6 +20,16 @@ permalink: /about/
     <img src="{{ '/images/family-2026.jpg' | prepend: site.baseurl }}" alt="My family" width="2000" height="1808">
     <figcaption>My family</figcaption>
   </figure>
+</section>
+
+<section class="talk-section about-section" markdown="1">
+
+## What I do
+
+I'm an engineering leader, speaker, and writer with more than 20 years in the technology industry. I call myself a Technology Translator because my work is helping teams build software and helping everyone around them understand what's being built and why it matters.
+
+I've led engineering teams at companies including GitHub and Help Scout. I earned a bachelor's degree in electrical engineering from The University of Texas at Austin and an MBA from Texas A&M University. I speak at conferences around the world, including LeadDev, NDC, Craft Conference, and RailsConf, about engineering leadership, AI, burnout, and inclusion. You can [watch my talks](/talks/), and event organizers can find bios and a headshot on [Book Me](/booking/#speaker-kit).
+
 </section>
 
 <section class="talk-section about-section" markdown="1">

@@ -1,24 +1,49 @@
 ---
 layout: default
 ---
+{% comment %}
+  One blog post: title, date, author, reading time and categories, then an
+  "On this page" list for long posts (four or more sections), the post, a
+  short author box with next steps, related posts and comments.
+{% endcomment %}
+{%- assign post_words = content | number_of_words -%}
+{%- assign post_minutes = post_words | divided_by: 225.0 | ceil -%}
+{%- if post_minutes < 1 -%}{%- assign post_minutes = 1 -%}{%- endif -%}
+{%- assign post_sections = content | split: '<h2 id="' -%}
 <div class="post">
 
   <header class="post-header">
     <h1 class="post-title">{{ page.title }}</h1>
-    <p class="post-meta">Posted on {{ page.date | date: "%B %-d, %Y" }} by {% if page.author %} {{ page.author }}{% endif %}  
-{% if page.categories %}
-  in
-  {% for cat in page.categories %}
-  <a href="/categories/#{{ cat }}" title="{{ cat }}">{{ cat }}</a>&nbsp;
-  {% endfor %}
-
-{% endif %}
-</p>
+    <p class="post-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
+      by <a href="{{ '/about/' | relative_url }}">{{ site.author.name }}</a>
+      <span aria-hidden="true">&middot;</span> {{ post_minutes }} min read
+      {% if page.categories.size > 0 %}
+      <span aria-hidden="true">&middot;</span>
+      {% for cat in page.categories %}<a href="{{ '/categories/' | relative_url }}#{{ cat | slugify }}">{{ cat }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}
+      {% endif %}
+    </p>
+    {% if post_sections.size > 4 %}
+    <nav class="talk-toc post-toc" aria-label="On this page">
+      <span class="talk-toc-label">On this page:</span>
+      <ul>
+        {% for section in post_sections offset: 1 %}
+        {%- assign section_id = section | split: '"' | first -%}
+        {%- assign section_title = section | split: '</h2>' | first | remove_first: section_id | remove_first: '">' | strip_html | strip -%}
+        <li><a href="#{{ section_id }}">{{ section_title }}</a></li>
+        {% endfor %}
+      </ul>
+    </nav>
+    {% endif %}
   </header>
 
-  <article class="post-content">
+  <article class="post-content post-body">
     {{ content }}
   </article>
+
+  {% include author-box.html %}
+
+  {% include related-posts.html %}
 
   <p class="back-to-blog"><a href="{{ '/blog/' | relative_url }}">&larr; Back to blog</a></p>
 

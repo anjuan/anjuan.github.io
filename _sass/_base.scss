@@ -49,6 +49,12 @@ img {
     vertical-align: middle;
 }
 
+// Pictures with width and height attributes keep their shape when the
+// max-width above makes them narrower.
+img[width][height] {
+    height: auto;
+}
+
 
 
 /**
@@ -137,9 +143,45 @@ a {
     }
 }
 
-/* .post-content a, .home a {
-	font-weight: 500;
-} */
+// Links inside the text of posts and pages are underlined, so they don't
+// rely on color alone (WCAG 1.4.1).
+.post-content p a,
+.post-content li a,
+.post-content td a,
+.post-content blockquote a {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.15em;
+}
+
+/**
+ * Keyboard focus: a clear ring on whatever has focus, site-wide.
+ */
+:focus-visible {
+    outline: 3px solid $brand-color;
+    outline-offset: 2px;
+}
+
+main:focus {
+    outline: none;
+}
+
+// "Skip to content" link: hidden until a keyboard user tabs to it.
+.skip-link {
+    position: absolute;
+    left: -999em;
+    top: 0;
+    z-index: 1000;
+    padding: 8px 16px;
+    background: #fff;
+    color: $brand-color;
+    font-weight: $fw-semibold;
+
+    &:focus {
+        left: 8px;
+        top: 8px;
+    }
+}
 
 /**
  * Blockquotes
@@ -260,13 +302,5 @@ pre {
 
 
 
-a.tosu {
-color: #b00000;
-background: #f5f5f5;
-text-decoration: none;
- padding: 2px; 
- font-weight: 600; 
-font-family: 'Capita', Georgia, serif;
-}
 
 

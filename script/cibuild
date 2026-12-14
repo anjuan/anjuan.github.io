@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
+# Builds the site and checks links inside it, the same way the "Check links"
+# GitHub Action does. Needs html-proofer: gem install html-proofer
 set -e # halt script on error
 
-bundle exec jekyll build
-bundle exec htmlproofer ./_site
+JEKYLL_ENV=production bundle exec jekyll build
+htmlproofer ./_site --disable-external --allow-missing-href --ignore-empty-alt --no-enforce-https --swap-urls '^https\://anjuansimmons\.com:'

@@ -9,7 +9,9 @@ This site is a detached fork of [Steven V. Miller's site](http://svmiller.com/) 
 
 ## Adding a blog post
 
-The blog list at `/blog/` shows 10 posts per page, with each post's header image to its left. Each post needs an `image:` front matter line and a small copy of the image in `images/thumbs/` so the list loads quickly. `script/post_images.py` makes both: it copies the URL from the post's first `{% include image.html url="..." %}` into `image:` and creates the thumbnail.
+The blog list at `/blog/` shows 10 posts per page, with each post's header image to its left. Each post needs an `image:` front matter line and a small copy of the image in `images/thumbs/` so the list loads quickly. `script/post_images.py` makes both: it copies the URL from the post's first `{% include image.html url="..." %}` into `image:` and creates the thumbnail. It also makes web-sized WebP copies of every picture used with `image.html` (in `images/web/`), a 1200-pixel sharing preview for each post (in `images/social/`), and records each picture's size in `_data/images.yml`, so pages load small pictures and don't jump around while they load.
+
+When you add a picture with `image.html`, give it `alt="..."` text that describes it for people who can't see it.
 
 You don't need to run it yourself. The **Post images** GitHub Action (`.github/workflows/post-images.yml`) runs it whenever a post or image is pushed to `master`, commits anything it adds, and asks GitHub Pages to rebuild. Expect a commit from `github-actions[bot]` a minute or so after you add a post, so pull before editing locally. If the post and its image are uploaded separately, it catches up when the second one lands.
 

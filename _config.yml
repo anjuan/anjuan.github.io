@@ -18,9 +18,10 @@ title: Anjuan Simmons
 jobtitle: "Technology Translator"
 email: 
 description: > # this means to ignore newlines until "baseurl:"
-  I'm a Technology Translator. Welcome to my site.
+  Anjuan Simmons is an engineering leader, speaker, and writer who helps
+  people understand technology and lead the teams that build it.
 baseurl: "" # the subpath of your site, e.g. /blog/
-url: "https://AnjuanSimmons.com" # the base hostname & protocol for your site
+url: "https://anjuansimmons.com" # the base hostname & protocol for your site
 twitter_username: anjuan
 bluesky_handle: anjuansimmons.com
 github_username:  anjuan
@@ -38,7 +39,7 @@ giscus:
     strict: "1"
     reactions_enabled: "1"
     input_position: "bottom"
-    theme: "light"            # the site has no dark mode
+    theme: "preferred_color_scheme" # follows the reader's light or dark setting
     lang: "en"
 
 # Build settings
@@ -55,26 +56,27 @@ paginate_path: "/blog/page:num/"
 # Image shown in the blog list for posts without an `image:` front matter line.
 default_post_image: "/images/Anjuan-May-2020-FINAL.jpg"
 
-# Google Analytics
-google_analytics: UA-112266652-1
-
-# SEO stuff
-google_author: "https://plus.google.com/u/0/+AnjuanSimmons"
+# Search and sharing previews (_includes/seo.html)
+# Shown as the author on every post and in the search engine data.
+author:
+  name: Anjuan Simmons
+  url: "https://anjuansimmons.com/about/"
 
 plugins:
   - jekyll-sitemap
   - jekyll-paginate
-  - html-proofer
+  - jekyll-redirect-from
 
 
-# Exclude from processing.
-# The following items will not be processed, by default. Create a custom list
-# to override the default setting.
-# exclude:
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
+# Files that stay in the repository but are not published on the site.
+# Setting this list replaces Jekyll's default list, so the defaults are
+# repeated here.
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - README.md
+  - LICENSE
+  - script
+  - misc/DRAFT_REVIEW_SUMMARY.md

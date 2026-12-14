@@ -142,12 +142,6 @@ z-index:999;
 
 
 
-.site-nav h1 {
-	position: absolute;
-	left: -999em;
-}
-
-
 .site-nav {
     float: right;
     line-height: 40px;
@@ -183,10 +177,14 @@ z-index:999;
         .menu-icon {
             display: block;
             float: right;
-            width: 36px;
-            height: 26px;
+            width: 44px;
+            height: 36px;
             line-height: 0;
-            padding-top: 10px;
+            padding: 0;
+            margin: 0;
+            border: 0;
+            background: transparent;
+            cursor: pointer;
             text-align: center;
 
             > svg {
@@ -204,7 +202,8 @@ z-index:999;
             display: none;
         }
 
-        &:hover .trigger {
+        // The menu button (see _layouts/default.html) adds is-open.
+        &.is-open .trigger {
             display: block;
             padding-bottom: 5px;
         }

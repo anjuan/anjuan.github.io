@@ -61,9 +61,12 @@ $rich-black:          #003333;
 
 
 
-$grey-color:       #828282;
-$grey-color-light: lighten($grey-color, 40%);
-$grey-color-dark:  darken($grey-color, 25%);
+// Grey text must keep at least 4.5:1 contrast with the background (WCAG
+// 1.4.3). #666 on #fdfdfd is 5.6:1; the old #828282 was 3.8:1. The light and
+// dark greys keep the shades they had when they were worked out from #828282.
+$grey-color:       #666666;
+$grey-color-light: #e8e8e8;
+$grey-color-dark:  #424242;
 
 
 // Width of the content area
@@ -103,5 +106,7 @@ $on-laptop:        950px;
         "booking",
         "home",
         "about",
-        "contact"
+        "contact",
+        "post-extras",
+        "dark-mode"
 ;

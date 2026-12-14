@@ -2,6 +2,8 @@
 layout: page
 title: Book Me
 permalink: /booking/
+redirect_from:
+  - /book-me/
 ---
 
 <div class="booking-intro" markdown="1">
@@ -17,6 +19,7 @@ I’m an experienced and passionate speaker who would love to speak or run a wor
 <nav class="talk-toc booking-toc" aria-label="On this page">
   <span class="talk-toc-label">On this page:</span>
   <ul>
+    <li><a href="#speaker-kit">Speaker kit</a></li>
     <li><a href="#my-first-duty">My first duty</a></li>
     <li><a href="#what-i-offer">What I offer</a></li>
     <li><a href="#scheduling-me">Scheduling</a></li>
@@ -24,6 +27,56 @@ I’m an experienced and passionate speaker who would love to speak or run a wor
     <li><a href="#things-that-help-me">Things that help me</a></li>
   </ul>
 </nav>
+
+<section class="talk-section booking-section speaker-kit" aria-labelledby="speaker-kit">
+  <h2 id="speaker-kit">Speaker kit</h2>
+  <p>Everything you need for your event page and program. Feel free to copy any of it.</p>
+
+  <div class="speaker-kit-grid">
+    <div class="speaker-kit-bios">
+      <h3>Short bio</h3>
+      <p>Anjuan Simmons is an engineering leader, speaker, and writer with more than 20 years in the technology industry. Anjuan helps teams build software and helps everyone around them understand it.</p>
+
+      <h3>Longer bio</h3>
+      <p>Anjuan Simmons is an engineering leader, speaker, writer, and self-described Technology Translator: someone who helps teams build software and helps everyone around them understand what is being built and why it matters. Anjuan has more than 20 years of experience in the technology industry and has led engineering teams at companies including GitHub and Help Scout. Anjuan speaks at conferences around the world, including LeadDev, NDC, Craft Conference, and RailsConf, on engineering leadership, AI, burnout, and inclusion. Anjuan holds a bachelor's degree in electrical engineering from The University of Texas at Austin and an MBA from Texas A&amp;M University.</p>
+    </div>
+
+    <figure class="speaker-kit-photo">
+      <img src="{{ '/images/thumbs/Anjuan-May-2020-FINAL.jpg' | relative_url }}" alt="Headshot of Anjuan Simmons" width="640" height="674" loading="lazy" decoding="async">
+      <figcaption><a href="{{ '/images/Anjuan-May-2020-FINAL.jpg' | relative_url }}" download>Download my headshot</a> (JPEG, 2098 by 2208 pixels)</figcaption>
+    </figure>
+  </div>
+
+  <h3>Talk topics</h3>
+  <ul class="speaker-kit-topics">
+    {% for group in site.data.talks %}
+    <li><strong>{{ group.section }}:</strong> {% for talk in group.talks %}<a href="{{ talk.url | relative_url }}">{{ talk.title }}</a>{% unless forloop.last %}; {% endunless %}{% endfor %}</li>
+    {% endfor %}
+  </ul>
+
+  <h3>Recordings</h3>
+  <ul class="speaker-kit-recordings">
+    {% for group in site.data.talks %}{% for talk in group.talks %}{% if talk.youtube %}
+    <li><a href="https://www.youtube.com/watch?v={{ talk.youtube }}">{{ talk.title }}</a>{% if talk.recording %}, {{ talk.recording }}{% endif %}</li>
+    {% endif %}{% endfor %}{% endfor %}
+  </ul>
+
+  <h3>What attendees say</h3>
+  <ul class="talk-quotes speaker-kit-quotes">
+    <li class="talk-quote">
+      <blockquote><p>Speaker with a fantastic ability to tackle tough and sensitive subjects with honesty, grace and respect.</p></blockquote>
+      <p class="talk-quote-by">Craft Conference attendee, on <a href="{{ '/talks/lending-privilege/' | relative_url }}">Lending Privilege</a></p>
+    </li>
+    <li class="talk-quote">
+      <blockquote><p>Anjuan Simmons' talk on Lending Privilege was a real highlight, and started a lot of discussions in our sysdev-team which I think will really help us make our workplace more inclusive.</p></blockquote>
+      <p class="talk-quote-by">Craft Conference attendee</p>
+    </li>
+    <li class="talk-quote">
+      <blockquote><p>Leadership lessons from the Agile Manifesto talk by @anjuan was full of wise and useful tips!</p></blockquote>
+      <p class="talk-quote-by">Tamara Forza, LeadDev London, on <a href="{{ '/talks/leadership-lessons-from-the-agile-manifesto/' | relative_url }}">Leadership Lessons from the Agile Manifesto</a></p>
+    </li>
+  </ul>
+</section>
 
 <section class="talk-section booking-section" markdown="1">
 

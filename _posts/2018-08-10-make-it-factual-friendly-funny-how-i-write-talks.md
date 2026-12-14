@@ -19,7 +19,7 @@ It's hard to create an engaging talk that will captivate audiences and help them
 
 While I think most people think of this maxim too serially, it's a good guideline for thinking about code. I have a similar maxim for building conference talks: "Make it factual, make it friendly, make it funny".
 
-# Make It Factual
+## Make It Factual
 
 "Make it factual" means that the talk has to be based on facts. I have to make sure that I'm creating a talk with sufficient supporting material instead of anecdotes or Wikipedia research.
 
@@ -29,7 +29,7 @@ Trade associations are also great sources for research. Most events are in indus
 
 Audiences love learning things that they didn't know before (especially if they feel that it's something they **should** know), and sprinkling interesting facts throughout my talks is a great way to keep them engaged. One way to share interesting facts is to include current events (in their industry or in popular culture), and link them to the topic of your talk.
 
-# Make it Friendly
+## Make it Friendly
 
 After I make it factual, I "make it friendly" which means that the talk should be constructed for easy consumption. Most conference attendees have full-time jobs, and I don't want my talk to feel like a part-time job.
 
@@ -43,7 +43,7 @@ Another aspect of making the talk friendly is understanding the pain points of t
 
 I also use stories from my life to connect with audiences, especially when I've made mistakes and learned from them. People are attracted to vulnerability because we all have weaknesses but few people discuss their failures. By being willing to own up to my faults, I'm better able to offer authentic advice.
 
-# Make it Funny
+## Make it Funny
 
 For me, one of the hardest things to add to a talk is humor. However, audiences will usually fall in love with you if you can make them laugh. The whole talk doesn't have to be a comedy set, but you should sprinkle enough humor through the talk to keep the audience engaged. Laughter is a great way to facilitate learning.
 
@@ -51,7 +51,7 @@ I often find humor in the facts of the talk or in the situations from my life th
 
 I've learned that jokes may work with some audiences but fail with other audiences. This is ok! Just because a joke falls flat doesn't mean that you should remove it from your talk, especially if people have previously responded well to it.  I have a joke in my [Leadership Lessons from the Agile Manifesto](/talks/leadership-lessons-from-the-agile-manifesto/) talk that has resulted in rapturous laughter in front of several groups. However, that joke has occasionally been met with crickets at other events. Nevertheless, I'm definitely keeping it in because I know that it works way more often than it doesn't.
 
-# Summary
+## Summary
 
 I try to not be too serial with "make it factual, make it friendly, make it funny". When I'm researching a talk, if I think of a funny line or find a great image, I'll put it into the presentation.
 

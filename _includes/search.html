@@ -1,0 +1,15 @@
+{% comment %}
+  Search box for blog posts (blog/index.html and 404.html). js/search.js
+  looks words up in /search_data.json with lunr.js, all in the browser.
+{% endcomment %}
+<form class="site-search" id="site_search" role="search" action="{{ '/blog/' | relative_url }}">
+  <label class="site-search-label" for="search_box">Search the blog</label>
+  <div class="site-search-row">
+    <input type="search" id="search_box" name="q" autocomplete="off" placeholder="For example: burnout, remote work, Agile">
+    <button type="submit" class="talk-button talk-button--primary">Search</button>
+  </div>
+</form>
+<div id="search_status" class="site-search-status" role="status" aria-live="polite"></div>
+<ol id="search_results" class="site-search-results"></ol>
+<script src="{{ '/js/lunr.min.js' | relative_url }}" defer></script>
+<script src="{{ '/js/search.js' | relative_url }}" defer></script>

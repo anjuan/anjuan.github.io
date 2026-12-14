@@ -15,11 +15,11 @@ image: "/images/samuele-giglio-wL4knvbQphI-unsplash.jpg"
 
 I've played [Werewolf](https://en.wikipedia.org/wiki/Mafia_(party_game)) (and the variant called Mafia) for years, and it's a fun social game. However, it can be difficult to get enough people together to play in the same physical location. This post describes how to play Werewolf using a popular online meeting application called [Zoom](https://zoom.us/).
 
-# A Word of Caution
+## A Word of Caution
 
 Werewolf is a game that requires deception and simulated killing. The deception is similar to other games like [chess](https://en.wikipedia.org/wiki/Chess) or [Monopoly](https://en.wikipedia.org/wiki/Monopoly_(game)) where you often have to hide your true intentions in order to win the game. The killing is similar to [dodgeball](https://en.wikipedia.org/wiki/Dodgeball) where you're figuratively removed from the game (albeit in an often graphically gruesome way). The elements of lying and dramatized murder can be uncomfortable to some players. Some Narrators may want to soften the violent aspects of the game and use terms like "exile" instead of "kill".
 
-# Prerequisites
+## Prerequisites
 
 {% include image.html url="/images/jr-korpa-KZTpv43fve8-unsplash.jpg" alt="Hazy Moon" caption="Photo by JR Korpa on Unsplash" %}
 
@@ -31,7 +31,7 @@ This post also assumes that everyone has access to a computer with a webcam and 
 
 This guide assumes that all players are not in the same physical location. If you are in the same place as another player, at least go to a separate room.
 
-# Before the First Round
+## Before the First Round
 
 {% include image.html url="/images/tim-umphreys-npgIpv-1yZQ-unsplash.jpg" alt="Crescent Moon" caption="Photo by Tim Umphreys on Unsplash" %}
 
@@ -39,31 +39,31 @@ Werewolf is played in a round consisting of two phases: Day and Night. The Day p
 
 Before the first round starts, the people playing Werewolf need to complete a few actions.
 
-## Login to Zoom
+### Login to Zoom
 
 The person who owns the Zoom account should send the meeting URL to everyone who wants to play Werewolf. This will put everyone in the same virtual meeting room. 
 
-## Cameras On
+### Cameras On
 
 Everyone playing Werewolf should start with their cameras turned off and microphones muted. This will reduce the risk of a reaction when the Narrator assigns each player their role.
 
-## Make the Narrator the Host
+### Make the Narrator the Host
 
 If the Narrator is not the host, then the person who owns the Zoom account should make the Narrator the host. The Narrator is the referee of Werewolf and makes sure the game is played according to the simple rules and mechanics that govern the game. Making sure the Narrator is the host in Zoom allows that person to have enough control to keep the game fair.
 
-## Players Raise Their Hand
+### Players Raise Their Hand
 
 Zoom has a feature called "Raise Hand" that is usually used to let the host know that a participant has a question. For Werewolf, this feature will be used to determine the people who are still in the game. At this point, everyone (except the Narrator) should select "Raise Hand". The way to do this varies based on the client you're using to access Zoom, but it's usually in the Participants List. This puts an icon of a hand next to their name in Zoom's Participants List window. If people have joined the Zoom room just to watch the game, then the lack of a hand icon distinguishes them from the actual players.
 
-## Narrator Assigns Roles
+### Narrator Assigns Roles
 
 The Narrator should use the chat feature in Zoom to send a private message to everyone playing Werewolf that tells them their role. It's important that no player share or signify in any way the role assigned to them. There are four roles in the basic version of Werewolf:
 
-### Townsperson
+#### Townsperson
 
 You're a regular member of the town. Perhaps you're a baker, merchant, or soldier. Your job is to save the town by eliminating the Werewolves that have infiltrated your town and started feeding on your neighbors. Also, try to avoid getting killed yourself.
 
-### Werewolf
+#### Werewolf
 
 During the day you seem to be a regular Townsperson. However, you've been kissed by the Night and transform into a Werewolf when the sun sets. Your new nature compels you to kill and eat a Townsperson every night. When the Narrator sends a private message assigning this role to you, you'll also be told the other players who are also Werewolves. How many Werewolves should you have? It depends on the number of players:
 
@@ -73,23 +73,23 @@ During the day you seem to be a regular Townsperson. However, you've been kissed
 * 15-17 Players: 4 Werewolves
 * 18-20 Players: 5 Werewolves
 
-Once you get over 20 players, I recommend splitting into different groups or adding additional roles described in [Ultimate Werewolf Deluxe Edition](https://amzn.to/2z3yIUQ) (*affiliate link*). Also, if you have more than 3 Werewolves, it will get tedious using Zoom's built-in chat feature because that only allows 1:1 communication. It would be best to move the Werewolves into a separate messaging tool like [Slack](slack.com).
+Once you get over 20 players, I recommend splitting into different groups or adding additional roles described in [Ultimate Werewolf Deluxe Edition](https://amzn.to/2z3yIUQ) (*affiliate link*). Also, if you have more than 3 Werewolves, it will get tedious using Zoom's built-in chat feature because that only allows 1:1 communication. It would be best to move the Werewolves into a separate messaging tool like [Slack](https://slack.com/).
 
-### Seer
+#### Seer
 
 You're a Townsperson with the unique ability to peer into a person's soul and see their true nature. During the night, you'll get a chance to see if another Townsperson is a Werewolf. However, use this information wisely because it can lead to you being targeted by the Werewolves the next night if they deduce your identity. There is one Seer per group.
 
-### Healer
+#### Healer
 
 You're a Townsperson with the unique ability to save lives. During the night, you'll get a chance to protect another Townsperson from death if they are attacked by the Werewolves. You can choose to protect yourself. There is one Healer per group.
 
 *Note: Depending on the number of people playing, the Narrator may elect to assign the roles of Werewolf, Seer, and Healer, and tell everyone else, "Unless I've told you otherwise, you're a Townsperson".*
 
-# The First Round
+## The First Round
 
 {% include image.html url="/images/jp-valery-dGMWw5k2vW4-unsplash.jpg" alt="Wolf in Woods" caption="Photo by Jp Valery on Unsplash" %}
 
-## Day
+### Day
 
 The first round starts with the Day phase. Everyone has their camera on in Zoom and the people playing Werewolf have the icon of a hand next to their name in the Participants list.
 
@@ -104,7 +104,7 @@ The Narrator should make sure everyone understands how to do the following actio
 
 Once everyone has confirmed that they know how to perform these actions in Zoom, the first Day phase is over.
 
-## Night
+### Night
 
 **Only the Narrator can speak at night. All other communication is done using the private messaging feature in Zoom. The Narrator may choose to instantly kill and remove from the game players who repeatedly violate this rule.**
 
@@ -120,21 +120,21 @@ The Narrator then prompts the Healer by saying, "Healer, who do you want to save
 
 Once all actions have been announced to the Narrator, the first Night phase is over.
 
-# Subsequent Rounds
+## Subsequent Rounds
 
 {% include image.html url="/images/wolf-3022813_1920.jpg" alt="Wolf Moon" caption="Image by Mohamed Hassan from Pixabay" %}
 
 The Narrator says, "Townspeople, wake up" and all players left in the game turn their cameras back on and unmute their mics. After confirming that all living players have their cameras on, the Narrator begins resolving the actions completed during the night.
 
-## An Unprotected Townsperson is Killed by the Werewolves
+### An Unprotected Townsperson is Killed by the Werewolves
 
 If the person selected by the Werewolves was not saved by the Healer, then the Narrator announces the death of that player. The Narrator can be dramatic by saying something like, "Everyone wakes up to see a trail of blood leading to the forest. There you find Peter's mangled remains by the Great Oak. Curiously, there are deep claw marks in the bark of the surrounding trees. It looks like Peter put up a fight." Once someone is dead, they lower their hand to indicate in the Participants List that they are no longer in the game. Dead players can keep their cameras on during future Night phases. **It's important that dead players say nothing once removed from the game. They shouldn't announce their role, thoughts about who the Werewolves are, or share any information. The Narrator may mute them or remove them from the Zoom room if necessary.**
 
-## A Protected Townsperson Was Attacked by the Werewolves
+### A Protected Townsperson Was Attacked by the Werewolves
 
 If the person selected by the Werewolves was saved by the Healer, then the Narrator announces that someone was attacked last night, but they survived. No other information is provided to the players.
 
-## Discussion by the Townspeople
+### Discussion by the Townspeople
 
 After resolving the Night actions, the Townspeople have to decide what to do. This is a free discussion period, but the Narrator may put a time limit on how long the players have to talk.
 
@@ -150,7 +150,7 @@ Whether or not there's an execution, the Day phase is followed by another Night 
 
 {% include image.html url="/images/Quarter-Game.png" alt="Zoom Quarter-Game" caption="This is the Zoom interface at a later night phase. Peter and Steve have been killed off by the Werewolves so their hands are lowered in the Participants List." %}
 
-# The End Game
+## The End Game
 
 {% include image.html url="/images/gray-castle-under-cloudy-sky-831082.jpg" alt="Gray Castle Under Cloudy Sky" caption="Photo by Rudolf Kirchner from Pexels" %}
 
@@ -160,7 +160,7 @@ The Narrator may allow the players to reveal their roles once the game is over.
 
 {% include image.html url="/images/End-Game.png" alt="Zoom End-Game" caption="This is the Zoom interface at the end of the game. The Townspeople managed to kill off Magnus, but the Werewolves have decimated most of the Townspeople. So, with only one Werewolf and another Townsperson left in the game, the Werewolves win." %}
 
-# Summary
+## Summary
 
 Werewolf is a fun game that you don't have to wait until you get people in one physical location to enjoy. By using Zoom, you can play the game remotely and still have fun!
 

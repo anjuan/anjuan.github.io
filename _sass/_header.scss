@@ -216,3 +216,52 @@ z-index:999;
 }
 
 
+
+/* Light and dark switch (js/theme.js). Shows a moon in light mode and a
+   sun in dark mode. */
+.theme-toggle {
+    float: right;
+    width: 36px;
+    height: 36px;
+    margin: 6px 0 0 16px;
+    padding: 0;
+    border: 1px solid rgba(255, 255, 255, .45);
+    border-radius: 50%;
+    background: transparent;
+    color: #ffffff;
+    cursor: pointer;
+    line-height: 0;
+
+    &:hover {
+        background: rgba(255, 255, 255, .12);
+    }
+
+    &:focus-visible {
+        outline-color: #ffffff;
+    }
+
+    svg {
+        display: inline-block;
+        vertical-align: middle;
+    }
+
+    .theme-toggle-sun {
+        display: none;
+    }
+
+    &[aria-pressed="true"] {
+        .theme-toggle-moon { display: none; }
+        .theme-toggle-sun { display: inline-block; }
+    }
+
+    // On phones the menu button sits at the top right, so the switch sits
+    // just to its left.
+    @include media-query($on-palm) {
+        position: absolute;
+        top: 9px;
+        right: 86px;
+        margin: 0;
+        width: 38px;
+        height: 38px;
+    }
+}

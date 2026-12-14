@@ -1,9 +1,11 @@
 /**
  * Dark mode
  *
- * Follows the reader's system setting (prefers-color-scheme). Nothing to
- * toggle. The maroon header and the purple accents stay, lightened where
- * they sit on a dark background so text keeps enough contrast.
+ * Follows the reader's system setting (prefers-color-scheme), but only on
+ * computers with a mouse or trackpad. Phones and tablets always get the
+ * light design. Nothing to toggle. The maroon header and the purple
+ * accents stay, lightened where they sit on a dark background so text
+ * keeps enough contrast.
  */
 $dark-bg:          #15141a;
 $dark-surface:     #1f1d26;
@@ -15,7 +17,14 @@ $dark-link:        #6cb6ff;
 $dark-purple:      #c3a8ea;
 $dark-purple-tint: #2e2640;
 
-@media (prefers-color-scheme: dark) {
+// (hover: hover) and (pointer: fine) means the main input is a mouse or
+// trackpad, so this leaves out phones and tablets in either orientation.
+@media (prefers-color-scheme: dark) and (hover: hover) and (pointer: fine) {
+
+  // Dark scroll bars and form controls only where the dark design is used
+  html {
+    color-scheme: dark;
+  }
 
   html body {
     color: $dark-text;

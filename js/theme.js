@@ -1,15 +1,14 @@
 // Light and dark switch in the header (see _includes/header.html).
 // The choice is saved in localStorage as "theme" and applied before the
 // page paints by the small script in _includes/head.html. With no choice
-// saved, the CSS decides (see _sass/_dark-mode.scss).
+// saved, the site is light (see _sass/_dark-mode.scss).
 (function () {
   var button = document.querySelector('.theme-toggle');
   if (!button) return;
   var root = document.documentElement;
-  var systemDark = window.matchMedia('(prefers-color-scheme: dark) and (hover: hover) and (pointer: fine)');
 
   function current() {
-    return root.getAttribute('data-theme') || (systemDark.matches ? 'dark' : 'light');
+    return root.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
   }
 
   function label() {
@@ -25,6 +24,5 @@
     label();
   });
 
-  if (systemDark.addEventListener) systemDark.addEventListener('change', label);
   label();
 })();

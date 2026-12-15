@@ -55,7 +55,7 @@ Here's what I think that history says to the people building software right now.
 
 **Build the chain brake before the injury report.** Swedish forestry got a lot faster and a lot more dangerous at the same time, and the safety features showed up years later. Faster code generation brings its own injuries: more code to review than anyone can read, security holes that look like working features, and people burning out trying to keep up. Don't wait for until the pain forces you to add review limits, tests, and guardrails.
 
-**Be honest about who gets the gains.** In the late 1950s, as chainsaws raised output, some employers lowered piecework rates, and some workers went back to hand saws.[^5] If your people believe that every productivity gain from AI turns into a higher quota and a smaller team, don't be surprised when adoption quietly stalls. Share the gains, or people will find a reason to keep using the new tool.
+**Be honest about who gets the gains.** In the late 1950s, as chainsaws raised output, some employers lowered piecework rates, and some workers went back to hand saws.[^5] If your people believe that every productivity gain from AI turns into a higher quota and a smaller team, don't be surprised when adoption quietly stalls. Share the gains, or people will find a reason to stop using the new tool.
 
 **Retrain for the jobs that are growing.** The U.S. logging workforce lost laborers and gained operators and craftsmen.[^7] Your team will go through a similar shift. Put real time and budget into turning people who type code into people who direct, review, and maintain systems.
 

@@ -7,7 +7,7 @@ permalink: /blog/give-software-developers-ai-chainsaws/
 categories:
   - Tech
   - Leadership
-excerpt: "The chainsaw doubled loggers' output, shrank their ranks, and was itself replaced, and its history holds lessons for engineers, leaders, and companies facing AI."
+excerpt: "The introduction of chainsaws doubled the output of lumberjacks, shrank their ranks, and forever changed the lumber industry providing lessons for developers, leaders, and companies facing AI disruption."
 comments: true
 image: "/images/ai-chainsaws.png"
 ---

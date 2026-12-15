@@ -67,6 +67,7 @@ $dark-purple-tint: #2e2640;
     .talk-tile-meta,
     .talk-tile-note,
     .footnotes ol,
+    .talk-toc-label,
     blockquote {
       color: $dark-muted;
     }
@@ -77,6 +78,7 @@ $dark-purple-tint: #2e2640;
     .home-section-head,
     .talk-hero,
     .booking-intro,
+    .booking-toc,
     .contact-intro {
       border-color: $dark-border;
     }
@@ -169,9 +171,7 @@ $dark-purple-tint: #2e2640;
     .talk-facts li,
     .talk-outline > li:before,
     .workshop-cta,
-    .contact-tip,
-    .talk-toc,
-    .post-toc {
+    .contact-tip {
       background: $dark-purple-tint;
       color: $dark-text;
     }

@@ -41,6 +41,11 @@
   height: 1152
   srcset: "/images/web/ai-amplifies-whatever-road-youre-on-800.webp 800w, /images/web/ai-amplifies-whatever-road-youre-on-1600.webp 1600w"
   social: "/images/social/ai-amplifies-whatever-road-youre-on.jpg"
+"/images/ai-chainsaws.png":
+  width: 2048
+  height: 1152
+  srcset: "/images/web/ai-chainsaws-800.webp 800w, /images/web/ai-chainsaws-1600.webp 1600w"
+  social: "/images/social/ai-chainsaws.jpg"
 "/images/amplifi-the-dark-fiber-saga-amplifi-hd-in-the-patch-box.jpg":
   width: 4032
   height: 3024

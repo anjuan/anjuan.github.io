@@ -1,12 +1,10 @@
 /**
  * Dark mode
  *
- * Two ways in:
- * - The light and dark switch in the header (js/theme.js) sets
- *   data-theme="light" or "dark" on <html> and remembers the choice. A
- *   choice always wins.
- * - With no choice made, computers with a mouse or trackpad follow the
- *   system setting (prefers-color-scheme). Phones and tablets start light.
+ * The site starts in the light design on every device. The light and dark
+ * switch in the header (js/theme.js) sets data-theme="light" or "dark" on
+ * <html> and remembers the choice, and these styles apply only when it is
+ * "dark".
  *
  * The maroon header and the purple accents stay, lightened where they sit
  * on a dark background so text keeps enough contrast.
@@ -256,37 +254,42 @@ $dark-purple-tint: #2e2640;
       }
     }
 
+    // Phone menu list and the drop-down lists under menu items
     .site-nav ul.menu,
-    .site-nav ul.menu a,
-    .site-nav .sub-menu {
+    .site-nav ul.menu a {
+      @include media-query($on-palm) {
+        background: $dark-surface;
+        color: $dark-text;
+      }
+    }
+
+    .site-nav .sub-menu,
+    .site-nav .sub-menu a {
       background: $dark-surface;
       color: $dark-text;
     }
   }
 
-  // The header keeps its maroon, so its links stay white
+  // The header keeps its maroon, and so does the menu bar on wider
+  // screens, so the menu links stay white like the site title
   body .site-header,
   body .site-header a,
   body .site-header a:visited {
     color: #fff;
   }
 
-  body .site-header .site-nav ul.menu a,
+  body .site-header .site-nav ul.menu a {
+    @include media-query($on-palm) {
+      color: $dark-text;
+    }
+  }
+
   body .site-header .site-nav .sub-menu a {
     color: $dark-text;
   }
 }
 
-// No choice made: follow the system, but only where the main input is a
-// mouse or trackpad ((hover: hover) and (pointer: fine)), which leaves out
-// phones and tablets in either orientation.
-@media (prefers-color-scheme: dark) and (hover: hover) and (pointer: fine) {
-  html:not([data-theme="light"]) {
-    @include dark-theme;
-  }
-}
-
-// The reader picked dark with the switch.
+// The site starts light everywhere. Dark comes only from the switch.
 html[data-theme="dark"] {
   @include dark-theme;
 }

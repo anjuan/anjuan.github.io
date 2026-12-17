@@ -31,7 +31,7 @@ I keep a work log, and reading it back is a little like reading a map of where m
 
 Not too long afterwards, managers in my organization were told that ratings would be budget-constrained and spread across a curve. "Differentiation" became the word of the fiscal year. That was the GPS saying "re-routing." So, I changed how I wrote my self-review. Instead of listing everything I had done in the last six months, I went back through the full twelve months, since ratings covered the whole fiscal year, and organized it around what set the work apart.
 
-About nine months later, I had rewritten my work log itself. I put the latest updates at the top, and I added a few reminders to myself above everything else: tie impact to the quarterly objectives, show impact outside my own team and across Engineering, and represent the impact my team delivered under my leaership, which my manager had recommended. My log used to be a diary. It became a map of what the company said it valued.
+About nine months later, I had rewritten my work log itself. I put the latest updates at the top, and I added a few reminders to myself above everything else: tie impact to the quarterly objectives, show impact outside my own team and across Engineering, and represent the impact my team delivered under my leadership, which my manager had recommended. My log used to be a diary. It became a map of what the company said it valued.
 
 ## Where to look
 

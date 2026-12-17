@@ -682,6 +682,11 @@
   width: 6016
   height: 4016
   social: "/images/social/stage-routines-for-public-speakers-header.jpg"
+"/images/stop-doing-what-your-company-no-longer-values.png":
+  width: 2048
+  height: 1152
+  srcset: "/images/web/stop-doing-what-your-company-no-longer-values-800.webp 800w, /images/web/stop-doing-what-your-company-no-longer-values-1600.webp 1600w"
+  social: "/images/social/stop-doing-what-your-company-no-longer-values.jpg"
 "/images/tech-debt-portfolio.png":
   width: 5760
   height: 3200

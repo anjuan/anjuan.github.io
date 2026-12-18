@@ -1,5 +1,5 @@
 ---
-title: 'Nobody Lives in a Floor Plan'
+title: 'Nobody Lives in a Floor Plan: Show Users Working Software Early'
 author: anjuan
 layout: post
 date: "2026-10-19"

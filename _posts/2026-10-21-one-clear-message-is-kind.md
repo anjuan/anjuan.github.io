@@ -1,5 +1,5 @@
 ---
-title: 'One Clear Message Is Kind'
+title: 'One Clear Message Is Kind: How Mixed Feedback Hurts Struggling Employees'
 author: anjuan
 layout: post
 date: "2026-10-21"

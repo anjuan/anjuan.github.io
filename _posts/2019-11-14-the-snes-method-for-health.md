@@ -1,5 +1,5 @@
 ---
-title: 'The SNES Method for Health'
+title: 'The SNES Method for Health: Sleep, Nutrition, Exercise, and Stress'
 author: anjuan
 layout: post
 date: "2019-11-14"

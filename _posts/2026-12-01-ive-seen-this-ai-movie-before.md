@@ -1,5 +1,5 @@
 ---
-title: "I've Seen This AI Movie Before"
+title: "I've Seen This AI Movie Before: Lessons from Past Tech Hype Cycles"
 author: anjuan
 layout: post
 date: "2026-12-01"

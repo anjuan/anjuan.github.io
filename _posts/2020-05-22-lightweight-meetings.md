@@ -1,5 +1,5 @@
 ---
-title: 'Lightweight Meetings'
+title: 'Lightweight Meetings: How to Run Shorter, More Effective Meetings'
 author: anjuan
 layout: post
 date: "2020-05-22"

@@ -1,5 +1,5 @@
 ---
-title: 'I Bought a Very Expensive Hedge'
+title: 'I Bought a Very Expensive Hedge: Running Local AI on a Mac Studio'
 author: anjuan
 layout: post
 date: "2026-10-16"

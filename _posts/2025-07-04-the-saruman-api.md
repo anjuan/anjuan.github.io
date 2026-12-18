@@ -1,5 +1,5 @@
 ---
-title: 'The Saruman API: When Charismatic Interfaces Hide Malicious Implementation'
+title: 'The Saruman API: When Charismatic Leaders Hide Their Real Intentions'
 author: anjuan
 layout: post
 date: "2025-07-04"

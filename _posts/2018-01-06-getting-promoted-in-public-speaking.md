@@ -1,5 +1,5 @@
 ---
-title: 'Getting Promoted in Public Speaking'
+title: 'Getting Promoted in Public Speaking: From Panelist to Conference Chair'
 author: anjuan
 layout: post
 date: "2018-01-06"

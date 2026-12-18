@@ -1,5 +1,5 @@
 ---
-title: 'AmpliFi HD: The Dark Fiber Saga'
+title: 'AmpliFi HD Mesh WiFi with AT&T Fiber: The Dark Fiber Saga'
 author: anjuan
 layout: post
 date: "2018-01-17"

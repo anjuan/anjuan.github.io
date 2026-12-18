@@ -1,5 +1,5 @@
 ---
-title: 'Every Rescue Is a Bug Report'
+title: 'Every Rescue Is a Bug Report: Rewarding Prevention over Heroics'
 author: anjuan
 layout: post
 date: "2026-11-24"

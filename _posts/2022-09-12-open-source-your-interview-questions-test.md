@@ -1,5 +1,5 @@
 ---
-title: 'Open Source Your Interview Questions Test'
+title: 'Open Source Your Interview Questions'
 author: anjuan
 layout: post
 date: "2022-09-12"

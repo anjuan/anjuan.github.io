@@ -1,5 +1,5 @@
 ---
-title: 'When the Lead Picks Up a Wrench'
+title: 'When the Lead Picks Up a Wrench: Why Technical Leads Should Delegate'
 author: anjuan
 layout: post
 date: "2026-10-26"

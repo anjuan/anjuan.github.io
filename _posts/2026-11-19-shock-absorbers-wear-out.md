@@ -1,5 +1,5 @@
 ---
-title: 'Shock Absorbers Wear Out'
+title: 'Shock Absorbers Wear Out: Manager Burnout and What to Do about It'
 author: anjuan
 layout: post
 date: "2026-11-19"

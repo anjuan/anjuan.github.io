@@ -1,5 +1,5 @@
 ---
-title: "The Threat in the Mirror"
+title: 'The Threat in the Mirror: Protecting Yourself from Scams in the Age of AI'
 author: anjuan
 layout: post
 date: "2026-12-03"

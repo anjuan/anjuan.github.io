@@ -1,5 +1,5 @@
 ---
-title: 'Universal Truths from the FTL Universe'
+title: 'Universal Truths from the Video Game FTL: Faster Than Light'
 author: anjuan
 layout: post
 date: "2025-04-19"

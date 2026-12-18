@@ -1,5 +1,5 @@
 ---
-title: 'Making Tech Spaces Safe for Diverse Faces'
+title: 'Making Tech Events Safe for Diverse Faces'
 author: anjuan
 layout: post
 date: "2014-10-30"

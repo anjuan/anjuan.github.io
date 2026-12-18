@@ -1,5 +1,5 @@
 ---
-title: 'Audit the Trusted Path'
+title: 'Audit the Trusted Path: Supply Chain Attacks and the Access You Trust Most'
 author: anjuan
 layout: post
 date: "2026-11-09"

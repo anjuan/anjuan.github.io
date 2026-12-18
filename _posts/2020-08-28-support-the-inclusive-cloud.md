@@ -1,5 +1,5 @@
 ---
-title: 'Support the Inclusive Cloud'
+title: 'Support the Inclusive Cloud: Why Diversity Matters in Cloud Engineering'
 author: anjuan
 layout: post
 date: "2020-08-28"

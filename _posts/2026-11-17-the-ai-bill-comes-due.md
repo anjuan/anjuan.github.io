@@ -1,5 +1,5 @@
 ---
-title: 'The AI Bill Comes Due'
+title: 'The AI Bill Comes Due: How to Manage Rising AI Coding Costs'
 author: anjuan
 layout: post
 date: "2026-11-17"

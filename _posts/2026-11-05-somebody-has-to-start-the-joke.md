@@ -1,5 +1,5 @@
 ---
-title: 'Somebody Has to Start the Joke'
+title: 'Somebody Has to Start the Joke: Building Humor into Team Culture'
 author: anjuan
 layout: post
 date: "2026-11-05"

@@ -1,5 +1,5 @@
 ---
-title: 'What Companies Consider When Planning Workforce Reductions'
+title: 'What Companies Consider When Planning Layoffs'
 author: anjuan
 layout: post
 date: "2017-08-22"

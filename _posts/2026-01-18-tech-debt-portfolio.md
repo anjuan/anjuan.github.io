@@ -1,5 +1,5 @@
 ---
-title: 'The Technical Debt Portfolio - Managing Your Career Like You Manage Code'
+title: 'The Technical Debt Portfolio: Managing Your Career Like You Manage Code'
 author: anjuan
 layout: post
 date: "2026-01-18"

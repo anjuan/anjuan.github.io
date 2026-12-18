@@ -1,5 +1,5 @@
 ---
-title: 'Speaker Benefits'
+title: 'The Benefits of Speaking at Tech Events'
 author: anjuan
 layout: post
 date: "2020-10-09"

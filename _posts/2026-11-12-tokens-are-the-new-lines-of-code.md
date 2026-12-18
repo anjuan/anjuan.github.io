@@ -1,5 +1,5 @@
 ---
-title: 'Tokens Are the New Lines of Code'
+title: "Tokens Are the New Lines of Code: Don't Measure Engineers by AI Usage"
 author: anjuan
 layout: post
 date: "2026-11-12"

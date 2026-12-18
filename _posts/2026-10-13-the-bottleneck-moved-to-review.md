@@ -1,5 +1,5 @@
 ---
-title: 'The Bottleneck Moved to Review'
+title: 'The Bottleneck Moved to Review: AI Writes Code Faster Than We Can Review It'
 author: anjuan
 layout: post
 date: "2026-10-13"

@@ -1,5 +1,5 @@
 ---
-title: 'Not Everyone Wants Your Career'
+title: 'Not Everyone Wants Your Career: Mentoring People toward Their Own Path'
 author: anjuan
 layout: post
 date: "2026-10-28"

@@ -1,5 +1,5 @@
 ---
-title: 'What Is a Common Misconception People Might Have about You?'
+title: 'A Common Misconception about Me as a Black Leader in Tech'
 author: anjuan
 layout: post
 date: "2019-08-23"

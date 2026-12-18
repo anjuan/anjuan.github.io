@@ -1,5 +1,5 @@
 ---
-title: 'AI Amplifies Whatever Road You''re On'
+title: "AI Amplifies Whatever Road You're On: Fix Your Platform Before Scaling AI"
 author: anjuan
 layout: post
 date: "2026-11-02"

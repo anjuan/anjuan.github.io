@@ -1,5 +1,5 @@
 ---
-title: 'The Benefit of the Doubt'
+title: 'The Benefit of the Doubt: Why I Assume Positive Intent'
 author: anjuan
 layout: post
 date: "2020-05-28"

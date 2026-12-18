@@ -1,5 +1,5 @@
 ---
-title: 'Lessons Event Organizers Can Learn from LeadDev Live'
+title: 'How to Run a Virtual Conference: Lessons from LeadDev Live'
 author: anjuan
 layout: post
 date: "2020-04-29"

@@ -1,5 +1,5 @@
 ---
-title: "Don't Turn the Car Off"
+title: "Don't Turn the Car Off: Lessons from a Dead Car Battery"
 author: anjuan
 layout: post
 date: "2026-12-11"

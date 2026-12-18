@@ -1,5 +1,5 @@
 ---
-title: 'Clean the Oven Anyway'
+title: 'Clean the Oven Anyway: How to Wrap Up a Cancelled Project'
 author: anjuan
 layout: post
 date: "2026-12-07"

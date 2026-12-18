@@ -1,5 +1,5 @@
 ---
-title: 'Somebody Still Has to Do the Managing'
+title: 'Somebody Still Has to Do the Managing: Flatter Orgs and Bigger Teams'
 author: anjuan
 layout: post
 date: "2026-11-26"

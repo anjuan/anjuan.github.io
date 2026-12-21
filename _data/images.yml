@@ -516,6 +516,11 @@
   height: 4000
   srcset: "/images/web/pexels-fauxels-3183164-800.webp 800w, /images/web/pexels-fauxels-3183164-1600.webp 1600w"
   social: "/images/social/pexels-fauxels-3183164.jpg"
+"/images/plan-to-be-replaceable.png":
+  width: 2048
+  height: 1152
+  srcset: "/images/web/plan-to-be-replaceable-800.webp 800w, /images/web/plan-to-be-replaceable-1600.webp 1600w"
+  social: "/images/social/plan-to-be-replaceable.jpg"
 "/images/post-evaluating-using-stars.jpeg":
   width: 5184
   height: 3456

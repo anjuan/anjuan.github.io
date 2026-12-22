@@ -312,6 +312,11 @@
   width: 3588
   height: 2844
   srcset: "/images/web/hands-on-agile-workshop-800.webp 800w, /images/web/hands-on-agile-workshop-1600.webp 1600w"
+"/images/how-i-passed-the-pmp-exam-with-at-at-at-in-35-days.png":
+  width: 2048
+  height: 1152
+  srcset: "/images/web/how-i-passed-the-pmp-exam-with-at-at-at-in-35-days-800.webp 800w, /images/web/how-i-passed-the-pmp-exam-with-at-at-at-in-35-days-1600.webp 1600w"
+  social: "/images/social/how-i-passed-the-pmp-exam-with-at-at-at-in-35-days.jpg"
 "/images/how-to-digitize-your-old-tapes-closet.jpg":
   width: 1920
   height: 1280

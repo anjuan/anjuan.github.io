@@ -801,3 +801,8 @@
   width: 960
   height: 585
   srcset: "/images/web/xFi-admin-panel-800.webp 800w"
+"/images/you-cant-harvest-what-you-never-planted.png":
+  width: 2048
+  height: 1152
+  srcset: "/images/web/you-cant-harvest-what-you-never-planted-800.webp 800w, /images/web/you-cant-harvest-what-you-never-planted-1600.webp 1600w"
+  social: "/images/social/you-cant-harvest-what-you-never-planted.jpg"

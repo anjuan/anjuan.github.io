@@ -29,7 +29,7 @@ I think of a talent pipeline as a farm. A lot of companies are treating it like 
 
 So, what do you plant? I'd start by redesigning the junior role around the work agents are weakest at: reviewing code, maintaining code, operating services, securing systems, and talking to customers. Put juniors on review with seniors instead of just handing them easy code. Let them shadow on-call before they carry the pager. Make the first year about judgment, because shipping code is no longer the bottleneck.
 
-Also, don't leave the people side to chance. A few summers ago I proposed an intern project, picked two interns, and onboarded them. Then, I was asked to switch to another team halfway through their internship. I stayed their manager anyway. Each intern had an onboarding buddy and a technical mentor, and I met with them every week. They shipped their feature and then a bonus project, because well-supported interns finish early.
+Also, don't leave the people side to chance. A few summers ago I proposed an intern project, picked two interns, and onboarded them. Then, I was asked to switch to another team halfway through their internship. I decided to continue being their manager anyway. I designed the internship to assign an onboarding buddy and a technical mentor to each intern, and I met with the interns and their support system every week. They shipped their project and then a few bonus features, because well-supported interns finish early and deliver extras.
 
 There's an inclusion cost, too. I spent years on campus recruiting for my first consulting firm, and entry level is the front door for most people who don't already know someone in the industry. Close that door quietly and you undo a decade of work without ever announcing it.
 

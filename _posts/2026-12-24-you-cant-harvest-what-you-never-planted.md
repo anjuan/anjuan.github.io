@@ -1,5 +1,5 @@
 ---
-title: "You Can't Harvest What You Never Planted: AI and the Shrinking Junior Pipeline"
+title: "You Can't Harvest What You Never Planted: AI and the Shrinking Junior Engineer Pipeline"
 author: anjuan
 layout: post
 date: "2026-12-24"
@@ -7,7 +7,7 @@ permalink: /blog/you-cant-harvest-what-you-never-planted/
 categories:
   - Work
   - Inclusion and Diversity
-excerpt: "AI is shrinking entry-level hiring, and leaders who stop growing juniors now will run short of seniors later, so redesign your hiring strategy now."
+excerpt: "AI is shrinking entry-level hiring, and leaders who stop growing junior engineers now will run short of senior+ engineers later, so redesign your hiring strategy now."
 comments: false
 image: "/images/you-cant-harvest-what-you-never-planted.png"
 ---
@@ -25,9 +25,9 @@ My first real software project, in the late 1990s, were not glamorous. On a CRM 
 
 Those easy tickets are the same work teams are now handing to agents. On its own, that's fine. It becomes a problem when nobody replaces the learning that used to come with them.
 
-I think of a talent pipeline as a farm. A lot of companies are treating it like a vending machine: put money in, get a senior engineer out. A farm doesn't work that way. You plant years before you harvest, and if you skip a season of planting, you don't notice right away. You notice a few years later, when your field is empty and every other farmer is bidding on the same small crop. The juniors nobody hires in 2026 are the on-call experts and senior engineers who won't be around in 2030.
+I think of a talent pipeline as a farm. A lot of companies are treating it like a vending machine: put money in, get a senior engineer out. A farm doesn't work that way. You plant years before you harvest, and if you skip a season of planting, you don't notice right away. You notice a few years later, when your field is empty and every other farmer is bidding on the same small crop. The juniors nobody hires in 2026 are the on-call experts and senior+ engineers who won't be around in 2030.
 
-So, what do you plant? I'd start by redesigning the junior role around the work agents are weakest at: maintaining code, operating it, securing it, and talking to customers. Put juniors on review with seniors instead of handing them boilerplate. Let them shadow on-call before they carry the pager. Make the first year about judgment, because shipping code is no longer the bottleneck.
+So, what do you plant? I'd start by redesigning the junior role around the work agents are weakest at: reviewing code, maintaining code, operating services, securing systems, and talking to customers. Put juniors on review with seniors instead of just handing them easy code. Let them shadow on-call before they carry the pager. Make the first year about judgment, because shipping code is no longer the bottleneck.
 
 Also, don't leave the people side to chance. A few summers ago I proposed an intern project, picked two interns, and onboarded them. Then, I was asked to switch to another team halfway through their internship. I stayed their manager anyway. Each intern had an onboarding buddy and a technical mentor, and I met with them every week. They shipped their feature and then a bonus project, because well-supported interns finish early.
 

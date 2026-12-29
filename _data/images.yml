@@ -806,3 +806,8 @@
   height: 1152
   srcset: "/images/web/you-cant-harvest-what-you-never-planted-800.webp 800w, /images/web/you-cant-harvest-what-you-never-planted-1600.webp 1600w"
   social: "/images/social/you-cant-harvest-what-you-never-planted.jpg"
+"/images/you-need-an-insider.png":
+  width: 2048
+  height: 1152
+  srcset: "/images/web/you-need-an-insider-800.webp 800w, /images/web/you-need-an-insider-1600.webp 1600w"
+  social: "/images/social/you-need-an-insider.jpg"

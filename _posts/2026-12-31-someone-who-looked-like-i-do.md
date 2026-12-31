@@ -1,12 +1,12 @@
 ---
-title: 'Someone Who Looked Like I Do'
+title: 'Someone Who Looked Like I Do: The Importance of Visibility at Work'
 author: anjuan
 layout: post
 date: "2026-12-31"
 permalink: /blog/someone-who-looked-like-i-do/
 categories:
   - Teams
-excerpt: "Representation works even when you aren't trying to teach anything, so leaders who are the only one should stay visible for whoever comes next."
+excerpt: "Representation works even when you aren't trying to teach anything. So, if you're 'the only one', stay visible for the people who will walk into the room next. A lot will change in the next 365 days, but I think this will be incredibly important in 2027. Happy New Year."
 comments: false
 image: "/images/someone-who-looked-like-i-do.png"
 ---

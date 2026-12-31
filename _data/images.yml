@@ -663,6 +663,11 @@
   height: 1152
   srcset: "/images/web/somebody-still-has-to-do-the-managing-800.webp 800w, /images/web/somebody-still-has-to-do-the-managing-1600.webp 1600w"
   social: "/images/social/somebody-still-has-to-do-the-managing.jpg"
+"/images/someone-who-looked-like-i-do.png":
+  width: 2048
+  height: 1152
+  srcset: "/images/web/someone-who-looked-like-i-do-800.webp 800w, /images/web/someone-who-looked-like-i-do-1600.webp 1600w"
+  social: "/images/social/someone-who-looked-like-i-do.jpg"
 "/images/speaker-benefits-header.jpg":
   width: 1920
   height: 1152

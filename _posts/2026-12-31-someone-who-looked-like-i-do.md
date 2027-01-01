@@ -20,7 +20,7 @@ A newer colleague wrote that in my farewell card when I left a SaaS company seve
 
 I've spent almost 30 years in tech, and I know what it's like to be the only one in the room. It's lonely in a quiet way. You don't always feel it in the moment. You feel it later, when you realize how much energy went into fitting in. So, when someone tells you your presence meant something to them in their first weeks, it really makes a difference.
 
-What surprised me is that I wasn't trying to teach her anything. Representation did its work without simply by being in the environment.
+What surprised me is that I wasn't trying to teach her anything. Representation did its work simply by being in the environment.
 
 There's a Star Trek story I've talked about many times. Nichelle Nichols played Uhura on the original series in the 1960s. She often told the story of planning to leave the show after its first season, and of Dr. Martin Luther King Jr. telling her she couldn't, because of what it meant for people to see a Black woman on that bridge as an equal. So, Nicheolle stayed. Uhura wasn't written to give speeches about representation. Most weeks she was running communications on the bridge, doing her job in plain sight. But, the people watching at home could picture themselves at that station someday.
 
